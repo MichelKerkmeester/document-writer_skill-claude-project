@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Self-check of this repository: scripts, skill and Project parity, links and private text.
+
+Usage: python3 benchmark/run_checks.py
+Exit 0 when clean, 1 on a finding.
+"""
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKILL = os.path.join(ROOT, 'sk-document-writer')
+KNOWLEDGE = os.path.join(ROOT, 'claude project', 'knowledge')
+FIXTURES = os.path.join(ROOT, 'benchmark', 'fixtures')
+PAIRS = {
+    'Assets - Before and After Examples': 'assets/before-after-examples.md',
+    'Assets - Document Templates': 'assets/document-templates.md',
+    'Rules - Conciseness': 'references/conciseness.md',
+    'Rules - Human Voice - NL': 'references/human-voice-nl.md',
+    'Rules - Human Voice Core': 'references/hvr-core.md',
+    'Rules - Layout': 'references/layout-rules.md',
+    'Rules - Sources': 'references/source-rules.md',
+    'System - Writing Guide': 'references/writing-guide.md',
+}
+# The Project names documents where the skill names files. Only these words may differ.
+WORDS = [
+    ('the company document or a connected source folder', 'the company file or a source folder it names'),
+    ('company document can', 'company file can'),
+    ('the company document names', 'the company file names'),
+    ('the company document gives', 'the company file gives'),
+    ('Compare the result with the original, paragraph by paragraph, before you deliver. Say in the reply that you '
+     'compared it by reading, because a Project has no check script.',
+     '`scripts/check_doc.py` proves it. A finding means the work is not done.'),
+    ('`Document Writer - Assets - Document Templates`', '`assets/document-templates.md`'),
+]
+PRIVATE_PATHS = re.compile(r'^(local/|SYNC\.md$|claude project/knowledge/Document Writer - (Local|Context) - )')
+WORKSPACE = re.compile(r'\bt?90\d{9}\b')
+
+
+def read(path):
+    with open(path, encoding='utf-8') as handle:
+        return handle.read()
+
+
+def run(script, *args):
+    return subprocess.run([sys.executable, os.path.join(SKILL, 'scripts', script), *args], capture_output=True, text=True)
+
+
+def body(text):
+    return re.sub(r'\A---\n.*?\n---\n\n?', '', text, flags=re.S).strip()
+
+
+def check_scripts():
+    with tempfile.TemporaryDirectory() as folder:
+        for name in ('old-wiki.md', 'typo-page.md', 'refine-page.md', 'upload-page.md', 'dictionary.md'):
+            extra = ['--dictionary'] if name == 'dictionary.md' else []
+            source, new = os.path.join(FIXTURES, name), os.path.join(folder, name)
+            run('format_doc.py', source, new, *extra)
+            result = run('check_doc.py', new, '--original', source, *extra)
+            if result.returncode:
+                yield f'{name}: formatting is not clean: {result.stdout.strip()[-200:]}'
+            changed = os.path.join(folder, 'changed-' + name)
+            with open(changed, 'w', encoding='utf-8') as handle:
+                handle.write(re.sub(r'\b(the|test|Two)\b', 'changedword', read(new), count=1))
+            if not run('check_doc.py', changed, '--original', source, *extra).returncode:
+                yield f'{name}: a changed word was not caught'
+
+
+def check_parity():
+    for name, path in PAIRS.items():
+        project = body(read(os.path.join(KNOWLEDGE, f'Document Writer - {name}.md')))
+        for ours, theirs in WORDS:
+            project = project.replace(ours, theirs)
+        if project != body(read(os.path.join(SKILL, path))):
+            yield f'{name}: the Project copy differs from {path}'
+    kernel = re.search(r'v([\d.]+)$', read(os.path.join(ROOT, 'claude project', 'Custom Instructions.md')).split('\n')[0])
+    skill = re.search(r'^version: ([\d.]+)$', read(os.path.join(SKILL, 'SKILL.md')), re.M)
+    line = f'Project kernel v{kernel.group(1)}, Skill v{skill.group(1)} aligned'
+    if line not in read(os.path.join(ROOT, 'claude project', 'README.md')):
+        yield f'claude project/README.md does not say "{line}"'
+    if not os.path.exists(os.path.join(SKILL, 'changelog', f'v{skill.group(1)}.md')):
+        yield f'no changelog entry for v{skill.group(1)}'
+
+
+def public_files():
+    """Every file git publishes: tracked or new, and not ignored."""
+    listed = subprocess.run(['git', '-C', ROOT, 'ls-files', '-z', '-co', '--exclude-standard'], capture_output=True, text=True)
+    names = [n for n in listed.stdout.split('\0') if n and os.path.isfile(os.path.join(ROOT, n))]
+    # In a repository that also keeps the private files, those are skipped here by their path.
+    outer = subprocess.run(['git', '-C', ROOT, 'rev-parse', '--show-prefix'], capture_output=True, text=True).stdout.strip()
+    return [n for n in names if not (outer and PRIVATE_PATHS.match(n))]
+
+
+def check_links(names):
+    for name in names:
+        if not name.endswith('.md') or '/fixtures/' in name:
+            continue
+        text = re.sub(r'```.*?```', '', read(os.path.join(ROOT, name)), flags=re.S)
+        for link in re.findall(r'\]\(([^)\s]+)\)', text):
+            target = urllib.parse.unquote(link.split('#')[0])
+            if target and not re.match(r'[a-z]+:', target) and '...' not in target:
+                if not os.path.exists(os.path.normpath(os.path.join(ROOT, os.path.dirname(name), target))):
+                    yield f'{name}: broken link {link}'
+
+
+def check_private(names):
+    listed = os.path.join(ROOT, 'local', 'private-words.txt')
+    words = [w.strip() for w in read(listed).split('\n') if w.strip()] if os.path.exists(listed) else []
+    pattern = re.compile('|'.join(re.escape(w) for w in words), re.I) if words else None
+    for name in names:
+        if PRIVATE_PATHS.match(name):
+            yield f'{name}: a private file is published'
+        if pattern and pattern.search(name):
+            yield f'{name}: the file name holds a private word'
+        try:
+            text = read(os.path.join(ROOT, name))
+        except UnicodeDecodeError:
+            continue
+        for number, line in enumerate(text.split('\n'), 1):
+            hit = WORKSPACE.search(line) or (pattern and pattern.search(line))
+            if hit:
+                yield f'{name}:{number}: private text "{hit.group(0)}"'
+
+
+def main():
+    names, failed = public_files(), 0
+    for title, findings in (('Scripts', check_scripts()), ('Skill and Project', check_parity()),
+                            ('Links', check_links(names)), ('Private text', check_private(names))):
+        found = list(findings)
+        failed += len(found)
+        print(f'{title}: ' + ('ok' if not found else f'{len(found)} finding(s)'))
+        for finding in found:
+            print('  ' + finding)
+    print(f'{len(names)} public files checked')
+    return 1 if failed else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

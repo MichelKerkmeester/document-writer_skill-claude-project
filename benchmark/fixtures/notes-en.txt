@@ -1,0 +1,1 @@
+repair check. every monday. support agent looks at all open repairs, checks if parts are shipped, if not -> call the supplier. after 5 days no shipping: repair paused, ??? decides that. riders get a message in the app when paused. started in october 2026. goal = less complaints from riders waiting for their bike

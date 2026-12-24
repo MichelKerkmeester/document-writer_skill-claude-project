@@ -1,0 +1,38 @@
+---
+title: "sk-document-writer"
+description: "The skill package: three modes, a formatter, a word check and a ClickUp page tool."
+---
+
+# sk-document-writer
+
+`SKILL.md` holds the rules. This page says what the files are for.
+
+---
+
+## 1. FILES
+
+| Path | What it holds |
+| --- | --- |
+| `references/layout-rules.md` | How a document looks in ClickUp |
+| `references/source-rules.md` | Facts, gaps, conflicts and proven fixes |
+| `references/writing-guide.md` | From rough input to a clear document |
+| `references/clickup-upload.md` | Bringing a document live, on request only |
+| `references/hvr-core.md`, `human-voice-rules.md`, `human-voice-nl.md`, `conciseness.md` | What never to write, in English and Dutch, and how to keep a text short |
+| `../local/company.md` | Your own company file. It is private and optional |
+| `assets/` | Six document templates and short examples |
+| `manual-testing-playbook/` | 21 test scenarios: `S` IDs for the skill, `P` IDs for the Claude Project |
+| `changelog/` | One entry per release |
+
+---
+
+## 2. SCRIPTS
+
+| Script | What it does |
+| --- | --- |
+| `scripts/format_doc.py` | Applies the layout rules and lists paragraphs to cut by hand |
+| `scripts/check_doc.py` | Checks the layout and proves that no word changed |
+| `scripts/clickup/page_tool.py` | Dry run, text fixes, layout edits, read-back and screenshots on a live ClickUp doc |
+| `scripts/clickup/layout_edit.js`, `text_edit.js` | The part of the ClickUp tool that runs in the page. `page_tool.py` sends them, so never run them alone |
+| `scripts/doc_model.py` | Line types both scripts share |
+
+They need Python 3 and no extra packages. The ClickUp tool also needs the `aside` command and a signed-in Aside browser.

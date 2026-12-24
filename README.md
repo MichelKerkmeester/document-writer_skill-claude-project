@@ -1,0 +1,346 @@
+<div align="center">
+
+# Document Writer - Skill & Claude Project
+
+[![GitHub Stars](https://img.shields.io/github/stars/MichelKerkmeester/document-writer_skill-claude-project?style=for-the-badge&logo=github&color=fce566&labelColor=222222)](https://github.com/MichelKerkmeester/document-writer_skill-claude-project/stargazers)
+[![License](https://img.shields.io/github/license/MichelKerkmeester/document-writer_skill-claude-project?style=for-the-badge&color=7bd88f&labelColor=222222)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/MichelKerkmeester/document-writer_skill-claude-project?style=for-the-badge&color=5ad4e6&labelColor=222222)](https://github.com/MichelKerkmeester/document-writer_skill-claude-project/commits/main)
+
+<a href="https://www.buymeacoffee.com/michelkerkmeester"><img src="https://raw.githubusercontent.com/MichelKerkmeester/skilled-agent-harness_spec-driven-loops/main/.github/buy-me-a-coffee.png" alt="Buy me a coffee" width="184" /></a>
+
+**[Quick start](#3--quick-start)** · **[Modes](#4--modes)** · **[Your company](#8--your-company)** · **[FAQ](#11--faq)**
+
+</div>
+
+&nbsp;
+
+## 1. 📝 OVERVIEW
+
+A document writer in a folder: it makes company documents easy to read, fixes mistakes it can prove and turns rough notes into a finished page.
+
+Describe what you need in plain words or start with a `$` command. Document Writer picks the mode, does the work and checks the result before it hands it over. The layout is made for ClickUp.
+
+It never invents a fact to fill a gap. A missing owner, date or number shows up in the text as an open point, so you see what still needs an answer.
+
+Built for everyone who writes or maintains wikis, role pages, playbooks and research, in a claude.ai Project or any agent CLI that reads `AGENTS.md`
+
+**What's inside**
+
+- **Format** - more air, shorter paragraphs and clear dividers, with every word kept
+- **Refine** - the same layout plus fixes the source or the document itself proves
+- **Write** - notes, a transcript or a PDF turned into a page, with gaps marked as open points
+- **Six Templates** - wiki, role page, playbook or guide, research summary, dictionary and update page
+- **Word Check** - a script compares the result with the original and finds every changed word
+- **One Question** - at most one message with three points per document, always with "use your best guess"
+- **English and Dutch** - new text follows the Human Voice rules of its language
+- **Your Company** - one private file teaches it your words, your facts and your other systems
+- **ClickUp Upload** - brings a page live in place when you ask, so PDF cards and tables stay
+
+&nbsp;
+
+## 2. 🗺️ HOW IT WORKS
+
+### THE FOUNDATION
+
+Three building blocks carry a request through Document Writer:
+
+1. **Routing** reads your command or your wording and picks one of three modes
+
+2. **Writing** loads the layout rules, plus only the files that mode needs
+
+3. **Checks and delivery** compare the result with the original or the sources, then save it and read it back before the reply names it
+
+From request to delivery:
+
+```text
+                     YOUR REQUEST
+                          │
+                          ▼
+        ┌────────────────────────────────────┐
+        │  ROUTING                           │
+        │  1. Command    $format  $refine    │
+        │                $write              │
+        │  2. Wording    "easier to read"    │
+        │  3. Unsure     format, and report  │
+        │                the mistakes        │
+        └───┬──────────────┬─────────────┬───┘
+            │              │             │
+            ▼              ▼             ▼
+         FORMAT         REFINE         WRITE
+            │              │             │
+            ▼              ▼             ▼
+       Same words,    Layout plus    Template and
+       new layout     proven fixes   your sources
+            │              │             │
+            ▼              ▼             ▼
+       Word check     Word check     Each sentence
+       against the    against the    traced to a
+       original       list of fixes  source
+            │              │             │
+            └──────────────┼─────────────┘
+                           ▼
+                  Saved to export/,
+                  then read back
+                           │
+                           ▼
+               ClickUp only when you ask
+```
+
+### Two Ways to Run It
+
+| Route | What you need | What you get |
+|---|---|---|
+| claude.ai Project | A Claude plan with Projects | The document as text to paste, or saved when you connect an `export` folder |
+| Terminal agent | An agent CLI that reads `AGENTS.md`, such as Claude Code or Codex | The document saved to `export/`, proven by the word check, with ClickUp upload on request |
+
+Both routes follow the same rules and the same templates. The scripts and the ClickUp upload only exist in the terminal route.
+
+### At a Glance
+
+| Item | Detail |
+|---|---|
+| Modes | Format, Refine and Write |
+| Templates | Six document types |
+| Languages | English and Dutch |
+| Test scenarios | 21, of which 10 for the skill and 11 for the Project |
+| Versions | `sk-document-writer` 1.0.3.0, Project kernel v1.0.3 |
+| License | MIT |
+
+&nbsp;
+
+## 3. 🚀 QUICK START
+
+### Installation
+
+```bash
+git clone https://github.com/MichelKerkmeester/document-writer_skill-claude-project.git
+cd document-writer_skill-claude-project
+```
+
+Open the folder in an agent CLI that reads `AGENTS.md`. It reads that file first, then the skill and only the files your mode needs. The scripts need Python 3 and no extra packages.
+
+### Verify Installation
+
+```bash
+python3 benchmark/run_checks.py
+```
+
+A healthy copy says `ok` four times.
+
+### Set Up the claude.ai Project
+
+1. Create a Project in claude.ai
+2. Paste `claude project/Custom Instructions.md` into its instructions
+3. Upload every file in `claude project/knowledge/`
+4. Start a chat, attach a document or paste your notes and say what you want
+
+### First Use
+
+```text
+$format this wiki page
+```
+
+```text
+$refine this page, the source is the attached survey export
+```
+
+```text
+$write a playbook page for the sales team from these notes
+```
+
+Plain sentences work too, such as "make this wiki easier to read, but keep the text".
+
+&nbsp;
+
+## 4. 🧭 MODES
+
+| Mode | Command | Plain words | What you get |
+|---|---|---|---|
+| Format | `$format`, `$f` | format, layout, structure, more air, easier to read | Same words, better layout |
+| Refine | `$refine`, `$r` | fix, clean up, correct, improve this document | Layout plus proven text fixes |
+| Write | `$write`, `$w` | write, create, draft, turn these notes into | A new document |
+
+- A command wins over plain words
+- "Without rewriting" or "keep the text" always means Format
+- An existing document plus new facts is Refine. Rough notes are Write
+- When Format and Refine both fit, it formats and reports the mistakes it saw
+
+### What It Does Not Write
+
+- Tickets, bugs, stories, epics, briefings, technical docs and proposals. [Product Owner](https://github.com/MichelKerkmeester/product-owner_skill-claude-project) is made for those
+- Landing pages, ads, emails, social posts and app text
+
+It sends you elsewhere in one or two sentences and does not draft the work itself. Your company file can name the system you use for each.
+
+&nbsp;
+
+## 5. 💬 QUESTIONS AND SOURCES
+
+Format asks nothing when you give it a document. Refine and Write ask only when the answer changes the document.
+
+- **A guess is allowed** for the reader, the document type and the language
+- **A guess is never allowed** for a fact, such as who decides, when something happens or how a step works. That becomes `[Open: ...]` in the text
+- **Short notes give a short document.** A step that is not in your notes is not added, however normal it sounds
+- **Company facts** can come from the source folders in your company file. The reply names each file it used
+- **Private folders** you mark there stay closed until you name a file in them
+- **Sources that disagree** lead to one question: who decides?
+
+&nbsp;
+
+## 6. 🎯 LAYOUT AND CHECKS
+
+What a finished page looks like in ClickUp:
+
+- One empty line between paragraphs, and long paragraphs cut at the end of a sentence
+- A divider directly under every H2 and H3, with an empty spacer heading above it
+- A bold lead-in on its own line, with the text below it
+- A Dutch and an English sub-bullet for each dictionary term
+- No contents list and no new tables. Existing tables, links and PDF cards stay as they are
+
+What the skill checks before it delivers:
+
+| Mode | Check |
+|---|---|
+| Format | Every word is still there and in the same order |
+| Refine | Nothing changed outside the list of proven fixes |
+| Write | Every sentence has a source, and the text passes the Human Voice rules |
+
+&nbsp;
+
+## 7. 📤 EXPORT AND CLICKUP
+
+New documents are saved as `export/[###] - [type]-[subject].md`. A formatted or refined document keeps its own file name. The reply opens with the path, then names the changes, the check result and the open points.
+
+A ClickUp upload only happens when you ask for it, and only in the terminal route:
+
+1. A dry run shows which edits the live page needs
+2. The tool edits the page in place, so PDF cards, tables and links stay
+3. It reads the live page back and calls it live only with zero lines different
+
+It needs the Aside browser, signed in to ClickUp, and your workspace ID in the company file or in `CLICKUP_WORKSPACE_ID`. [ClickUp Upload](sk-document-writer/references/clickup-upload.md) has the steps.
+
+&nbsp;
+
+## 8. 🏢 YOUR COMPANY
+
+Document Writer works without any setup. One private file makes it yours:
+
+1. Copy `claude project/templates/Document Writer - Local - Company.md` to `local/company.md`
+2. Fill in your name, your words, your other systems and where your facts live
+3. For Claude, upload the same file to your own Project
+
+Git ignores `local/` and every knowledge file with `Local` or `Context` in its name, so nothing in them reaches a public copy. The self-check also stops on any word you list in `local/private-words.txt`.
+
+In a Claude Project you can connect two folders: `export` to save documents and a folder with your own wikis to read. A folder works only on the computer it was added on. Colleagues without it get the document as text in the chat.
+
+[The packaging guide](claude%20project/README.md) covers the setup.
+
+&nbsp;
+
+## 9. 🧪 TESTS AND CHECKS
+
+`python3 benchmark/run_checks.py` tests four things:
+
+- **Scripts** - formatting changes no word, and a changed word is caught
+- **Skill and Project** - both hold the same rules
+- **Links** - every link between files leads somewhere
+- **Private text** - nothing private is in a file that git publishes
+
+The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 21 scenarios.
+
+&nbsp;
+
+## 10. 🗂️ REPOSITORY STRUCTURE
+
+```text
+document-writer_skill-claude-project/
+|-- AGENTS.md                     entry point for command-line agents
+|-- README.md                     this page
+|-- local/                        your company file, not in git
+|-- export/                       finished documents, not in git
+|-- sk-document-writer/           the skill
+|   |-- SKILL.md                  modes, steps and rules
+|   |-- references/               layout, sources, writing and voice rules
+|   |-- assets/                   six templates and short examples
+|   |-- scripts/                  formatter, word check and ClickUp tool
+|   |-- manual-testing-playbook/  test scenarios
+|   `-- changelog/                one entry per release
+|-- claude project/               instructions and knowledge for claude.ai
+`-- benchmark/                    self-check and test files
+```
+
+To change this system, edit the skill first. Then update the Claude Project by hand and add a changelog entry. [The packaging guide](claude%20project/README.md) holds the steps.
+
+&nbsp;
+
+## 11. ❓ FAQ
+
+### Does `$format` fix typos?
+
+No. It keeps every word and names the typos in the reply. Use `$refine` to fix them.
+
+### When does `$refine` leave a mistake in the text?
+
+When nothing proves the right version. It keeps the text as it is and tells you what to check.
+
+### Why is my new page so short?
+
+Your notes were short. It writes what they say and adds no steps of its own. Give it more facts and the page grows.
+
+### Can it write in Dutch?
+
+Yes. Dutch notes give a Dutch page, written to `je`.
+
+### Do I need ClickUp?
+
+No. The layout is made for ClickUp, but the result is plain markdown that works in most editors.
+
+### Does it upload to ClickUp on its own?
+
+No. It waits until you ask, and the Claude Project cannot upload at all.
+
+### Where did my document go in the Claude app?
+
+With a connected `export` folder it is saved there and the reply names the path. Without it you get the whole document in one block to copy.
+
+&nbsp;
+
+## 12. 🔧 TROUBLESHOOTING
+
+### The reply asks for a document you thought you attached
+
+The attachment did not arrive. Attach it again or paste the text.
+
+### The PDF card is gone after pasting in ClickUp
+
+The whole page was replaced. Restore it from the ClickUp page history, then paste the text around the card.
+
+### The upload stops with a mismatch
+
+Someone changed the live page after your file was made. Take that change into the file first, then run the dry run again.
+
+### The word check reports a long paragraph
+
+That is a note, not an error. The paragraph is one long sentence, so there is no good place to cut it.
+
+&nbsp;
+
+## 13. 📚 RELATED DOCUMENTS
+
+**Using Document Writer**
+
+- **[→ Skill](sk-document-writer/SKILL.md)** - modes, steps and rules
+- **[→ Skill Guide](sk-document-writer/README.md)** - what each file and script is for
+- **[→ Agent Bootstrap](AGENTS.md)** - the terminal entry point
+
+**Rules and templates**
+
+- **[→ Layout Rules](sk-document-writer/references/layout-rules.md)** - how a document looks in ClickUp
+- **[→ Source Rules](sk-document-writer/references/source-rules.md)** - facts, gaps, conflicts and proven fixes
+- **[→ Writing Guide](sk-document-writer/references/writing-guide.md)** - from rough input to a clear page
+- **[→ Document Templates](sk-document-writer/assets/document-templates.md)** - the six document types
+
+**Release notes and upkeep**
+
+- **[→ v1.0.3.0](sk-document-writer/changelog/v1.0.3.0.md)** - the latest release
+- **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

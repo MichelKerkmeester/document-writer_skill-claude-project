@@ -1,0 +1,23 @@
+# OS-generated files
+.DS_Store
+
+# Python cache
+__pycache__/
+
+# local/: your own company file, brand facts and private checks. Git never publishes it
+/local/
+
+# The Claude versions of those private files, uploaded to your own Project only
+/claude project/knowledge/Document Writer - Local - *.md
+/claude project/knowledge/Document Writer - Context - *.md
+
+# The upload record of a live Project
+/SYNC.md
+.SYNC.md.lock
+
+# export/: finished documents stay on this machine
+/export/*
+!/export/.gitkeep
+
+# Local settings
+.env
