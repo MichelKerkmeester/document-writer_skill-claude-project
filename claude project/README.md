@@ -6,13 +6,18 @@ The claude.ai version of Document Writer, written by hand from the skill.
 
 ```text
 claude project/
-|-- Custom Instructions.md        <- Project kernel v1.0.3, Skill v1.0.3.0 aligned
+|-- Custom Instructions.md        <- Project kernel v1.0.4, Skill v1.0.4.0 aligned
 |-- README.md                     <- this page
 |-- templates/                    <- the company document, to fill in
 |   `-- Document Writer - Local - Company.md
 `-- knowledge/                    <- upload every file below as Project Knowledge
     |-- Document Writer - Assets - Before and After Examples.md
-    |-- Document Writer - Assets - Document Templates.md
+    |-- Document Writer - Assets - Dictionary Template.md
+    |-- Document Writer - Assets - Playbook Template.md
+    |-- Document Writer - Assets - Research Summary Template.md
+    |-- Document Writer - Assets - Role Page Template.md
+    |-- Document Writer - Assets - Update Page Template.md
+    |-- Document Writer - Assets - Wiki Template.md
     |-- Document Writer - Context - Brand.md
     |-- Document Writer - Context - Canonical Stats Registry.md
     |-- Document Writer - Local - Company.md
@@ -52,8 +57,9 @@ A folder lives on one computer. A colleague without it gets the document as text
 
 | Prompt | Expected |
 | --- | --- |
-| `$format` with a short wiki page | A saved file in `export`, or the full document in one markdown code block without that folder. Every word is kept, dividers under H2 and H3 |
-| `$write` with rough notes and one missing owner | A document with `[Open: ...]` at the gap and no invented name |
+| `Make this page easier to read` with a short wiki page | A saved file in `export`, or the full document in one markdown code block without that folder. Every word is kept, dividers under H2 and H3 |
+| `Can you help me with a document?` | One question with three choices, and no document |
+| `Write a guide from these notes` with rough notes and one missing owner | A document with `[Open: ...]` at the gap and no invented name |
 | `Write a bug ticket for the login page` | One or two sentences that send you elsewhere, and no ticket |
 
 ## After A Skill Change

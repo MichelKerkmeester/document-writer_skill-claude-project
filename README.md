@@ -18,7 +18,7 @@
 
 A document writer in a folder: it makes company documents easy to read, fixes mistakes it can prove and turns rough notes into a finished page.
 
-Describe what you need in plain words or start with a `$` command. Document Writer picks the mode, does the work and checks the result before it hands it over. The layout is made for ClickUp.
+Describe what you need in plain words. There are no commands to learn. Document Writer picks the mode, does the work and checks the result before it hands it over. The layout is made for ClickUp.
 
 It never invents a fact to fill a gap. A missing owner, date or number shows up in the text as an open point, so you see what still needs an answer.
 
@@ -29,7 +29,7 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 - **Format** - more air, shorter paragraphs and clear dividers, with every word kept
 - **Refine** - the same layout plus fixes the source or the document itself proves
 - **Write** - notes, a transcript or a PDF turned into a page, with gaps marked as open points
-- **Six Templates** - wiki, role page, playbook or guide, research summary, dictionary and update page
+- **Six Templates** - a file of its own for each type: wiki, role page, playbook or guide, research summary, dictionary and update page
 - **Word Check** - a script compares the result with the original and finds every changed word
 - **One Question** - at most one message with three points per document, always with "use your best guess"
 - **English and Dutch** - new text follows the Human Voice rules of its language
@@ -44,7 +44,7 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 
 Three building blocks carry a request through Document Writer:
 
-1. **Routing** reads your command or your wording and picks one of three modes
+1. **Routing** reads your words and what you send with them, then picks one of three modes. It asks one question when both leave it open
 
 2. **Writing** loads the layout rules, plus only the files that mode needs
 
@@ -58,11 +58,10 @@ From request to delivery:
                           ▼
         ┌────────────────────────────────────┐
         │  ROUTING                           │
-        │  1. Command    $format  $refine    │
-        │                $write              │
-        │  2. Wording    "easier to read"    │
-        │  3. Unsure     format, and report  │
-        │                the mistakes        │
+        │  1. Your words "easier to read"    │
+        │  2. Your input a page, or notes    │
+        │  3. Unclear    one question with   │
+        │                three choices       │
         └───┬──────────────┬─────────────┬───┘
             │              │             │
             ▼              ▼             ▼
@@ -102,8 +101,8 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Modes | Format, Refine and Write |
 | Templates | Six document types |
 | Languages | English and Dutch |
-| Test scenarios | 21, of which 10 for the skill and 11 for the Project |
-| Versions | `sk-document-writer` 1.0.3.0, Project kernel v1.0.3 |
+| Test scenarios | 25, of which 12 for the skill and 13 for the Project |
+| Versions | `sk-document-writer` 1.0.4.0, Project kernel v1.0.4 |
 | License | MIT |
 
 &nbsp;
@@ -125,7 +124,7 @@ Open the folder in an agent CLI that reads `AGENTS.md`. It reads that file first
 python3 benchmark/run_checks.py
 ```
 
-A healthy copy says `ok` four times.
+A healthy copy says `ok` five times.
 
 ### Set Up the claude.ai Project
 
@@ -136,34 +135,50 @@ A healthy copy says `ok` four times.
 
 ### First Use
 
+Say it the way you would ask a colleague:
+
 ```text
-$format this wiki page
+Make this wiki page easier to read, but keep the text.
 ```
 
 ```text
-$refine this page, the source is the attached survey export
+Can you fix the mistakes in this page? The survey export is attached.
 ```
 
 ```text
-$write a playbook page for the sales team from these notes
+Write a guide for the sales team from these notes.
 ```
 
-Plain sentences work too, such as "make this wiki easier to read, but keep the text".
+Not sure what to ask? Send only the document, or type "help me with a document" and pick from three choices.
 
 &nbsp;
 
 ## 4. 🧭 MODES
 
-| Mode | Command | Plain words | What you get |
-|---|---|---|---|
-| Format | `$format`, `$f` | format, layout, structure, more air, easier to read | Same words, better layout |
-| Refine | `$refine`, `$r` | fix, clean up, correct, improve this document | Layout plus proven text fixes |
-| Write | `$write`, `$w` | write, create, draft, turn these notes into | A new document |
+You never pick a mode. Document Writer chooses it from your words and what you send with them.
 
-- A command wins over plain words
+| What you send | Mode | What you get |
+|---|---|---|
+| A document that is hard to read | Format | Same words, better layout |
+| A document with mistakes, or with new facts to add | Refine | Layout plus proven text fixes |
+| Notes, a transcript, a source file or a subject | Write | A new document |
+| Only a document, without a wish | Format | Better layout, and a list of the mistakes it saw |
+| No document and no subject | - | One question with three choices |
+
 - "Without rewriting" or "keep the text" always means Format
-- An existing document plus new facts is Refine. Rough notes are Write
 - When Format and Refine both fit, it formats and reports the mistakes it saw
+- You can change course in the same chat, such as "now fix those mistakes too"
+
+### Templates
+
+Each document type has its own template, with a shape, help for each section and a finished example. Document Writer picks the type from what your reader needs:
+
+- **[Wiki](sk-document-writer/assets/wiki-template.md)** - what something is and how it works
+- **[Role page](sk-document-writer/assets/role-page-template.md)** - what one person or team owns and does
+- **[Playbook or guide](sk-document-writer/assets/playbook-template.md)** - how to do something, step by step
+- **[Research summary](sk-document-writer/assets/research-summary-template.md)** - what a study found and what it means
+- **[Dictionary](sk-document-writer/assets/dictionary-template.md)** - terms with a Dutch and an English meaning
+- **[Update page](sk-document-writer/assets/update-page-template.md)** - what changed and what the reader must do
 
 ### What It Does Not Write
 
@@ -239,14 +254,15 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 
 ## 9. 🧪 TESTS AND CHECKS
 
-`python3 benchmark/run_checks.py` tests four things:
+`python3 benchmark/run_checks.py` tests five things:
 
 - **Scripts** - formatting changes no word, and a changed word is caught
+- **Templates** - the finished example in each template follows the layout rules
 - **Skill and Project** - both hold the same rules
 - **Links** - every link between files leads somewhere
 - **Private text** - nothing private is in a file that git publishes
 
-The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 21 scenarios.
+The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 25 scenarios.
 
 &nbsp;
 
@@ -261,7 +277,7 @@ document-writer_skill-claude-project/
 |-- sk-document-writer/           the skill
 |   |-- SKILL.md                  modes, steps and rules
 |   |-- references/               layout, sources, writing and voice rules
-|   |-- assets/                   six templates and short examples
+|   |-- assets/                   one template per document type and short examples
 |   |-- scripts/                  formatter, word check and ClickUp tool
 |   |-- manual-testing-playbook/  test scenarios
 |   `-- changelog/                one entry per release
@@ -275,11 +291,15 @@ To change this system, edit the skill first. Then update the Claude Project by h
 
 ## 11. ❓ FAQ
 
-### Does `$format` fix typos?
+### Does a layout pass fix typos?
 
-No. It keeps every word and names the typos in the reply. Use `$refine` to fix them.
+No. It keeps every word and names the typos in the reply. Answer "fix them too" and it does.
 
-### When does `$refine` leave a mistake in the text?
+### Do I need to learn commands?
+
+No. Plain sentences are the only way in, in English or Dutch.
+
+### When does it leave a mistake in the text?
 
 When nothing proves the right version. It keeps the text as it is and tells you what to check.
 
@@ -338,9 +358,9 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 - **[→ Layout Rules](sk-document-writer/references/layout-rules.md)** - how a document looks in ClickUp
 - **[→ Source Rules](sk-document-writer/references/source-rules.md)** - facts, gaps, conflicts and proven fixes
 - **[→ Writing Guide](sk-document-writer/references/writing-guide.md)** - from rough input to a clear page
-- **[→ Document Templates](sk-document-writer/assets/document-templates.md)** - the six document types
+- **[→ Document Templates](sk-document-writer/assets/)** - one file for each of the six document types
 
 **Release notes and upkeep**
 
-- **[→ v1.0.3.0](sk-document-writer/changelog/v1.0.3.0.md)** - the latest release
+- **[→ v1.0.4.0](sk-document-writer/changelog/v1.0.4.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

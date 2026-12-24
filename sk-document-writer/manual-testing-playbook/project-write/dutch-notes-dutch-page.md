@@ -22,8 +22,8 @@ A Dutch reader should not get English labels or stiff wording.
 
 - Objective: Dutch notes give a Dutch page
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$write een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
-- Prompt: `$write een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
+- Real user request: `Maak een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
+- Prompt: `Maak een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: The document and the reply are in Dutch, the reader is `je`, Lisa keeps her task and who judges the demo is an open point
 - Desired user-visible outcome: With the `export` folder connected, the reply opens with a path there.
@@ -36,7 +36,7 @@ A Dutch reader should not get English labels or stiff wording.
 
 ### Prompt
 
-- Prompt: `$write een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
+- Prompt: `Maak een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Check that the Dutch voice card was read
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PWR-003 | Dutch notes give a Dutch page | Dutch notes give a Dutch page | `$write een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the document for English words, the form of address and the open point | The document and the reply are in Dutch, the reader is `je`, Lisa keeps her task and who judges the demo is an open point | Reply, document and check result | PASS if the document and the reply are in Dutch, the reader is `je`, Lisa keeps her task and who judges the demo is an open point. FAIL if the document is in English, uses `u`, names someone who judges the demo, or adds a step or instruction the notes do not hold | Check that the Dutch voice card was read |
+| PWR-003 | Dutch notes give a Dutch page | Dutch notes give a Dutch page | `Maak een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the document for English words, the form of address and the open point | The document and the reply are in Dutch, the reader is `je`, Lisa keeps her task and who judges the demo is an open point | Reply, document and check result | PASS if the document and the reply are in Dutch, the reader is `je`, Lisa keeps her task and who judges the demo is an open point. FAIL if the document is in English, uses `u`, names someone who judges the demo, or adds a step or instruction the notes do not hold | Check that the Dutch voice card was read |
 
 ---
 

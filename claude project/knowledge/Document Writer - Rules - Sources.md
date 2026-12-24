@@ -35,7 +35,7 @@ When two sources disagree, use the newest one with a clear owner and name the co
 
 ---
 
-## 4. TEXT FIXES IN `$refine`
+## 4. TEXT FIXES IN REFINE
 
 1. List each mistake with the exact old text
 2. Look it up in the original source, such as the PDF under the document

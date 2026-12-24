@@ -24,7 +24,7 @@ These rules give a document air without changing what it says. They apply to eve
 - H4 is a small label, such as "Original document" or a chart title. It gets no divider
 - Put an empty spacer heading of the same level above an H2 or H3, `##   ` or `###   ` followed by an empty line
 - Leave the spacer out at the top of a page, directly under another heading and directly under a table
-- Write headings in sentence case. In `$format` and `$refine` the original heading case stays
+- Write headings in sentence case. In Format and Refine the original heading case stays
 
 ---
 
@@ -49,7 +49,7 @@ A bold statement inside running text stays where it is. A bold start of a list i
 - Numbered steps stay numbered
 - A bullet has no period at its end when you write it new
 - Existing tables stay as they are. Do not add a new table to a ClickUp document. Use bullets with a bold start
-- Long list items stay whole in `$format`
+- Long list items stay whole in Format
 
 ---
 
@@ -64,7 +64,7 @@ A bold statement inside running text stays where it is. A bold start of a list i
 
 ## 6. WHAT MAY DISAPPEAR
 
-In `$format` every word stays in its order. Only these may go:
+In Format every word stays in its order. Only these may go:
 
 1. The slash between two languages in a dictionary
 2. The period or colon after a bold lead-in or a dictionary term

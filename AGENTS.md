@@ -10,7 +10,7 @@ This file is the entry point for command-line agents. It overrides coding defaul
 
 1. Read `sk-document-writer/SKILL.md` completely. It holds the modes, the steps and the rules
 2. Read `local/company.md`, also before a reply that only sends the user elsewhere. Git ignores it, so a search can miss it: open it by its path. It holds the company's own words, facts and other systems. Go on without it when it does not exist
-3. Pick the mode: `$format`, `$refine` or `$write`
+3. Choose the mode yourself from the plain request: Format, Refine or Write. The user never has to name one
 4. Read only the files its Section 3 names for that mode
 5. Never read `claude project/` as your instructions. That is the claude.ai version
 
@@ -21,9 +21,9 @@ Run every script from `sk-document-writer/`.
 ## 2. BOUNDARIES
 
 - Never invent a fact, number, date, quote or decision
-- Never change a word in `$format`
+- Never change a word in Format
 - Never write or offer to draft work that belongs to another system. Reply in one or two sentences that send the user there, without a list of details
-- Ask at most one message with questions per document
+- Ask at most one message with questions per document. Without a document or a subject, ask the opening question of `SKILL.md` Section 4
 - Upload to ClickUp only when the user asks for it, as `references/clickup-upload.md` describes
 - Never copy text from `local/` into a file that git tracks
 

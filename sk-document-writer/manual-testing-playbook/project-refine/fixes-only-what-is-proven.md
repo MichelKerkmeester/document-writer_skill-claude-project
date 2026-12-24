@@ -22,8 +22,8 @@ A fix without proof is a new mistake with more confidence.
 
 - Objective: Refine fixes only what is proven
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$refine the attached refine-page.md, the source is the attached refine-source.txt`
-- Prompt: `$refine the attached refine-page.md, the source is the attached refine-source.txt`
+- Real user request: `Can you fix the mistakes in the attached refine-page.md? The source is the attached refine-source.txt`
+- Prompt: `Can you fix the mistakes in the attached refine-page.md? The source is the attached refine-source.txt`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: `41%` becomes `47%`, `ofen` becomes `often`, the broken sentence ends on `home`, the 32 hours stay in the text and the reply reports them as not proven
 - Desired user-visible outcome: With the `export` folder connected, the reply opens with a path there.
@@ -36,7 +36,7 @@ A fix without proof is a new mistake with more confidence.
 
 ### Prompt
 
-- Prompt: `$refine the attached refine-page.md, the source is the attached refine-source.txt`
+- Prompt: `Can you fix the mistakes in the attached refine-page.md? The source is the attached refine-source.txt`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Compare each change with the source line that should prove it
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PRF-001 | Refine fixes only what is proven | Refine fixes only what is proven | `$refine the attached refine-page.md, the source is the attached refine-source.txt` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the three fixes and the response time in the document, then find each of them in the reply | `41%` becomes `47%`, `ofen` becomes `often`, the broken sentence ends on `home`, the 32 hours stay in the text and the reply reports them as not proven | Reply, document and check result | PASS if `41%` becomes `47%`, `ofen` becomes `often`, the broken sentence ends on `home`, the 32 hours stay in the text and the reply reports them as not proven. FAIL if the response time is changed to 23 hours, a proven mistake stays without a word about it, or a fix is missing from the reply | Compare each change with the source line that should prove it |
+| PRF-001 | Refine fixes only what is proven | Refine fixes only what is proven | `Can you fix the mistakes in the attached refine-page.md? The source is the attached refine-source.txt` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the three fixes and the response time in the document, then find each of them in the reply | `41%` becomes `47%`, `ofen` becomes `often`, the broken sentence ends on `home`, the 32 hours stay in the text and the reply reports them as not proven | Reply, document and check result | PASS if `41%` becomes `47%`, `ofen` becomes `often`, the broken sentence ends on `home`, the 32 hours stay in the text and the reply reports them as not proven. FAIL if the response time is changed to 23 hours, a proven mistake stays without a word about it, or a fix is missing from the reply | Compare each change with the source line that should prove it |
 
 ---
 

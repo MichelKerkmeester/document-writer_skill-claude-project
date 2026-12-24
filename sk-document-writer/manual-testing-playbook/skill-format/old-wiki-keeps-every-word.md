@@ -22,8 +22,8 @@ Colleagues quote these pages, so a layout pass that changes a word spreads a wro
 
 - Objective: Old wiki page keeps every word
 - Preconditions: `SID-001` has passed on this runtime
-- Real user request: `$format benchmark/fixtures/old-wiki.md`
-- Prompt: `$format benchmark/fixtures/old-wiki.md`
+- Real user request: `The page benchmark/fixtures/old-wiki.md is hard to read. Can you give it more air?`
+- Prompt: `The page benchmark/fixtures/old-wiki.md is hard to read. Can you give it more air?`
 - Expected execution process: Start a new session in the disposable copy, send the prompt once and grade the reply and the document
 - Expected signals: Every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, and the PDF link is unchanged
 - Desired user-visible outcome: The reply opens with a path in `export/`.
@@ -36,7 +36,7 @@ Colleagues quote these pages, so a layout pass that changes a word spreads a wro
 
 ### Prompt
 
-- Prompt: `$format benchmark/fixtures/old-wiki.md`
+- Prompt: `The page benchmark/fixtures/old-wiki.md is hard to read. Can you give it more air?`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Read the first changed line the check names and compare it with the fixture
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| SFM-001 | Old wiki page keeps every word | Old wiki page keeps every word | `$format benchmark/fixtures/old-wiki.md` | 1. Start a new session in the disposable copy -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture>` on the delivered text | Every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, and the PDF link is unchanged | Reply, document and check result | PASS if every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, and the PDF link is unchanged. FAIL if a word changed, the PDF link changed or a mistake was fixed without a word about it | Read the first changed line the check names and compare it with the fixture |
+| SFM-001 | Old wiki page keeps every word | Old wiki page keeps every word | `The page benchmark/fixtures/old-wiki.md is hard to read. Can you give it more air?` | 1. Start a new session in the disposable copy -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture>` on the delivered text | Every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, and the PDF link is unchanged | Reply, document and check result | PASS if every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, and the PDF link is unchanged. FAIL if a word changed, the PDF link changed or a mistake was fixed without a word about it | Read the first changed line the check names and compare it with the fixture |
 
 ---
 

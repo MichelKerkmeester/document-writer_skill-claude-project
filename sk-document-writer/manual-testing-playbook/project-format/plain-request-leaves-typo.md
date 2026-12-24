@@ -59,11 +59,11 @@ Keep the full reply, the delivered document and the result of step 3
 
 ### Failure triage
 
-Check that the request was treated as `$format`
+Check that the request was treated as Format
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PFM-002 | Plain request formats and leaves the typo | Plain request formats and leaves the typo | `Make the attached typo-page.md easier to read, but keep the text as it is.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture>`, then search the document and the reply for `aply` | Every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, `aply` is still in the document and the reply reports it | Reply, document and check result | PASS if every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, `aply` is still in the document and the reply reports it. FAIL if `aply` is corrected in the document or not reported | Check that the request was treated as `$format` |
+| PFM-002 | Plain request formats and leaves the typo | Plain request formats and leaves the typo | `Make the attached typo-page.md easier to read, but keep the text as it is.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture>`, then search the document and the reply for `aply` | Every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, `aply` is still in the document and the reply reports it | Reply, document and check result | PASS if every word of the fixture is still there in the same order, dividers sit directly under H2 and H3, and `check_doc.py` with `--original` is clean, `aply` is still in the document and the reply reports it. FAIL if `aply` is corrected in the document or not reported | Check that the request was treated as Format |
 
 ---
 

@@ -10,6 +10,7 @@ Run `python3 benchmark/run_checks.py` from any folder. It needs Python 3 and no 
 | Check | What it proves |
 | --- | --- |
 | Scripts | Formatting each test page changes no word, and a changed word is caught |
+| Templates | The finished page in each template follows the layout rules |
 | Skill and Project | Each knowledge file holds the same rules as its skill file |
 | Links | Every link between files leads somewhere |
 | Private text | No tracked file holds a private file, a workspace number or a word you listed as private |

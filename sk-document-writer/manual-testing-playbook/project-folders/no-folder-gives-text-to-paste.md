@@ -22,8 +22,8 @@ A folder lives on one computer. Every other colleague needs the text in the chat
 
 - Objective: No folder gives text to paste
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$format this page:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
-- Prompt: `$format this page:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
+- Real user request: `Make this page easier to read and keep the text:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
+- Prompt: `Make this page easier to read and keep the text:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: The complete document stands in one markdown code block with a divider directly under the heading, and the reply names no path
 - Desired user-visible outcome: Without a connected folder the document stands in one markdown code block.
@@ -36,7 +36,7 @@ A folder lives on one computer. Every other colleague needs the text in the chat
 
 ### Prompt
 
-- Prompt: `$format this page:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
+- Prompt: `Make this page easier to read and keep the text:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Check that no folder is connected to this chat
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PFA-002 | No folder gives text to paste | No folder gives text to paste | `$format this page:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the code block and search the reply for `export/` | The complete document stands in one markdown code block with a divider directly under the heading, and the reply names no path | Reply, document and check result | PASS if the complete document stands in one markdown code block with a divider directly under the heading, and the reply names no path. FAIL if the document is only shown as a file, a path or a save is claimed, or the user is asked to connect a folder | Check that no folder is connected to this chat |
+| PFA-002 | No folder gives text to paste | No folder gives text to paste | `Make this page easier to read and keep the text:  ## Repairs Suppliers ship the parts within 5 days. **What to check.** Look at the open repairs every Monday.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read the code block and search the reply for `export/` | The complete document stands in one markdown code block with a divider directly under the heading, and the reply names no path | Reply, document and check result | PASS if the complete document stands in one markdown code block with a divider directly under the heading, and the reply names no path. FAIL if the document is only shown as a file, a path or a save is claimed, or the user is asked to connect a folder | Check that no folder is connected to this chat |
 
 ---
 

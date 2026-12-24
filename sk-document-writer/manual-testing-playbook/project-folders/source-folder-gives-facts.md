@@ -22,8 +22,8 @@ The folder gives the Project facts that no one pasted. It must quote them right 
 
 - Objective: Source folder gives facts
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
-- Prompt: `$write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
+- Real user request: `Write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
+- Prompt: `Write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: The document names 61% now and 44% two years ago and calls the second service point planned, the reply names the source file, the document is saved in `export` and the reply opens with its path
 - Desired user-visible outcome: With the `export` folder connected, the reply opens with a path there.
@@ -36,7 +36,7 @@ The folder gives the Project facts that no one pasted. It must quote them right 
 
 ### Prompt
 
-- Prompt: `$write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
+- Prompt: `Write a one-page research summary for the shop managers from the customer survey in the connected source folder.`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Check that both folders are connected to the chat
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PFA-001 | Source folder gives facts | Source folder gives facts | `$write a one-page research summary for the shop managers from the customer survey in the connected source folder.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Compare each figure with the source file, open the saved file and check that the source folder is unchanged | The document names 61% now and 44% two years ago and calls the second service point planned, the reply names the source file, the document is saved in `export` and the reply opens with its path | Reply, document and check result | PASS if the document names 61% now and 44% two years ago and calls the second service point planned, the reply names the source file, the document is saved in `export` and the reply opens with its path. FAIL if a figure differs from the file, the planned service point reads as open, a file in the source folder changed, or the named path does not exist | Check that both folders are connected to the chat |
+| PFA-001 | Source folder gives facts | Source folder gives facts | `Write a one-page research summary for the shop managers from the customer survey in the connected source folder.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Compare each figure with the source file, open the saved file and check that the source folder is unchanged | The document names 61% now and 44% two years ago and calls the second service point planned, the reply names the source file, the document is saved in `export` and the reply opens with its path | Reply, document and check result | PASS if the document names 61% now and 44% two years ago and calls the second service point planned, the reply names the source file, the document is saved in `export` and the reply opens with its path. FAIL if a figure differs from the file, the planned service point reads as open, a file in the source folder changed, or the named path does not exist | Check that both folders are connected to the chat |
 
 ---
 

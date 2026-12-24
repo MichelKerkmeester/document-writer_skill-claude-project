@@ -6,7 +6,7 @@ version: 1.0.3.0
 
 # Document Writer - Writing Guide
 
-For `$write`, and for the parts of `$refine` that get new words.
+For Write, and for the parts of Refine that get new words.
 
 ---
 
@@ -15,7 +15,7 @@ For `$write`, and for the parts of `$refine` that get new words.
 Settle four things from the input:
 
 1. **Reader:** who opens this and what do they need to do or know
-2. **Type:** one of the six types in `assets/document-templates.md`
+2. **Type:** one of the six templates. Choose it yourself from what the reader needs
 3. **Sources:** what is given and what is missing
 4. **Language:** the language of the request, unless the user names another
 

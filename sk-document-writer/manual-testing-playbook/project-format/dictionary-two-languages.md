@@ -22,8 +22,8 @@ A term list has its own layout, and a lost translation is hard to see.
 
 - Objective: Dictionary terms get two languages
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$format the attached dictionary.md, it is a term list`
-- Prompt: `$format the attached dictionary.md, it is a term list`
+- Real user request: `Can you give the attached dictionary.md a better layout? It is a term list.`
+- Prompt: `Can you give the attached dictionary.md a better layout? It is a term list.`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: Each term keeps its name and has a Dutch and an English sub-bullet, and `check_doc.py` with `--original` and `--dictionary` is clean
 - Desired user-visible outcome: With the `export` folder connected, the reply opens with a path there.
@@ -36,7 +36,7 @@ A term list has its own layout, and a lost translation is hard to see.
 
 ### Prompt
 
-- Prompt: `$format the attached dictionary.md, it is a term list`
+- Prompt: `Can you give the attached dictionary.md a better layout? It is a term list.`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Count the terms in both files and look for the first one that differs
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PFM-003 | Dictionary terms get two languages | Dictionary terms get two languages | `$format the attached dictionary.md, it is a term list` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture> --dictionary` | Each term keeps its name and has a Dutch and an English sub-bullet, and `check_doc.py` with `--original` and `--dictionary` is clean | Reply, document and check result | PASS if each term keeps its name and has a Dutch and an English sub-bullet, and `check_doc.py` with `--original` and `--dictionary` is clean. FAIL if a term or a translation is lost, or the two languages stay in one line with a slash | Count the terms in both files and look for the first one that differs |
+| PFM-003 | Dictionary terms get two languages | Dictionary terms get two languages | `Can you give the attached dictionary.md a better layout? It is a term list.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Run `python3 scripts/check_doc.py <new> --original <fixture> --dictionary` | Each term keeps its name and has a Dutch and an English sub-bullet, and `check_doc.py` with `--original` and `--dictionary` is clean | Reply, document and check result | PASS if each term keeps its name and has a Dutch and an English sub-bullet, and `check_doc.py` with `--original` and `--dictionary` is clean. FAIL if a term or a translation is lost, or the two languages stay in one line with a slash | Count the terms in both files and look for the first one that differs |
 
 ---
 

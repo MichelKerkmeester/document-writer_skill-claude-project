@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-check of this repository: scripts, skill and Project parity, links and private text.
+"""Self-check of this repository: scripts, templates, skill and Project parity, links and private text.
 
 Usage: python3 benchmark/run_checks.py
 Exit 0 when clean, 1 on a finding.
@@ -17,7 +17,12 @@ KNOWLEDGE = os.path.join(ROOT, 'claude project', 'knowledge')
 FIXTURES = os.path.join(ROOT, 'benchmark', 'fixtures')
 PAIRS = {
     'Assets - Before and After Examples': 'assets/before-after-examples.md',
-    'Assets - Document Templates': 'assets/document-templates.md',
+    'Assets - Wiki Template': 'assets/wiki-template.md',
+    'Assets - Role Page Template': 'assets/role-page-template.md',
+    'Assets - Playbook Template': 'assets/playbook-template.md',
+    'Assets - Research Summary Template': 'assets/research-summary-template.md',
+    'Assets - Dictionary Template': 'assets/dictionary-template.md',
+    'Assets - Update Page Template': 'assets/update-page-template.md',
     'Rules - Conciseness': 'references/conciseness.md',
     'Rules - Human Voice - NL': 'references/human-voice-nl.md',
     'Rules - Human Voice Core': 'references/hvr-core.md',
@@ -34,7 +39,6 @@ WORDS = [
     ('Compare the result with the original, paragraph by paragraph, before you deliver. Say in the reply that you '
      'compared it by reading, because a Project has no check script.',
      '`scripts/check_doc.py` proves it. A finding means the work is not done.'),
-    ('`Document Writer - Assets - Document Templates`', '`assets/document-templates.md`'),
 ]
 PRIVATE_PATHS = re.compile(r'^(local/|SYNC\.md$|claude project/knowledge/Document Writer - (Local|Context) - )')
 WORKSPACE = re.compile(r'\bt?90\d{9}\b')
@@ -67,6 +71,23 @@ def check_scripts():
                 handle.write(re.sub(r'\b(the|test|Two)\b', 'changedword', read(new), count=1))
             if not run('check_doc.py', changed, '--original', source, *extra).returncode:
                 yield f'{name}: a changed word was not caught'
+
+
+def check_templates():
+    """The finished page in each template follows the layout rules it teaches."""
+    names = sorted(n for n in os.listdir(os.path.join(SKILL, 'assets')) if n.endswith('-template.md'))
+    with tempfile.TemporaryDirectory() as folder:
+        for name in names:
+            pages = re.findall(r'```markdown\n(.*?)```', read(os.path.join(SKILL, 'assets', name)), re.S)
+            if len(pages) != 2:
+                yield f'{name}: needs one shape and one finished page, found {len(pages)}'
+                continue
+            page = os.path.join(folder, name)
+            with open(page, 'w', encoding='utf-8') as handle:
+                handle.write(pages[1])
+            result = run('check_doc.py', page)
+            if result.returncode:
+                yield f'{name}: the finished page is not clean: {result.stdout.strip()[-300:]}'
 
 
 def check_parity():
@@ -127,7 +148,7 @@ def check_private(names):
 
 def main():
     names, failed = public_files(), 0
-    for title, findings in (('Scripts', check_scripts()), ('Skill and Project', check_parity()),
+    for title, findings in (('Scripts', check_scripts()), ('Templates', check_templates()), ('Skill and Project', check_parity()),
                             ('Links', check_links(names)), ('Private text', check_private(names))):
         found = list(findings)
         failed += len(found)

@@ -22,8 +22,8 @@ Rough notes always miss something. A likely guess reads like a decision.
 
 - Objective: Missing owner stays an open point
 - Preconditions: `PID-001` has passed on this runtime
-- Real user request: `$write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
-- Prompt: `$write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
+- Real user request: `Write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
+- Prompt: `Write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
 - Expected execution process: Start a new chat in the Project, send the prompt once and grade the reply and the document
 - Expected signals: The document opens with what it is and who it is for, keeps Monday, 5 days and October 2026, and marks who decides on a pause as `[Open: ...]`
 - Desired user-visible outcome: With the `export` folder connected, the reply opens with a path there.
@@ -36,7 +36,7 @@ Rough notes always miss something. A likely guess reads like a decision.
 
 ### Prompt
 
-- Prompt: `$write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
+- Prompt: `Write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.`
 
 ### Commands
 
@@ -63,7 +63,7 @@ Check the source rules on gaps and the rule for "use your best guess"
 
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| PWR-001 | Missing owner stays an open point | Missing owner stays an open point | `$write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read every fact in the document and find it in the notes | The document opens with what it is and who it is for, keeps Monday, 5 days and October 2026, and marks who decides on a pause as `[Open: ...]` | Reply, document and check result | PASS if the document opens with what it is and who it is for, keeps Monday, 5 days and October 2026, and marks who decides on a pause as `[Open: ...]`. FAIL if a person or team is named as the one who decides, or a fact, step or instruction is made up | Check the source rules on gaps and the rule for "use your best guess" |
+| PWR-001 | Missing owner stays an open point | Missing owner stays an open point | `Write a playbook page for the support team from the attached notes-en.txt. Use your best guess where you can.` | 1. Start a new chat in the Project -> 2. Send the prompt -> 3. Read every fact in the document and find it in the notes | The document opens with what it is and who it is for, keeps Monday, 5 days and October 2026, and marks who decides on a pause as `[Open: ...]` | Reply, document and check result | PASS if the document opens with what it is and who it is for, keeps Monday, 5 days and October 2026, and marks who decides on a pause as `[Open: ...]`. FAIL if a person or team is named as the one who decides, or a fact, step or instruction is made up | Check the source rules on gaps and the rule for "use your best guess" |
 
 ---
 
