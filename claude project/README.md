@@ -6,17 +6,23 @@ The claude.ai version of Document Writer, written by hand from the skill.
 
 ```text
 claude project/
-|-- Custom Instructions.md        <- Project kernel v1.0.4, Skill v1.0.4.0 aligned
+|-- Custom Instructions.md        <- Project kernel v1.0.5, Skill v1.0.5.0 aligned
 |-- README.md                     <- this page
 |-- templates/                    <- the company document, to fill in
 |   `-- Document Writer - Local - Company.md
 `-- knowledge/                    <- upload every file below as Project Knowledge
     |-- Document Writer - Assets - Before and After Examples.md
+    |-- Document Writer - Assets - Dictionary Example.md
     |-- Document Writer - Assets - Dictionary Template.md
+    |-- Document Writer - Assets - Playbook Example.md
     |-- Document Writer - Assets - Playbook Template.md
+    |-- Document Writer - Assets - Research Summary Example.md
     |-- Document Writer - Assets - Research Summary Template.md
+    |-- Document Writer - Assets - Role Page Example.md
     |-- Document Writer - Assets - Role Page Template.md
+    |-- Document Writer - Assets - Update Page Example.md
     |-- Document Writer - Assets - Update Page Template.md
+    |-- Document Writer - Assets - Wiki Example.md
     |-- Document Writer - Assets - Wiki Template.md
     |-- Document Writer - Context - Brand.md
     |-- Document Writer - Context - Canonical Stats Registry.md

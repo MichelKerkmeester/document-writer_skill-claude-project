@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Playbook or Guide Template"
 description: "Shape, guidance and example for a page that shows how to do something step by step."
-version: 1.0.0.0
+version: 1.0.5.0
 ---
 
 # Document Writer - Playbook or Guide Template
@@ -110,17 +110,87 @@ Leave out what the user did not give in the block at the top. Never make up a ve
 
 ## 4. HOW TO FILL EACH PART
 
-- **When to use this:** the trigger in one or two sentences. Leave it out when the takeaway already says it
-- **Before you start:** only what stops the reader halfway when it is missing
-- **Steps:** start each heading with a verb. One action per step, and a new step when the owner changes. Very short steps can be a numbered list under one H2, without an H3 each
-- **Who and Done when:** only with an answer in the sources. Name one owner once at the top when the same person does everything
-- **Choices:** put them inside the step where they come up, as bullets with a bold start. Never add a table
-- **When something goes wrong:** problems from the sources only. A likely problem without a source stays out
-- **Example:** only a case the user gave. Never make one up on a company page
+### Title and opening block
+
+The title says what the reader wants to do, such as "How to take back a lease bike". The opening block says in one line where the process starts and ends. Status, version and date go there only when the user gives them.
+
+### Takeaway
+
+Two sentences: what the reader can do after this page, and when they need it. When the process starts on a later date, that date stands here.
+
+- **Weak:** "This playbook outlines the return process and its various phases."
+- **Better:** "This guide shows how to take back a lease bike. Follow it in this order each time a customer returns one."
+
+### When to use this
+
+The event that starts the process, and the cases that follow another route. Leave this section out when the takeaway already says it.
+
+### Before you start
+
+Only what stops the reader halfway when it is missing, such as access, a form or an approval. Leave out things everybody has.
+
+### Steps
+
+Start each heading with a verb and give each step one action. Begin a new step when the owner changes or when the reader has to wait. Write the action first, then how, then the limit. Speak to the owner of the step. When someone else acts, such as the customer, name them: "The customer takes their own bag off the bike."
+
+- **Weak:** "Photos: damage should be documented properly."
+- **Better:** "Take photos of the damage from all sides."
+
+Short steps can be one numbered list under a single H2, without an H3 each. Name one owner at the top when the same person does everything.
+
+### Who, Deadline and Done when
+
+Short field lines under the step, only with an answer in the sources. "Done when" is something the reader can see, such as "the app shows the bike as in stock". Count a deadline from a clear moment: "within 3 days after the check".
+
+### Choices
+
+Put a choice inside the step where it comes up, as bullets with a bold start. Name the condition first and the action second. Check that every case has a line. When the sources miss one, such as a customer who never answers, make that an open point in the step.
+
+### When something goes wrong
+
+Problems from the sources, in the words the reader would use. Give the action and who helps. A likely problem without a source stays out. A problem that belongs to one step stands in that step.
+
+### Example
+
+A real case the user gave, from start to end. Never make one up on a company page.
+
+### Still open
+
+Each gap with the step it blocks, and who can answer it when the sources name that person. Ideas nobody decided on do not become steps. Put them here as an idea, or leave them out and name them in the reply.
 
 ---
 
-## 5. EXAMPLE
+## 5. SHORT AND LONG VERSIONS
+
+**Up to about six short steps.** One numbered list, without a heading per step. Put choices as sub-bullets under the step.
+
+**One to two screens.** The normal size: one H3 per step with one to three sentences and the field lines.
+
+**A long process.** Group the steps in phases:
+
+1. Give each phase an H2 and each step an H3, and number the steps through the whole page
+2. Start each phase with its owner and its deadline when one person or team does all of it
+3. Put a short overview above the first phase: one line per phase with its owner
+4. Keep the exact messages people send in code blocks, so they can be copied
+
+**Several owners who read only their part.** Keep one page, because the order is what they share. Make sure each step names its owner in the same way, so people can search for their team.
+
+**A meeting transcript as the source.** Read it to the end before you write. Later decisions replace earlier ones, also when nobody says so. Take the last number and the last date.
+
+---
+
+## 6. COMMON MISTAKES
+
+- **Two actions in one step.** "Check the frame number and take photos" hides the moment to stop. Make two steps
+- **A step that only sounds logical.** "Inform the customer" fits in every process. Without a source it is made up
+- **A deadline without a start.** "Within 3 days" after what? Take the start from the source or make it an open point
+- **"Contact the relevant team".** Name the team, or write that the source does not
+- **An idea turned into a rule.** "Maybe we could give a voucher" is not a step. Keep it as an idea
+- **A lost exception.** The normal route is complete and the one sentence about e-bikes is gone. Look for "except", "only", "unless" and "but" in the source before you finish
+
+---
+
+## 7. EXAMPLE
 
 Notes from the user:
 
@@ -173,7 +243,7 @@ The problem in the notes belongs to step 1, so it stands there and not in a sect
 
 ---
 
-## 6. CHECK BEFORE DELIVERY
+## 8. CHECK BEFORE DELIVERY
 
 1. Someone who never did this can follow the steps from top to bottom
 2. Every step is one action and starts with a verb

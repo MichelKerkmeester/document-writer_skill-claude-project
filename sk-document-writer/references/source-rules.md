@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Source Rules"
 description: "Where facts come from, how gaps are marked and how a text fix is proven."
-version: 1.0.3.0
+version: 1.0.5.0
 ---
 
 # Document Writer - Source Rules
@@ -48,6 +48,11 @@ When two sources disagree, use the newest one with a clear owner and name the co
 3. Fix it when the source or the document itself proves the right text
 4. Tell the user which words you wrote yourself and what they are based on
 5. Leave a mistake you cannot prove and report it
+
+Two things look like proof and are none:
+
+- **The source says nothing about a sentence.** It stays word for word, and the user hears that the source does not hold it. Never delete or add a sentence to make the document equal to the source
+- **The source doubts its own figure,** with words such as "still checking" or "not final". The document keeps its figure, and the user hears both
 
 A sentence that breaks off at the end of a page often continues on the next page. Check there first and join the halves.
 

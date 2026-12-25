@@ -20,7 +20,8 @@ description: "The skill package: three modes, a formatter, a word check and a Cl
 | `references/hvr-core.md`, `human-voice-rules.md`, `human-voice-nl.md`, `conciseness.md` | What never to write, in English and Dutch, and how to keep a text short |
 | `../local/company.md` | Your own company file. It is private and optional |
 | `assets/` | One template for each of the six document types, and short examples |
-| `manual-testing-playbook/` | 25 test scenarios: `S` IDs for the skill, `P` IDs for the Claude Project |
+| `assets/examples/` | One full example per type: raw source, finished page and reasons |
+| `manual-testing-playbook/` | 39 test scenarios, 14 of them on large documents: `S` IDs for the skill, `P` IDs for the Claude Project |
 | `changelog/` | One entry per release |
 
 ---

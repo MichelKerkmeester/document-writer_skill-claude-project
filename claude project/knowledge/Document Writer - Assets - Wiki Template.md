@@ -111,18 +111,81 @@ Leave out what the user did not give in the block at the top. Never make up a ve
 
 ## 4. HOW TO FILL EACH PART
 
-- **Takeaway:** a reader who stops here still knows what the subject is
-- **What it is:** no history first. Say what it is, then why it exists
-- **Who it is for:** only when groups get something different. Otherwise the takeaway covers it
-- **How it works:** one H3 per part. Give each part a name the reader would search for. With one part, leave out the H3
-- **Limits and exceptions:** the place for terms, prices and exceptions. Keep a number and its condition in the same sentence
-- **Common questions:** only questions that stand in the sources. Never think of new ones
-- **What to remember:** three to five facts, and only on a page that is long enough to need them
-- **Sources:** what the page is based on. Leave it out when the user is the only source
+### Title and opening block
+
+The title is the subject in the words people search for, such as "Loan bikes". Leave out "Information about" and "Everything you need to know". The opening block says in one line what the page is. Status, version and date go there only when the user gives them.
+
+### Takeaway
+
+Two sentences. The first says what the subject is and for whom, with the one fact people look up most. The second says what the reader finds on the page. A reader who stops here still knows the answer.
+
+- **Weak:** "This page contains information about our loan bike service and its background."
+- **Better:** "A lease customer whose repair takes longer than 2 days gets a free loan bike. This page tells you who qualifies and which limits apply."
+
+### What it is
+
+Say what it is first, then why it exists. History comes last and only when it explains a rule that still holds. When the subject is easily confused with another one, name the difference here in one sentence.
+
+### Who it is for
+
+Use this section only when groups get something different. Give each group one bullet with what it gets or must do. When everybody gets the same, the takeaway covers it and this section goes.
+
+### How it works
+
+Give each part its own H3, in the order the reader meets it. Use a name the reader would search for, such as "Pick-up at the shop" and not "Logistics". Start each part with what happens and put the reason after it. With one part, leave out the H3.
+
+Explain in prose and list only what is a real list, such as documents to bring. A part that turns into numbered steps for one person belongs in a playbook. Give the outcome here and link to that page when it exists.
+
+### Limits and exceptions
+
+This is the place for terms, prices, maximums and cases that fall outside. Keep a number and its condition in the same sentence, because colleagues copy single lines.
+
+- **Weak:** "The customer pays €50."
+- **Better:** "The customer pays the first €50 of any damage."
+
+### Common questions
+
+Only questions that stand in the sources, in the words of the person who asks. The answer comes first and the reason follows. Leave out a question the page already answers higher up.
+
+### What to remember
+
+Three to five facts with their scope, on a page that takes more than two minutes to read. Every fact also stands higher on the page, word for word the same number.
+
+### Still open and Sources
+
+Each open point says what is missing and who can answer it, when the sources name that person. Sources lists what the page is based on, with owner and date. Leave Sources out when the user is the only source.
 
 ---
 
-## 5. EXAMPLE
+## 5. SHORT AND LONG VERSIONS
+
+**A few lines of notes.** Use the title, the takeaway and one or two sections. A page of 100 words is finished when the notes hold no more.
+
+**One to two screens.** The normal size. Use "What it is", "How it works" and "Limits and exceptions", and add the others when the sources fill them.
+
+**A large subject.** Keep one page as long as one reader needs all of it. Split it when different readers come for different parts:
+
+1. Make the first page the overview, with the takeaway, the parts in one line each and the limits that hold everywhere
+2. Give each part its own page with its own H1 and its own takeaway
+3. Put each fact on one page only and let the other pages point to it by name
+4. Tell the user which pages you made and why
+
+**An old wiki as the source.** Copy what still holds, mark what the new input replaces and list what you left out. An old page often says one thing twice with different numbers. That is a conflict, so handle it as the source rules say.
+
+---
+
+## 6. COMMON MISTAKES
+
+- **History before the answer.** The page opens with how the service started and the rule follows on the second screen. Move the rule up
+- **A heading that hides the content.** "Other information" and "General" tell nothing. Name the content, or move the lines to the section they belong to
+- **A number without its condition.** "14 days" can be a maximum, a deadline or an average. Write which one it is
+- **Two words for one thing.** "Loan bike", "replacement bike" and "courtesy bike" on one page look like three services. Choose the company's word and keep it
+- **Made-up questions.** A list of questions nobody asked looks complete and holds guesses
+- **A likely reason.** The notes give a rule without its reason, and the page adds one. Leave the reason out or make it an open point
+
+---
+
+## 7. EXAMPLE
 
 Notes from the user:
 
@@ -175,7 +238,7 @@ The notes hold no common questions and no sources, so those sections are gone. T
 
 ---
 
-## 6. CHECK BEFORE DELIVERY
+## 8. CHECK BEFORE DELIVERY
 
 1. The first paragraph says what the subject is without the rest of the page
 2. Every limit, price and number has its condition next to it

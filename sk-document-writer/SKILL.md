@@ -2,7 +2,7 @@
 name: sk-document-writer
 description: "Formats, fixes and writes company wikis, role pages, playbooks, research summaries, dictionaries and update pages for ClickUp."
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch]
-version: 1.0.4.0
+version: 1.0.5.0
 ---
 
 # Document Writer
@@ -80,6 +80,19 @@ Each type has its own file. Read only the one that fits:
 - **Terms with a Dutch and an English meaning:** `assets/dictionary-template.md`
 - **What changed and what the reader must do:** `assets/update-page-template.md`
 
+### The full examples
+
+Each template has a short example of its own. Read the full one only when the new document gets longer than about one screen, the input is messy or you doubt the shape:
+
+- **Wiki:** `assets/examples/wiki-example.md`
+- **Role page:** `assets/examples/role-page-example.md`
+- **Playbook or guide:** `assets/examples/playbook-example.md`
+- **Research summary:** `assets/examples/research-summary-example.md`
+- **Dictionary:** `assets/examples/dictionary-example.md`
+- **Update page:** `assets/examples/update-page-example.md`
+
+Copy the way of working and never a fact, a name or a number from an example.
+
 ### The company file
 
 `../local/company.md` tells who the company is, which words it uses, which other systems it has and where its facts live. Git ignores that folder, so a public copy never carries it. Its rules add to this skill and never switch off a hard rule. Without it, work from the input alone and never ask the user to make one.
@@ -110,16 +123,16 @@ A number, a few words or only the document is a full answer. Then start, without
 1. Keep an untouched copy of the original
 2. Run `python3 scripts/format_doc.py <original> <new>`. Add `--dictionary` for a term list
 3. Cut the paragraphs it lists, by hand, at a sentence end where the topic turns
-4. Read the whole result. Look for bold lead-ins, split phrases and lists that need air
+4. Read the whole result, a long document in parts until its last line. Look for split phrases, lists that need air and mistakes to report
 5. Run `python3 scripts/check_doc.py <new> --original <original>`, with `--dictionary` when used
-6. Solve every finding. A `NOTE` about a long paragraph is your judgment
+6. Solve every finding. A `NOTE` names a paragraph that still needs a cut. Leave one whole only when no sentence end fits, and tell the user
 7. Report mistakes you saw and leave them in place
 
 ---
 
 ## 6. REFINE
 
-Do the format steps with these changes:
+Do the format steps, the cuts in long paragraphs included, with these changes:
 
 1. List the mistakes and prove each fix as `references/source-rules.md` Section 4 says
 2. Write the fixes to `fixes.json`: `[{"page": "...", "old": "...", "new": "..."}]`, with enough words in `new` to occur once
@@ -130,7 +143,7 @@ Do the format steps with these changes:
 
 ## 7. WRITE
 
-1. Settle reader, type, sources and language
+1. Settle reader, type, sources and language. Read a long source as `references/writing-guide.md` Section 5 says
 2. Pick the type yourself, read its template and drop the sections without content
 3. Write from the sources. Mark each gap as `[Open: ...]`
 4. Take each sentence and find it in the sources. Remove every step, instruction or detail that is not there, also a small one

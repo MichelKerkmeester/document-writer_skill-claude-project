@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Research Summary Template"
 description: "Shape, guidance and example for a page about what a study found and what it means."
-version: 1.0.0.0
+version: 1.0.5.0
 ---
 
 # Document Writer - Research Summary Template
@@ -107,17 +107,89 @@ Leave out what the user did not give in the block at the top. Never make up a ve
 
 ## 4. HOW TO FILL EACH PART
 
-- **Takeaway:** the most important finding and not a description of the report
-- **The study:** field lines that stay together. Leave out a line without an answer, except the year and the number of people: mark those as open
-- **What it found:** three to six findings, the most useful one first. The heading is the finding itself, such as "Riders renew because of the repair service"
-- **Figures:** copy them exactly, with their group and year. "61% of riders" is wrong when the study asked 200 riders in one city. Never add up or compare figures from different studies as if they were one
-- **What it does not prove:** a pattern is not a cause. Say so when the study only shows that two things go together
-- **What it means for us:** only conclusions the user or a source gives. Without them the section goes, and the reply can offer to add it
-- **Quotes:** exact words only, with who said it as far as the study allows
+### Title and opening block
+
+The title is the question the study answers, such as "Why riders lease and why they stop". The opening block names the study and its year in one line.
+
+### Takeaway
+
+The most important finding with its figure and its group, then what it means for the reader. Describe the result and never the report.
+
+- **Weak:** "In 2026 a survey was held to gain insight into the wishes of riders."
+- **Better:** "In our survey of 212 lease riders, 58% use their bike for work every day. Moving house is the main reason to stop leasing, with 31%."
+
+### The study
+
+Field lines that stay together: name, who did it, when, who took part and how. Leave out a line without an answer, except the year and the number of people. Mark those as open, because a figure without them cannot be weighed.
+
+Give the number of people who answered and not only the number who were asked. When the study has a survey and interviews, give both numbers.
+
+### What it found
+
+Three to six findings, the most useful one first. The heading is the finding itself as a full sentence, such as "Riders renew because of the repair service". Under it come the figure with its group, then what it says in plain words.
+
+Copy figures exactly. "61% of riders" is wrong when the study asked 200 riders in one city. When a percentage covers a smaller group than the whole study, name that group in the same sentence.
+
+- **Weak:** "34% leave because they move house."
+- **Better:** "Of the 90 riders who want to stop, 34% name moving house."
+
+### Comparisons
+
+Compare two years or two groups only when the study asked the same question to the same kind of group. When it did not, say so next to the comparison or leave the comparison out. Never add up figures from different studies.
+
+### What it does not prove
+
+Look for these limits in the method, the footnotes and the appendix, because a summary in the report often skips them:
+
+- A group that hardly answered, or was never asked
+- Two figures about one subject that differ
+- A pattern the study cannot explain. Two things that go together are not cause and effect
+- A question that was not asked, although the conclusion needs it
+
+### What it means for us
+
+Only conclusions the user or a source gives, marked as ours and not as the study's. An idea stays an idea until someone decides. Without conclusions the section goes, and the reply can offer to add it.
+
+### Quotes
+
+Exact words only, with who said it as far as the study allows. One or two quotes that make a finding clear are enough. A quote is never proof of how many people think so.
+
+### Still open and Sources
+
+Open points are questions the reader needs answered before they can use a finding. Sources gives the study, the year and the page or chapter of the figures.
 
 ---
 
-## 5. EXAMPLE
+## 5. SHORT AND LONG VERSIONS
+
+**A few figures in a message.** The takeaway, "The study" with what is known, and the findings as bullets. Mark the missing number of people as open.
+
+**One to two screens.** The normal size. Use three to six findings, the limits and the conclusions the sources give.
+
+**A report of many pages.** The summary stays short, whatever the length of the report:
+
+1. Read the whole report, the method and the appendix included, before you choose
+2. Write down every figure with its group and its place in the report
+3. Choose the findings that matter for the reader and the decision. Leave out the rest and say in the reply which subjects you left out
+4. Check each chosen figure against its table, because the text and the table can differ
+
+**Several studies on one question.** Give each finding its own study and year in the sentence. Put the studies together in one list under "The studies". Where they disagree, show both figures and say what differs in the way they asked.
+
+---
+
+## 6. COMMON MISTAKES
+
+- **The study speaks for everyone.** "Riders want more colours" becomes "of the 212 riders who answered, 40% want more colours"
+- **A figure loses its group.** The percentage of people who leave is copied as a percentage of all people
+- **A cause that nobody proved.** "Slow repairs make riders unhappy" becomes "riders with a slow repair gave a lower score"
+- **A growth that is not there.** Last year's study asked another group, so 41% to 47% is no growth
+- **A small difference as news.** Two groups that differ by one point are about equal, unless the study says the difference counts
+- **An idea reads as a decision.** "We introduce a pause option" becomes "marketing wants to look at a pause option"
+- **Everything is in it.** Twenty findings on a page hide the three that matter
+
+---
+
+## 7. EXAMPLE
 
 Notes from the user:
 
@@ -177,7 +249,7 @@ The idea of marketing stands apart from the findings and is marked as ours. The 
 
 ---
 
-## 6. CHECK BEFORE DELIVERY
+## 8. CHECK BEFORE DELIVERY
 
 1. Every figure matches the source to the digit and has its group and year
 2. Findings, conclusions and ideas cannot be mistaken for each other

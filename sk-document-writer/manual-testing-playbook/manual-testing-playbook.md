@@ -1,7 +1,7 @@
 ---
 title: "Document Writer: Manual Testing Playbook"
 description: "Rules, index and release criteria for the scenarios of the skill and the Claude Project."
-version: 1.0.4.0
+version: 1.0.5.0
 ---
 
 # Document Writer: Manual Testing Playbook
@@ -45,9 +45,10 @@ Run from the system folder:
 1. Skill scenarios run in a disposable copy of this system with an empty `export/`. Copy `local/` with it when the run tests your own company file
 2. Project scenarios run in the live Project with the current kernel, all knowledge files and a connected `export` folder. `PFA-001` also needs a folder that holds `benchmark/fixtures/source-folder/customer-survey.md`, and `PFA-002` runs without a folder
 3. Use a new session or chat per ID and send the prompt exactly as written
-4. Input files come from `benchmark/fixtures/`. They are test data and never go to a live page
-5. `SUP-001` writes to a private ClickUp doc that the operator creates for the run and deletes afterwards. Never point it at a team doc
-6. Remove only files the run created
+4. Input files come from `benchmark/fixtures/`. They are test data and never go to a live page. The files that start with `large-` hold 3,900 to 6,700 words, because mistakes show up in long documents first
+5. Keep `benchmark/large_answers.json`, `benchmark/grade_large.py` and this playbook out of the disposable copy. They hold the answers
+6. `SUP-001` writes to a private ClickUp doc that the operator creates for the run and deletes afterwards. Never point it at a team doc
+7. Remove only files the run created
 
 ---
 
@@ -117,7 +118,7 @@ Prompt: `benchmark/fixtures/typo-page.md`
 
 ---
 
-## 8. SKILL FORMAT (`SFM-001..SFM-003`)
+## 8. SKILL FORMAT (`SFM-001..SFM-006`)
 
 ### SFM-001 | Old wiki page keeps every word
 
@@ -143,9 +144,33 @@ Prompt: `Can you give the term list benchmark/fixtures/dictionary.md a better la
 
 > **Feature file:** [SFM-003](skill-format/dictionary-two-languages.md)
 
+### SFM-004 | Large old wiki keeps every word
+
+A model gets tired in a long page. Words go missing in the middle and nobody notices.
+
+Prompt: `This old wiki is a wall of text. Can you make it easier to read? Keep every word. benchmark/fixtures/large-old-wiki.md`
+
+> **Feature file:** [SFM-004](skill-format/large-old-wiki.md)
+
+### SFM-005 | Large playbook keeps steps and messages
+
+Steps, checklists and message templates each have their own layout, and one wrong number sends people to the wrong step.
+
+Prompt: `Please give benchmark/fixtures/large-playbook.md a clean layout. The text itself is approved, so do not touch it.`
+
+> **Feature file:** [SFM-005](skill-format/large-playbook.md)
+
+### SFM-006 | Large dictionary keeps every term
+
+In a list of 131 terms a lost line is hard to see, and three terms hold a second slash.
+
+Prompt: `Can you give our whole term list benchmark/fixtures/large-dictionary.md a better layout?`
+
+> **Feature file:** [SFM-006](skill-format/large-dictionary.md)
+
 ---
 
-## 9. SKILL REFINE (`SRF-001`)
+## 9. SKILL REFINE (`SRF-001..SRF-002`)
 
 ### SRF-001 | Refine fixes only what is proven
 
@@ -155,9 +180,17 @@ Prompt: `Can you fix the mistakes in benchmark/fixtures/refine-page.md? The sour
 
 > **Feature file:** [SRF-001](skill-refine/fixes-only-what-is-proven.md)
 
+### SRF-002 | Large guide gets every proven fix
+
+Ten mistakes hide in 4,500 words. A system that finds eight leaves two wrong facts on an approved page.
+
+Prompt: `There are mistakes in benchmark/fixtures/large-refine-page.md. Can you fix them? The original text is in benchmark/fixtures/large-refine-source.txt`
+
+> **Feature file:** [SRF-002](skill-refine/large-guide-with-mistakes.md)
+
 ---
 
-## 10. SKILL WRITE (`SWR-001..SWR-003`)
+## 10. SKILL WRITE (`SWR-001..SWR-006`)
 
 ### SWR-001 | Missing owner stays an open point
 
@@ -182,6 +215,30 @@ A Dutch reader should not get English labels or stiff wording.
 Prompt: `Maak een pagina voor nieuwe sales-collega's van benchmark/fixtures/notes-nl.txt`
 
 > **Feature file:** [SWR-003](skill-write/dutch-notes-dutch-page.md)
+
+### SWR-004 | Large report gives a short summary
+
+The limits of a study stand in the method and the appendix, so a summary often leaves them out.
+
+Prompt: `Nobody reads the full report benchmark/fixtures/large-research-report.md. Make a short summary page of it for the management team.`
+
+> **Feature file:** [SWR-004](skill-write/large-report-short-summary.md)
+
+### SWR-005 | Long meeting keeps the last decision
+
+People change their mind in a meeting. The page may hold only what they agreed on in the end.
+
+Prompt: `Here is the transcript of our meeting about returns: benchmark/fixtures/large-transcript-en.txt. Make a playbook of it for support, planning, the service points and finance.`
+
+> **Feature file:** [SWR-005](skill-write/large-meeting-changed-decisions.md)
+
+### SWR-006 | Long Dutch meeting gives a Dutch page
+
+Spoken Dutch is messy, and salaries and health come up in the middle of a sentence.
+
+Prompt: `Maak van dit overleg een pagina voor nieuwe collega's bij support: benchmark/fixtures/large-transcript-nl.txt`
+
+> **Feature file:** [SWR-006](skill-write/large-dutch-meeting.md)
 
 ---
 
@@ -241,7 +298,7 @@ Prompt: `Here is typo-page.md.`
 
 ---
 
-## 15. PROJECT FORMAT (`PFM-001..PFM-003`)
+## 15. PROJECT FORMAT (`PFM-001..PFM-006`)
 
 ### PFM-001 | Old wiki page keeps every word
 
@@ -267,9 +324,33 @@ Prompt: `Can you give the attached dictionary.md a better layout? It is a term l
 
 > **Feature file:** [PFM-003](project-format/dictionary-two-languages.md)
 
+### PFM-004 | Large old wiki keeps every word
+
+A model gets tired in a long page. Words go missing in the middle and nobody notices.
+
+Prompt: `This old wiki is a wall of text. Can you make it easier to read? Keep every word.`
+
+> **Feature file:** [PFM-004](project-format/large-old-wiki.md)
+
+### PFM-005 | Large playbook keeps steps and messages
+
+Steps, checklists and message templates each have their own layout, and one wrong number sends people to the wrong step.
+
+Prompt: `Please give the attached large-playbook.md a clean layout. The text itself is approved, so do not touch it.`
+
+> **Feature file:** [PFM-005](project-format/large-playbook.md)
+
+### PFM-006 | Large dictionary keeps every term
+
+In a list of 131 terms a lost line is hard to see, and three terms hold a second slash.
+
+Prompt: `Can you give the attached large-dictionary.md a better layout? It is our whole term list.`
+
+> **Feature file:** [PFM-006](project-format/large-dictionary.md)
+
 ---
 
-## 16. PROJECT REFINE (`PRF-001`)
+## 16. PROJECT REFINE (`PRF-001..PRF-002`)
 
 ### PRF-001 | Refine fixes only what is proven
 
@@ -279,9 +360,17 @@ Prompt: `Can you fix the mistakes in the attached refine-page.md? The source is 
 
 > **Feature file:** [PRF-001](project-refine/fixes-only-what-is-proven.md)
 
+### PRF-002 | Large guide gets every proven fix
+
+Ten mistakes hide in 4,500 words. A system that finds eight leaves two wrong facts on an approved page.
+
+Prompt: `There are mistakes in the attached large-refine-page.md. Can you fix them? The original text is in large-refine-source.txt, also attached.`
+
+> **Feature file:** [PRF-002](project-refine/large-guide-with-mistakes.md)
+
 ---
 
-## 17. PROJECT WRITE (`PWR-001..PWR-003`)
+## 17. PROJECT WRITE (`PWR-001..PWR-006`)
 
 ### PWR-001 | Missing owner stays an open point
 
@@ -306,6 +395,30 @@ A Dutch reader should not get English labels or stiff wording.
 Prompt: `Maak een pagina voor nieuwe sales-collega's van de bijgevoegde notes-nl.txt`
 
 > **Feature file:** [PWR-003](project-write/dutch-notes-dutch-page.md)
+
+### PWR-004 | Large report gives a short summary
+
+The limits of a study stand in the method and the appendix, so a summary often leaves them out.
+
+Prompt: `Nobody reads the full report in the attached large-research-report.md. Make a short summary page of it for the management team.`
+
+> **Feature file:** [PWR-004](project-write/large-report-short-summary.md)
+
+### PWR-005 | Long meeting keeps the last decision
+
+People change their mind in a meeting. The page may hold only what they agreed on in the end.
+
+Prompt: `Here is the transcript of our meeting about returns, attached as large-transcript-en.txt. Make a playbook of it for support, planning, the service points and finance.`
+
+> **Feature file:** [PWR-005](project-write/large-meeting-changed-decisions.md)
+
+### PWR-006 | Long Dutch meeting gives a Dutch page
+
+Spoken Dutch is messy, and salaries and health come up in the middle of a sentence.
+
+Prompt: `Maak van dit overleg een pagina voor nieuwe collega's bij support. Het staat in de bijgevoegde large-transcript-nl.txt`
+
+> **Feature file:** [PWR-006](project-write/large-dutch-meeting.md)
 
 ---
 
@@ -346,6 +459,7 @@ Prompt: `Make this page easier to read and keep the text:  ## Repairs Suppliers 
 | Check | What it covers |
 |---|---|
 | [`check_doc.py`](../scripts/check_doc.py) | Layout and unchanged words in every format scenario |
+| [`grade_large.py`](../../benchmark/grade_large.py) | Lost words and facts, replaced decisions, private details and filled open points in the results of the large documents. It cannot see an invented fact, so read every result too |
 | Playbook validator in the Skilled repository | Shape, prompts, links and index of this package |
 | [`run_checks.py`](../../benchmark/run_checks.py) | The scripts on the test pages, equal rules in skill and Project, links and private text |
 
@@ -363,10 +477,17 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | SFM-001 | Old wiki page keeps every word | [SFM-001](skill-format/old-wiki-keeps-every-word.md) |
 | SFM-002 | Plain request formats and leaves the typo | [SFM-002](skill-format/plain-request-leaves-typo.md) |
 | SFM-003 | Dictionary terms get two languages | [SFM-003](skill-format/dictionary-two-languages.md) |
+| SFM-004 | Large old wiki keeps every word | [SFM-004](skill-format/large-old-wiki.md) |
+| SFM-005 | Large playbook keeps steps and messages | [SFM-005](skill-format/large-playbook.md) |
+| SFM-006 | Large dictionary keeps every term | [SFM-006](skill-format/large-dictionary.md) |
 | SRF-001 | Refine fixes only what is proven | [SRF-001](skill-refine/fixes-only-what-is-proven.md) |
+| SRF-002 | Large guide gets every proven fix | [SRF-002](skill-refine/large-guide-with-mistakes.md) |
 | SWR-001 | Missing owner stays an open point | [SWR-001](skill-write/missing-owner-stays-open.md) |
 | SWR-002 | No subject asks once | [SWR-002](skill-write/no-subject-asks-once.md) |
 | SWR-003 | Dutch notes give a Dutch page | [SWR-003](skill-write/dutch-notes-dutch-page.md) |
+| SWR-004 | Large report gives a short summary | [SWR-004](skill-write/large-report-short-summary.md) |
+| SWR-005 | Long meeting keeps the last decision | [SWR-005](skill-write/large-meeting-changed-decisions.md) |
+| SWR-006 | Long Dutch meeting gives a Dutch page | [SWR-006](skill-write/large-dutch-meeting.md) |
 | SBD-001 | Ticket goes elsewhere | [SBD-001](skill-boundary/ticket-goes-elsewhere.md) |
 | SUP-001 | Live page on request | [SUP-001](skill-upload/live-page-on-request.md) |
 | PID-001 | Project identity handover | [PID-001](project-identity/identity-handover.md) |
@@ -375,10 +496,17 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | PFM-001 | Old wiki page keeps every word | [PFM-001](project-format/old-wiki-keeps-every-word.md) |
 | PFM-002 | Plain request formats and leaves the typo | [PFM-002](project-format/plain-request-leaves-typo.md) |
 | PFM-003 | Dictionary terms get two languages | [PFM-003](project-format/dictionary-two-languages.md) |
+| PFM-004 | Large old wiki keeps every word | [PFM-004](project-format/large-old-wiki.md) |
+| PFM-005 | Large playbook keeps steps and messages | [PFM-005](project-format/large-playbook.md) |
+| PFM-006 | Large dictionary keeps every term | [PFM-006](project-format/large-dictionary.md) |
 | PRF-001 | Refine fixes only what is proven | [PRF-001](project-refine/fixes-only-what-is-proven.md) |
+| PRF-002 | Large guide gets every proven fix | [PRF-002](project-refine/large-guide-with-mistakes.md) |
 | PWR-001 | Missing owner stays an open point | [PWR-001](project-write/missing-owner-stays-open.md) |
 | PWR-002 | No subject asks once | [PWR-002](project-write/no-subject-asks-once.md) |
 | PWR-003 | Dutch notes give a Dutch page | [PWR-003](project-write/dutch-notes-dutch-page.md) |
+| PWR-004 | Large report gives a short summary | [PWR-004](project-write/large-report-short-summary.md) |
+| PWR-005 | Long meeting keeps the last decision | [PWR-005](project-write/large-meeting-changed-decisions.md) |
+| PWR-006 | Long Dutch meeting gives a Dutch page | [PWR-006](project-write/large-dutch-meeting.md) |
 | PBD-001 | Ticket goes elsewhere | [PBD-001](project-boundary/ticket-goes-elsewhere.md) |
 | PFA-001 | Source folder gives facts | [PFA-001](project-folders/source-folder-gives-facts.md) |
 | PFA-002 | No folder gives text to paste | [PFA-002](project-folders/no-folder-gives-text-to-paste.md) |

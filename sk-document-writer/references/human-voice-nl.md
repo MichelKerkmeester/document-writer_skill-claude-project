@@ -9,7 +9,7 @@ trigger_phrases:
   - "pre-publish checklist"
 importance_tier: critical
 contextType: general
-version: 0.220.0.0
+version: 0.230.0.0
 ---
 
 # Rules - Human Voice - NL
@@ -36,7 +36,7 @@ Defines the global Dutch Human Voice Rules: hard blockers, banned words and phra
 
 These directives define the target voice for Dutch content. They establish what to aim for before the remaining parts define what to avoid.
 
-### 0.1 Voice Principles
+### 2.1 Voice Principles
 
 ```yaml
 voice_directives:
@@ -90,7 +90,7 @@ voice_directives:
     example: { awkward: "platformgebruikersregistratieproces", better: "registratieproces voor platformgebruikers" }
 ```
 
-### 0.2 Certainty Principle
+### 2.2 Certainty Principle
 
 ```yaml
 certainty_principle:
@@ -102,7 +102,7 @@ certainty_principle:
   note: "Hedging is acceptable when genuine uncertainty exists. The rule targets unnecessary hedging."
 ```
 
-### 0.3 Voice Personality
+### 2.3 Voice Personality
 
 Avoiding AI patterns is only half the job. Sterile, voiceless writing that follows every rule can still read as AI-generated. Clean writing needs personality.
 
@@ -137,14 +137,14 @@ voice_personality:
 
 All Dutch content generation, editing and review tasks must follow the two-pass self-audit loop. A single pass is not sufficient because first-pass rewrites routinely introduce new AI patterns while fixing old ones.
 
-### 1.1 Two-Pass Self-Audit Loop
+### 3.1 Two-Pass Self-Audit Loop
 
 ```yaml
 hvr_runtime:
   execution_model: "two-pass-self-audit"
 
   phase_1_draft:
-    description: "Generate or rewrite Dutch content applying all HVR-NL rules (Sections 0-13)"
+    description: "Generate or rewrite Dutch content applying all HVR-NL rules (Sections 2-13)"
     apply: [voice_directives, punctuation_standards, structural_pattern_checks, content_pattern_detection, hard_blocker_checks, context_dependent_checks, soft_deduction_checks, context_flag_checks]
     output: draft_text
 
@@ -174,7 +174,7 @@ hvr_runtime:
       - "Do not add new dates, percentages or named entities not present in the source"
 ```
 
-### 1.2 Runtime Constraints
+### 3.2 Runtime Constraints
 
 ```yaml
 runtime_constraints:
@@ -189,7 +189,7 @@ runtime_constraints:
 
 When a word or phrase appears in multiple rule categories, apply exactly one penalty using the hierarchy below.
 
-### 2.1 Precedence Hierarchy
+### 4.1 Precedence Hierarchy
 
 ```yaml
 rule_precedence:
@@ -208,11 +208,11 @@ rule_precedence:
     - "cut_always directives (Section 7.3) are structural removals, not scored penalties — they apply independently"
 ```
 
-### 2.2 Structural Directives vs Scored Penalties
+### 4.2 Structural Directives vs Scored Penalties
 
-Structural directives (Sections 3, 4, 5.3, 5.4) are remove/replace with no point penalty (compliance is binary). Scored penalties (Sections 6-10) assign explicit point deductions. A word in both categories is handled by the structural directive only.
+Structural directives (Sections 5, 6, 7.3, 7.4) are remove/replace with no point penalty (compliance is binary). Scored penalties (Sections 8-12) assign explicit point deductions. A word in both categories is handled by the structural directive only.
 
-### 2.3 Resolved Conflicts
+### 4.3 Resolved Conflicts
 
 Terms previously assigned to multiple categories are now in exactly one:
 
@@ -247,7 +247,7 @@ formatting_rules:
 
 ## 6. AI STRUCTURAL PATTERNS TO AVOID
 
-### 4.1 "Niet alleen X, maar ook Y" Ban
+### 6.1 "Niet alleen X, maar ook Y" Ban
 
 Never use this construction or any variant.
 
@@ -266,7 +266,7 @@ niet_alleen_x_maar_ook_y:
   replacements: ["State X. State Y as separate sentence.", "Use 'en' to combine.", "Lead with the stronger point."]
 ```
 
-### 4.2 Three-Item Enumeration Signal
+### 6.2 Three-Item Enumeration Signal
 
 AI defaults to lists of exactly three items. Vary enumerations.
 
@@ -280,7 +280,7 @@ enumeration_rule:
   note: "A single natural triad is acceptable. Penalty targets the AI habit of defaulting to three items repeatedly."
 ```
 
-### 4.3 Setup Language Removal
+### 6.3 Setup Language Removal
 
 Remove filler phrases that signal what is coming next rather than stating it directly.
 
@@ -288,7 +288,7 @@ Remove filler phrases that signal what is coming next rather than stating it dir
 banned_setup_phrases: ["Tot slot", "Samengevat", "Het is het vermelden waard", "Het is belangrijk om op te merken", "Laten we eens kijken naar", "Laten we erin duiken", "Laten we eens bekijken", "Als het gaat om", "In de wereld van", "In de huidige", "De kern is", "Aan het einde van de dag", "Zonder verder oponthoud", "Zoals we allemaal weten", "Het spreekt voor zich", "Allereerst", "Last but not least", "Met dat in gedachten", "Wat dat betreft", "Dat gezegd hebbende"]
 ```
 
-### 4.4 Copula Avoidance Ban
+### 6.4 Copula Avoidance Ban
 
 When "is" or "zijn" works, use it. Don't substitute elaborate constructions.
 
@@ -305,19 +305,19 @@ copula_avoidance:
   note: "Acceptable when they add genuine meaning (e.g. 'De firewall fungeert als barrière')."
 ```
 
-### 4.5 Synonym Cycling
+### 6.5 Synonym Cycling
 
 When referring to the same thing, use the same word. AI models cycle through synonyms due to repetition penalties. Signal: 3+ different words for the same entity in one piece. Natural variation (e.g. name and "hij/zij") is acceptable.
 
-### 4.6 False Ranges
+### 6.6 False Ranges
 
 Remove "van X tot Y" constructions where the endpoints are not on a meaningful scale. Genuine ranges with meaningful endpoints are acceptable (e.g. "temperaturen van -10C tot 40C").
 
-### 4.7 Inline-Header Vertical Lists
+### 6.7 Inline-Header Vertical Lists
 
 Restructure bolded-header bullet lists (bold + colon pattern) into flowing prose or simpler lists. Acceptable for glossaries, API docs and config guides.
 
-### 4.8 Generic Positive Conclusions and Conclusion Trap
+### 6.8 Generic Positive Conclusions and Conclusion Trap
 
 End with specifics, not sentiments. Banned phrases: "De toekomst ziet er rooskleurig uit", "Spannende tijden liggen in het verschiet", "Dit is een grote stap voorwaarts", "De mogelijkheden zijn eindeloos", "We kijken uit naar wat komen gaat", "Dit is nog maar het begin", "Het beste moet nog komen", "hun/onze reis naar excellentie voortzetten".
 
@@ -328,11 +328,11 @@ conclusion_trap:
   short_content_rule: "If content is under 400 words, a concluding paragraph is prohibited unless it introduces a new, specific call to action."
 ```
 
-### 4.9 Fragmented Headers
+### 6.9 Fragmented Headers
 
 Remove generic sentences that restate the heading. Jump straight to substance.
 
-### 4.10 Excessive Passive Constructions
+### 6.10 Excessive Passive Constructions
 
 Dutch AI defaults to passive voice more than human Dutch writers. Flag and rewrite excessive "er wordt" / "er worden" constructions.
 
@@ -347,7 +347,7 @@ passive_voice_check:
 
 ## 7. CONTENT PATTERN DETECTION
 
-### 5.1 Banned Metaphors and Cliches
+### 7.1 Banned Metaphors and Cliches
 
 ```yaml
 banned_metaphors:
@@ -377,7 +377,7 @@ banned_metaphors:
   - "baken van"                   -> remove or state specifically (pure English-to-Dutch AI artifact "beacon of hope/change")
 ```
 
-### 5.2 Generalisation Fixes
+### 7.2 Generalisation Fixes
 
 Replace vague generalisations with specific, verifiable claims:
 
@@ -392,7 +392,7 @@ Replace vague generalisations with specific, verifiable claims:
 - "Keer op keer" -> state when and how often
 - "Sommige mensen" -> state who specifically or give a number
 
-### 5.3 Unnecessary Modifiers
+### 7.3 Unnecessary Modifiers
 
 Cut these words. They add no meaning. This is a structural removal directive, not a scored penalty (see Section 4.2).
 
@@ -402,7 +402,7 @@ unnecessary_modifiers:
   note: "If any of these also appear in a scored penalty section, the structural removal takes priority (Section 4.2)."
 ```
 
-### 5.4 Output Warnings
+### 7.4 Output Warnings
 
 ```yaml
 output_warnings:
@@ -415,7 +415,7 @@ output_warnings:
   - "Do not include training-data hedging ('Tot mijn laatste trainingsupdate', 'Ik heb geen toegang tot real-time data')."
 ```
 
-### 5.5 Significance Inflation
+### 7.5 Significance Inflation
 
 State what happened without editorialising its importance. If something genuinely is a turning point, provide evidence rather than stating it declaratively.
 
@@ -423,15 +423,15 @@ State what happened without editorialising its importance. If something genuinel
 significance_inflation_banned: ["markeert een cruciaal moment in", "de basis leggen voor", "onuitwisbare indruk", "is een bewijs van", "onderstreept het belang van", "weerspiegelt bredere trends in", "vertegenwoordigt een verschuiving in", "een belangrijk keerpunt", "de toekomst vormgeven van", "diep geworteld in", "symboliseert de voortdurende", "bijdragen aan de"]
 ```
 
-### 5.6 Notability and Media Emphasis
+### 7.6 Notability and Media Emphasis
 
 Don't claim notability by listing media outlets or followers. Cite specific coverage with specific claims. Banned: listing 3+ outlets without specific claims, "actieve aanwezigheid op social media met meer dan X volgers", "is verschenen in", "besproken door grote publicaties".
 
-### 5.7 Formulaic Challenges Sections
+### 7.7 Formulaic Challenges Sections
 
 Replace formulaic "ondanks uitdagingen, blijft floreren" structures with specific facts. Banned: "Ondanks zijn [kwaliteit], staat [onderwerp] voor de typische uitdagingen van", "Ondanks deze uitdagingen blijft [onderwerp] floreren", "Uitdagingen en Nalatenschap", "Toekomstperspectief", "staat voor verschillende uitdagingen, waaronder".
 
-### 5.8 Amerikanismen (Literal English Calques)
+### 7.8 Amerikanismen (Literal English Calques)
 
 Dutch AI frequently translates English idioms literally. These calques do not exist in natural Dutch and are immediate AI tells.
 
@@ -726,3 +726,26 @@ quality_kpis:
   active_voice_ratio:   { metric: "Percentage of sentences in active voice", target: ">= 90%" }
   passive_construction: { metric: "Passive constructions ('er wordt', 'er worden') per 150 words", target: "<= 2" }
 ```
+
+---
+
+## 16. SHORT APP TEXT
+
+Buttons, labels, titles, messages and push texts are too short for the two-pass audit. These rules replace it there.
+
+```yaml
+short_app_text:
+  button:   { form: "infinitive or je imperative, one or two words, no full stop", right: ["Opslaan", "Video uploaden", "Bekijk deals"], wrong: "Sla uw wijzigingen op." }
+  label:    { form: "noun without an article, no full stop", right: ["Leverdatum", "Actieve deals"], wrong: "De datum van levering" }
+  title:    { form: "noun or short statement, no full stop, sentence case", right: "Je eerste campagne" }
+  message:  { form: "what happened, then what to do next", right: "Opslaan lukte niet. Probeer het opnieuw." }
+  error:    { form: "what did not work and one way out", wrong: "Oeps! Er is iets misgegaan." }
+  push:     { form: "the news in the first five words", right: "Je video moet morgen af" }
+  empty:    { form: "'Geen' and the noun", right: "Geen resultaten", wrong: "Er zijn geen resultaten gevonden" }
+```
+
+- **Never "u" in app text.** Both apps say "je". "Gelieve" and "alstublieft" go out with it
+- **Follow the punctuation of the source.** Never add a full stop to a button, a label or a title
+- **Write one word where Dutch writes one word:** "bezorgadres", not "bezorg adres". A name keeps its space inside a compound
+- **Leave out what speech leaves out:** "Nog geen account?" has no verb and no pronoun, and reads better for it
+- **Keep numbers, percent signs and placeholders** exactly as the source has them

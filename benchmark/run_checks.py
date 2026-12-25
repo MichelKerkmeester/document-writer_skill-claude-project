@@ -18,11 +18,17 @@ FIXTURES = os.path.join(ROOT, 'benchmark', 'fixtures')
 PAIRS = {
     'Assets - Before and After Examples': 'assets/before-after-examples.md',
     'Assets - Wiki Template': 'assets/wiki-template.md',
+    'Assets - Wiki Example': 'assets/examples/wiki-example.md',
     'Assets - Role Page Template': 'assets/role-page-template.md',
+    'Assets - Role Page Example': 'assets/examples/role-page-example.md',
     'Assets - Playbook Template': 'assets/playbook-template.md',
+    'Assets - Playbook Example': 'assets/examples/playbook-example.md',
     'Assets - Research Summary Template': 'assets/research-summary-template.md',
+    'Assets - Research Summary Example': 'assets/examples/research-summary-example.md',
     'Assets - Dictionary Template': 'assets/dictionary-template.md',
+    'Assets - Dictionary Example': 'assets/examples/dictionary-example.md',
     'Assets - Update Page Template': 'assets/update-page-template.md',
+    'Assets - Update Page Example': 'assets/examples/update-page-example.md',
     'Rules - Conciseness': 'references/conciseness.md',
     'Rules - Human Voice - NL': 'references/human-voice-nl.md',
     'Rules - Human Voice Core': 'references/hvr-core.md',
@@ -59,8 +65,9 @@ def body(text):
 
 def check_scripts():
     with tempfile.TemporaryDirectory() as folder:
-        for name in ('old-wiki.md', 'typo-page.md', 'refine-page.md', 'upload-page.md', 'dictionary.md'):
-            extra = ['--dictionary'] if name == 'dictionary.md' else []
+        for name in ('old-wiki.md', 'typo-page.md', 'refine-page.md', 'upload-page.md', 'dictionary.md',
+                     'large-old-wiki.md', 'large-playbook.md', 'large-refine-page.md', 'large-dictionary.md'):
+            extra = ['--dictionary'] if name.endswith('dictionary.md') else []
             source, new = os.path.join(FIXTURES, name), os.path.join(folder, name)
             run('format_doc.py', source, new, *extra)
             result = run('check_doc.py', new, '--original', source, *extra)
@@ -74,17 +81,20 @@ def check_scripts():
 
 
 def check_templates():
-    """The finished page in each template follows the layout rules it teaches."""
-    names = sorted(n for n in os.listdir(os.path.join(SKILL, 'assets')) if n.endswith('-template.md'))
+    """The finished page in each template and full example follows the layout rules it teaches."""
+    assets = os.path.join(SKILL, 'assets')
+    names = sorted(n for n in os.listdir(assets) if n.endswith('-template.md'))
+    names += sorted(f'examples/{n}' for n in os.listdir(os.path.join(assets, 'examples')))
     with tempfile.TemporaryDirectory() as folder:
         for name in names:
-            pages = re.findall(r'```markdown\n(.*?)```', read(os.path.join(SKILL, 'assets', name)), re.S)
-            if len(pages) != 2:
-                yield f'{name}: needs one shape and one finished page, found {len(pages)}'
+            pages = re.findall(r'```markdown\n(.*?)```', read(os.path.join(assets, name)), re.S)
+            wanted = 1 if name.startswith('examples/') else 2
+            if len(pages) != wanted:
+                yield f'{name}: needs {wanted} page(s) in markdown, found {len(pages)}'
                 continue
-            page = os.path.join(folder, name)
+            page = os.path.join(folder, os.path.basename(name))
             with open(page, 'w', encoding='utf-8') as handle:
-                handle.write(pages[1])
+                handle.write(pages[-1])
             result = run('check_doc.py', page)
             if result.returncode:
                 yield f'{name}: the finished page is not clean: {result.stdout.strip()[-300:]}'

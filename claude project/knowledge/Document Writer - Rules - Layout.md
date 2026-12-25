@@ -7,7 +7,7 @@ These rules give a document air without changing what it says. They apply to eve
 ## 1. PARAGRAPHS
 
 - Put one empty line between two paragraphs, quotes included
-- Cut a paragraph over about 350 characters into parts of 2 to 3 sentences. Cut at a sentence end where the topic turns
+- Cut a paragraph over about 350 characters at a sentence end where the topic turns. A part has 1 to 3 sentences and stays under 350 characters, so three long sentences also need a cut
 - Never cut inside a quote, after an abbreviation or between a claim and its number
 - Keep a quote and the name under it together, with no empty line between them
 - Keep short field lines together, such as `**Owner:** sales agent`
@@ -20,7 +20,7 @@ These rules give a document air without changing what it says. They apply to eve
 
 - H1 is a page title in ClickUp. Each H1 in the file is one page
 - H2 opens a main section and H3 a section inside it. Both get a divider on the next line, written `* * *`
-- Nothing sits between the heading and its divider, and the content starts on the line right after it
+- Nothing sits between the heading and its divider, and the content starts on the line right after it, also when that is another heading
 - H4 is a small label, such as "Original document" or a chart title. It gets no divider
 - Put an empty spacer heading of the same level above an H2 or H3, `##   ` or `###   ` followed by an empty line
 - Leave the spacer out at the top of a page, directly under another heading and directly under a table
@@ -30,7 +30,7 @@ These rules give a document air without changing what it says. They apply to eve
 
 ## 3. BOLD LEAD-INS
 
-A paragraph that opens with a bold title sentence becomes two lines. The bold part stands alone without its period and the text follows on the next line.
+A paragraph that opens with a bold title sentence or a bold question becomes two lines. The bold part stands alone without its period and the text follows on the next line. A question keeps its question mark.
 
 ```text
 Before: **Who this is for.** Everyone touching a campaign.

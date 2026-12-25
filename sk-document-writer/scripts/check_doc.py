@@ -15,7 +15,7 @@ import re
 import sys
 from collections import Counter
 
-from doc_model import DIVIDER, fence_mask, kind, level, stays_together
+from doc_model import DIVIDER, fence_mask, kind, level, split_lead, stays_together
 from format_doc import LONG, drop_contents
 
 
@@ -38,7 +38,9 @@ def layout_findings(text):
         if (k == 'divider' and kind(nxt) == 'blank' and i and level(lines[i - 1]) in (2, 3)
                 and kind(after) != 'table' and not re.match(r'# ', after)):
             bad.append(f'line {i + 1}: empty line under a divider')
-        if k == kind(nxt) == 'text' and not stays_together(line, nxt):
+        if k == 'text' and split_lead(line):
+            bad.append(f'line {i + 1}: a bold title shares its line with the text, "{line[:60]}"')
+        if k == kind(nxt) == 'text' and not mask[i + 1] and not stays_together(line, nxt):
             bad.append(f'line {i + 1}: two paragraphs touch, "{line[-40:]}"')
         if k == 'item' and kind(nxt) == 'text' and not nxt.startswith(' '):
             bad.append(f'line {i + 1}: text sits directly under a list, "{nxt[:40]}"')

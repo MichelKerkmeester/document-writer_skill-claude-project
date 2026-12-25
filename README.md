@@ -30,6 +30,8 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 - **Refine** - the same layout plus fixes the source or the document itself proves
 - **Write** - notes, a transcript or a PDF turned into a page, with gaps marked as open points
 - **Six Templates** - a file of its own for each type: wiki, role page, playbook or guide, research summary, dictionary and update page
+- **Six Full Examples** - for each type a messy source, the finished page and the reasons behind it
+- **Long Input** - a one-hour transcript or a full report is read to its last line, and the last decision counts
 - **Word Check** - a script compares the result with the original and finds every changed word
 - **One Question** - at most one message with three points per document, always with "use your best guess"
 - **English and Dutch** - new text follows the Human Voice rules of its language
@@ -99,10 +101,10 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Item | Detail |
 |---|---|
 | Modes | Format, Refine and Write |
-| Templates | Six document types |
+| Templates | Six document types, each with a full example |
 | Languages | English and Dutch |
-| Test scenarios | 25, of which 12 for the skill and 13 for the Project |
-| Versions | `sk-document-writer` 1.0.4.0, Project kernel v1.0.4 |
+| Test scenarios | 39, of which 19 for the skill and 20 for the Project |
+| Versions | `sk-document-writer` 1.0.5.0, Project kernel v1.0.5 |
 | License | MIT |
 
 &nbsp;
@@ -171,7 +173,7 @@ You never pick a mode. Document Writer chooses it from your words and what you s
 
 ### Templates
 
-Each document type has its own template, with a shape, help for each section and a finished example. Document Writer picks the type from what your reader needs:
+Each document type has its own template, with a shape, help for each section, advice for short and long documents and a finished example. Document Writer picks the type from what your reader needs:
 
 - **[Wiki](sk-document-writer/assets/wiki-template.md)** - what something is and how it works
 - **[Role page](sk-document-writer/assets/role-page-template.md)** - what one person or team owns and does
@@ -179,6 +181,8 @@ Each document type has its own template, with a shape, help for each section and
 - **[Research summary](sk-document-writer/assets/research-summary-template.md)** - what a study found and what it means
 - **[Dictionary](sk-document-writer/assets/dictionary-template.md)** - terms with a Dutch and an English meaning
 - **[Update page](sk-document-writer/assets/update-page-template.md)** - what changed and what the reader must do
+
+A [full example](sk-document-writer/assets/examples/) of each type shows the raw source, the finished page and why it looks that way. Document Writer opens it only for a longer page or messy input.
 
 ### What It Does Not Write
 
@@ -257,12 +261,14 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 `python3 benchmark/run_checks.py` tests five things:
 
 - **Scripts** - formatting changes no word, and a changed word is caught
-- **Templates** - the finished example in each template follows the layout rules
+- **Templates** - the finished page in each template and full example follows the layout rules
 - **Skill and Project** - both hold the same rules
 - **Links** - every link between files leads somewhere
 - **Private text** - nothing private is in a file that git publishes
 
-The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 25 scenarios.
+The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 39 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
+
+`benchmark/grade_large.py` grades those results against an answer key. It finds lost words, missed facts, replaced decisions and private details. It cannot see every invented fact, so a person still reads each result.
 
 &nbsp;
 
@@ -278,11 +284,12 @@ document-writer_skill-claude-project/
 |   |-- SKILL.md                  modes, steps and rules
 |   |-- references/               layout, sources, writing and voice rules
 |   |-- assets/                   one template per document type and short examples
+|   |   `-- examples/             one full example per document type
 |   |-- scripts/                  formatter, word check and ClickUp tool
 |   |-- manual-testing-playbook/  test scenarios
 |   `-- changelog/                one entry per release
 |-- claude project/               instructions and knowledge for claude.ai
-`-- benchmark/                    self-check and test files
+`-- benchmark/                    self-check, test files and the grader for large documents
 ```
 
 To change this system, edit the skill first. Then update the Claude Project by hand and add a changelog entry. [The packaging guide](claude%20project/README.md) holds the steps.
@@ -359,8 +366,9 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 - **[→ Source Rules](sk-document-writer/references/source-rules.md)** - facts, gaps, conflicts and proven fixes
 - **[→ Writing Guide](sk-document-writer/references/writing-guide.md)** - from rough input to a clear page
 - **[→ Document Templates](sk-document-writer/assets/)** - one file for each of the six document types
+- **[→ Full Examples](sk-document-writer/assets/examples/)** - from raw source to finished page, one per type
 
 **Release notes and upkeep**
 
-- **[→ v1.0.4.0](sk-document-writer/changelog/v1.0.4.0.md)** - the latest release
+- **[→ v1.0.5.0](sk-document-writer/changelog/v1.0.5.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

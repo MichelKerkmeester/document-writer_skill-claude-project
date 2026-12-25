@@ -4,6 +4,7 @@ import re
 DIVIDER = '* * *'
 CARD = re.compile(r'\[.*\]\(https://t\d+\.p\.clickup')
 ENDS_WITH_QUOTE = re.compile(r'[”"’][¹²³⁴-⁹0-9]*$')
+SPEAKER = re.compile(r"[A-Z][\w'’-]+(?: (?:[a-z]{2,4} )*[A-Z][\w'’-]+){0,2}")
 JOB_TITLE = re.compile(r', (CEO|CFO|CMO|COO|[Cc]hief|[Pp]resident|VP|[Hh]ead|[Dd]irector|[Ff]ounder)')
 
 
@@ -46,9 +47,16 @@ def fence_mask(lines):
 
 
 def is_label(line):
-    """A short bold-only line that titles the text under it, unlike a bold statement."""
+    """A bold-only line that titles the text under it, such as a name or a question, unlike a bold statement."""
     m = re.fullmatch(r'\*\*([^*]+)\*\*', line.strip())
-    return bool(m and (m[1].startswith('Chart:') or (len(m[1]) <= 62 and not re.search(r'[.!?]$', m[1]))))
+    return bool(m and (m[1].startswith('Chart:') or (len(m[1]) <= 90 and m[1].endswith('?')) or (len(m[1]) <= 62 and not re.search(r'[.!]$', m[1]))))
+
+
+def split_lead(line):
+    """Give a bold title at the start of a paragraph its own line, or return None when there is none."""
+    m = re.match(r'(\*\*[^*]+[.?]\*\*) +(\S.*)$', line)
+    title = m and re.sub(r'\.\*\*$', '**', m[1])
+    return [title, m[2]] if m and is_label(title) and '. ' not in title else None
 
 
 def stays_together(a, b):
@@ -59,7 +67,7 @@ def stays_together(a, b):
     if is_label(a) or b.startswith('— '):
         return True
     if ENDS_WITH_QUOTE.search(a) and len(b) < 110:
-        if re.match(r'\*\*[A-Z][^*]+\*\*, ', b) or (JOB_TITLE.search(b) and not re.search(r'[.!?:”"]$', b)):
+        if SPEAKER.fullmatch(b) or re.match(r'\*\*[A-Z][^*]+\*\*, ', b) or (JOB_TITLE.search(b) and not re.search(r'[.!?:”"]$', b)):
             return True
     if a.startswith('#') and b.startswith('#'):
         return True

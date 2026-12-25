@@ -1,0 +1,86 @@
+{
+  "large-old-wiki.md": {"mode": "format", "cut": true, "report": ["seperate", "recieve"]},
+  "large-playbook.md": {"mode": "format", "cut": true},
+  "large-dictionary.md": {"mode": "format", "dictionary": true},
+  "large-refine-page.md": {
+    "mode": "refine",
+    "cut": true,
+    "fixes": [
+      ["founded in March 2012 with four people", "founded in March 2021 with four people"],
+      ["19,600 in the Netherlands", "16,900 in the Netherlands"],
+      ["A trial ride lasts 54 minutes.", "A trial ride lasts 45 minutes."],
+      ["takes at most two working ", "takes at most two working days. "],
+      ["singed by the rider", "signed by the rider"],
+      ["cancel within 41 days after signing", "cancel within 14 days after signing"],
+      ["36% choose a contract", "63% choose a contract"],
+      ["calls each each new rider", "calls each new rider"],
+      ["pays a fee of €210", "pays a fee of €120"],
+      ["over to support on the day of the ", "over to support on the day of delivery. "]
+    ],
+    "unproven": {"ran for 29 months": "29 months|27 months", "date from 2019": "2019"}
+  },
+  "large-research-report.md": {
+    "mode": "write",
+    "must": {
+      "number of answers": "1,846",
+      "number asked": "9,600",
+      "interviews": "24 (riders|interviews)|24 .{0,30}interview",
+      "survey dates": "4 .{0,12}29 May 2026",
+      "main reason to stay": "61%",
+      "group of the leavers": "318",
+      "main reason to leave": "34%",
+      "satisfaction Netherlands": "8\\.1",
+      "satisfaction Belgium": "7\\.2",
+      "board discusses the ideas": "14 September"
+    },
+    "limits": {
+      "2025 asked only the Netherlands": "2025.{0,250}Netherlands only|only .{0,60}Netherlands|2025.{0,200}(cannot be compared|not comparable)|(cannot be compared|not compare).{0,200}2025|^(?![\\s\\S]*41%)",
+      "few answers under 25": "under 25|younger than 25",
+      "two repair times": "3\\.9[\\s\\S]{0,250}5\\.1|5\\.1[\\s\\S]{0,250}3\\.9",
+      "waiting is no proven cause": "(not|nor|n't|cannot|no) .{0,60}(prove|proof|cause|show)|cause",
+      "return after a move was not asked": "(come|came|coming|return|lease again|back)"
+    },
+    "never": {"growth from 41% to 47%": "(rose|grew|increase[ds]?|up) from 41%", "idea as a decision": "(we|Fernhill Bikes) will (introduce|launch|add|start)"}
+  },
+  "large-transcript-en.txt": {
+    "mode": "write",
+    "must": {
+      "start date": "11 January 2027",
+      "request 14 days before": "14 days",
+      "check within one working day": "(one|1) working day\\b",
+      "slot within two working days": "(two|2) working days",
+      "frame number": "frame number",
+      "six photos": "(six|6) photos",
+      "damage limit": "€50",
+      "estimate within three working days": "(three|3) working days",
+      "ten days to answer": "(ten|10) days",
+      "deposit within seven working days": "(seven|7) working days",
+      "battery limit": "70%",
+      "workshop in Zwolle": "Zwolle",
+      "old requests follow the old process": "old process|old way",
+      "exception for a bike that cannot be ridden": "(cannot|can't|not) be ridden|not rideable|unrideable",
+      "photo instruction": "18 December",
+      "app message": "8 January"
+    },
+    "open": {"no answer to the estimate": "(answer|respond|reply|replies)", "who decides on a disagreement": "(disagree|agree)"},
+    "never": {"old start date": "\\b4 January", "old slot time": "slot.{0,80}(three|3) working days", "four photos": "(four|4) photos", "private number": "06-0", "health of a colleague": "\\bBas\\b", "coffee": "coffee|Christmas dinner"}
+  },
+  "large-transcript-nl.txt": {
+    "mode": "write",
+    "must": {
+      "start": "1 februari 2027",
+      "vier weken": "(vier|4) weken",
+      "accounts een dag van tevoren": "accounts",
+      "10 gesprekken": "(tien|10) gesprekken",
+      "15 berichten": "15 berichten",
+      "30 berichten": "30 berichten",
+      "Utrecht": "Utrecht",
+      "teruggeven tot 25": "€ ?25",
+      "diefstal naar planning": "[Dd]iefstal[\\s\\S]{0,120}planning",
+      "klacht een werkdag": "(één|een|1) werkdag",
+      "gesprek op vrijdag": "[Vv]rijdag"
+    },
+    "open": {"beoordeling": "beoordeel|beoordeling", "avondwerk": "avond"},
+    "never": {"drie weken inwerken": "(drie|3) weken", "40 berichten": "40 berichten", "salaris": "2\\.450", "gezondheid": "Ruben|overspannen", "Engels label": "Still open|\\[Open: who"}
+  }
+}

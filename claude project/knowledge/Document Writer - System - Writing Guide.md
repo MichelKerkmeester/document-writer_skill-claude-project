@@ -53,3 +53,20 @@ After writing, find the words in the source for each sentence. Remove what has n
 - **PDF or research report:** keep the study name, year, sample and figure with each finding. Write findings in your own words and quote only what needs the exact wording
 - **Chat messages:** ask who decided when a message only suggests something
 - **An older document:** keep what still holds and mark what the new input replaces
+
+---
+
+## 5. LONG INPUT
+
+A transcript, a report or a wiki of many pages loses facts easily, because the end gets less attention than the start.
+
+1. Read it to the last line before you write. A tool can cut a long file, so go on until you have seen the end
+2. Make a list for yourself while you read: every decision, owner, date, number, limit, exception and open question, with its place in the source
+3. Look for changes. People agree on one thing and on another half an hour later. Keep the last decision, and never the first one next to it
+4. Sort the list: what the reader needs, what stays open, what was only an idea and what is private
+5. Write the page. The first paragraph holds the frame: what it is, from when, how long and for whom
+6. Go through the list from bottom to top. Each point is on the page, open, or left out for a reason
+7. Search the source once more for "if", "unless", "only", "except" and "from", or the same words in its language. An exception, or the "from" in "from €49", is the first thing that goes missing
+8. Tell the user in one line which larger subjects you left out
+
+A long source does not ask for a long page. A page for one reader stays as short as their work allows.

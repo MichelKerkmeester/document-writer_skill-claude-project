@@ -1,0 +1,207 @@
+[00:00:12] Noor: Good morning everyone, can we just check sound first, Daan are you there, I can see your name but the picture is frozen again
+[00:00:24] Daan: I am here, yes, sorry, the camera is doing that thing again, if I move it goes black for a second, but I can hear you all fine
+[00:00:38] Imke: I can hear everyone on my side, Noor your voice is a bit far away but understandable, do you want me to repeat the agenda in the chat as well
+[00:00:52] Noor: No need, thanks, we have the agenda in the invite, today is the return process for lease bikes, that is the big one, and I want us to leave with clear steps
+[00:01:08] Tarek: Morning, from Utrecht here, we are with three people in the workshop today, two are on the phone with riders, so if I disappear for a minute that is why
+[00:01:21] Noor: That is fine, Tarek, we will try to keep it to the hour, it is a full hour, fifty five minutes planned, I know December is already busy enough
+[00:01:35] Daan: December is busy at support too, calls about the Christmas period opening hours and riders asking if a replacement bike still comes within twenty four hours
+[00:01:49] Imke: Same in sales, people lease a bike in December and then ask the same question, I always say within twenty four hours, and forty eight hours in November and December, that is correct still
+[00:02:03] Noor: Yes that has not changed, replacement bike within twenty four hours, forty eight hours in November and December, today is only about returns at the end of a lease
+[00:02:18] Tarek: Good, because I had a rider yesterday who thought return meant we collect the bike at his house and bring a new one, I had to explain that is not what we do
+[00:02:31] Imke: We should be clear in the app message about that later, people read quickly and miss the last line, especially with city bikes from forty nine euros a month
+[00:02:45] Daan: And e-bikes from eighty nine euros a month, those riders ask different questions, mainly about the battery and about the deposit at the end
+[00:03:00] Noor: Let us note that, deposit comes back at the end, one month deposit, that is in the finance part later, but first where are we with the start date
+[00:03:14] Daan: In support we are preparing the answers, drafts are there, but the date in the draft is still the one from last week, so please confirm today
+[00:03:29] Noor: The date we worked with so far is 4 January, new process starts on 4 January, that is what is in the planning sheet, I want to check if that still works for everyone
+[00:03:44] Tarek: Four January is very early for us, the workshop in Utrecht is closed between Christmas and New Year and the team comes back gradually, I will come back to that later if needed
+[00:03:58] Imke: Sales has no problem with four January, riders get a clear message in December, but I do not want service points to be overloaded in the first week
+[00:04:12] Daan: Support can handle four January, we have the roster, the question is more the slots at the service points, if there is no slot then riders wait and then call us
+[00:04:27] Noor: Exactly, step by step today, first the rider request, then planning, that is me and my team, then the service point check, damage, deposit, and the open questions at the end
+[00:04:43] Tarek: Can we also agree what a service point does if someone arrives without an appointment, that happens every week, people just walk in with a bike and a lock that does not work
+[00:04:58] Noor: Good point, put it on the list, walk in returns, I think the new process is by appointment only, but let us decide that in step two
+[00:05:14] Imke: Before we dive in, quick practical question, are we recording this, because last time the automatic text was a mess with names, half sentences everywhere
+[00:05:29] Daan: It is recording on my side too, and I will type the actions afterwards, uh, if the text is messy I will still try to find the decisions
+[00:05:44] Noor: Yes it records, and yes it will be messy, that is normal, we just need to speak the decisions clearly at the end so nobody has to guess
+[00:06:00] Tarek: Speaking of December, is the workshop in Utrecht open on the thirty first, planning has it as closed but a rider has written that down as open in his email
+[00:06:16] Daan: I saw that email, support answered that we are closed, I can forward it to you after this meeting, Tarek, with the riders name in it
+[00:06:31] Imke: Small thing from sales, new riders in Belgium ask if returns work the same there, I say yes, same process, app, service point, photos, damage check
+[00:06:46] Noor: Yes for now same in the Netherlands and Belgium, Germany launches in the first quarter of 2027, but returns there are not part of todays process, that comes later next year
+[00:07:02] Daan: Germany question came up in support yesterday too, one rider is moving, I told him we would write back in January, I did not promise a date
+[00:07:17] Tarek: Moving abroad with a lease bike, that is a different conversation, we had one rider who wanted to take the bike on holiday to France, I said no, that is in the contract
+[00:07:33] Imke: That is sales too, sometimes people hear what they want to hear, lease is for here, private use, not a holiday bike, we explain it at handover
+[00:07:48] Noor: Okay, agenda is clear, steps one to seven, plus battery test for e-bikes, plus two open questions about damage replies, Lotte from finance should join for deposit and the damage amounts
+[00:08:04] Daan: Lotte said she might be a few minutes late, she had a call with finance about closing the year, I told her we start with step one anyway
+[00:08:20] Tarek: I have coffee number two already, sorry, the machine in Utrecht makes a noise like a small tractor, but the coffee is okay when it works
+[00:08:35] Imke: Our coffee machine in the sales office leaks, maintenance knows, they put a bucket under it, not ideal but the coffee still comes out, for now
+[00:08:51] Noor: Let us start then, step one, Daan, you own this with support, rider asks for a return in the app at least fourteen days before the end date, is that workable
+[00:09:07] Daan: At least fourteen days before the end date, yes, that gives support time, and it gives planning time, if a rider writes on the last day we have a problem
+[00:09:22] Noor: Wait, Lotte just joined, I can see the name, Lotte, morning, we are at step one, do not worry, we have not decided the deposit part yet
+[00:09:38] Lotte: Morning, sorry I am late, the finance call ran over, I have the deposit question and the damage amounts with me, I hope I did not miss an appointment part
+[00:09:53] Noor: You are fine, Lotte, we are still on step one, and for the record Lotte joins now, we started without finance, I will repeat the date we have so far later
+[00:10:08] Daan: Step one in support terms, the rider opens the app, chooses return bike, sees the end date of the contract, and sends the request, at least fourteen days before that end date
+[00:10:24] Imke: Sales meets riders who do not know their exact end date, they know the month, so the app must show the date clearly, not only the month and the year
+[00:10:39] Daan: The app shows the date now, we changed that in the autumn, with a line underneath, please request your return at least fourteen days before this date
+[00:10:55] Tarek: What if a rider is ill or in hospital those fourteen days, do we make an exception, service points hear the whole story at the counter, it is hard to say no then
+[00:11:10] Noor: Exception is possible in planning, but the standard is fourteen days, support can always write a note in the request, then planning sees the reason before booking
+[00:11:26] Daan: Support checks the request within one working day, that is our part, we look at the contract, is the rider the person on the contract, is the end date correct, is there a message already
+[00:11:42] Imke: One working day, Monday to Friday, not Saturday, riders expect an answer on Saturday sometimes, sales gets those messages too, we forward them to support
+[00:11:57] Daan: Yes Monday to Friday, if a request comes in Friday evening we check it Monday, that is within one working day, I will put that sentence in the app message
+[00:12:13] Lotte: Finance has no role in step one, correct, we only come in at the deposit at the end, and at damage above a certain amount, for now that is step five and six
+[00:12:29] Noor: Correct, owner of step one is support, Daan, your team checks within one working day, and if the request is complete planning can book a slot, if not support asks the rider again
+[00:12:45] Daan: If the details are missing we send a message in the app, rider replies in the app, we do not ask for documents by email, that gets lost
+[00:13:01] Tarek: In Utrecht riders still come to the counter with paper, an old contract print, they think that is the request, I have to explain the app, kindly, every time
+[00:13:17] Imke: Paper is familiar, older riders especially, sales hands over a paper summary at the start of the lease, they keep it, then years later they bring it back
+[00:13:33] Daan: Paper is allowed as information, but the return request itself must be in the app, otherwise planning cannot see it and support cannot check it within one working day
+[00:13:49] Noor: Let us write that sentence for Daan for the app, request in the app at least fourteen days before the end date, support checks within one working day
+[00:14:05] Lotte: Is fourteen days also enough for finance to close a contract cleanly, my answer is yes, the deposit is not paid then, that comes after the service point check is closed
+[00:14:21] Tarek: I need to drop for one minute, my screen is black again, Daan can you hear me, sorry, uh, give me thirty seconds
+[00:14:37] Daan: I can hear you, Tarek, if the picture goes I will call you after, shall I put my private mobile number here for today, it is 06-00000000, call that if the link drops
+[00:14:53] Tarek: Thanks, I am back, picture is there, I wrote the number down, I hope I do not need it, the connection in Utrecht is usually better than this
+[00:15:09] Noor: While Tarek fixes his camera, planning note, Bas is ill again, his back again, so planning is with one person less until he is back, that affects the holiday roster a bit
+[00:15:25] Imke: Sorry to hear about Bas, I hope it is not serious this time, back problems keep coming back, he told me in November he was careful with lifting bikes
+[00:15:41] Daan: Please pass on that we said hello, support worked with Bas on the summer returns, he knows all the service points by heart, that is a loss for a few weeks
+[00:15:57] Noor: I will tell him, thanks, back to step two, planning books a slot at a service point, that is my team, after support has checked the request
+[00:16:13] Tarek: In Utrecht we have morning slots and late afternoon slots, riders who work cannot come at ten in the morning, we keep two late slots per day for returns
+[00:16:29] Imke: Sales hears that, riders with a nine to five job ask for evening, I tell them to choose a Saturday if the service point offers it, not every service point does
+[00:16:44] Daan: Support should not promise a Saturday, we only say planning will book a slot at a service point and send the time in the app, date and place, indoor or outdoor is not relevant
+[00:17:00] Noor: Planning books the slot, we look at the town of the rider, the service point near that town, the frame number is on the contract, capacity at the service point, and the end date
+[00:17:16] Tarek: Capacity is the real limit, Utrecht can do returns in the morning when the workshop is quieter, in the afternoon repairs pile up, phones ring, walk ins come in
+[00:17:32] Daan: Walk ins, earlier point, if someone walks in without a slot, what do we say, support asks planning first, planning asks the service point, we do not turn the rider away at the counter if we can help
+[00:17:48] Imke: That answer is rider friendly, sales likes that, but the service point must not be expected to do a full check without photos and without the contract on the screen
+[00:18:04] Noor: Agreed, walk in gets a slot if possible, otherwise a new appointment, and no check without a booking, that keeps the photos and the frame number check in order
+[00:18:19] Tarek: Good, because a return check takes time, it is not five minutes, photos, battery for e-bikes, damage look, frame number, you need a table and quiet
+[00:18:35] Noor: Step two timing, first proposal in the planning sheet is within three working days, planning books a slot at a service point within three working days after support checked
+[00:18:51] Daan: Three working days after support, support checks within one working day, so total up to four working days before the rider gets a slot, that is clear to explain
+[00:19:07] Imke: Three working days sounds calm, not rushed, riders have fourteen days notice, we have time, but I worry about the last week before the end date if requests come late
+[00:19:23] Lotte: Finance is fine with three working days, the deposit clock only starts after the check is closed, so a slot in three days does not speed up the deposit, that is step seven
+[00:19:39] Noor: Note proposal three working days for now, we can adjust if Tarek says Utrecht cannot keep it, Tarek what do your colleagues say about three days
+[00:19:55] Tarek: Three days is doable in a normal week, in a holiday week not always, wait, Christmas week we are closed, January first week is the start up, that affects the start date too
+[00:20:11] Daan: Let us keep three working days in the draft for now and talk about the start date again near the end, I think we will need five minutes for that part
+[00:20:27] Noor: Step three, service point, the rider arrives at the booked time with the bike, the charger for an e-bike, the lock and the keys, is that in the app message, Daan
+[00:20:43] Daan: The draft says bring the bike, charger, lock and keys, and remove your own bag and bottles, riders forget bags, we find lights and locks weeks later without a name on them
+[00:20:59] Tarek: Bags forgotten is a small thing, the frame number is the big thing, step three, the service point compares the frame number with the contract, that is the first check
+[00:21:15] Imke: Sales explains the frame number at handover, it is stamped in the frame, on many bikes under the bracket, riders almost never look at it, we look at it for them
+[00:21:31] Daan: Support sees the frame number on the contract screen, the rider sees it in the app under my bike, service point compares the number on the bike with the contract, character by character
+[00:21:47] Tarek: Character by character, yes, zero and the letter O look the same on a dirty frame, we clean the spot first, take a photo later also, but the comparison is step three
+[00:22:03] Noor: And if there is no match, what exactly, please say it clearly for the transcript, because this is a stop moment in the process
+[00:22:19] Tarek: No match, stop and call planning, we do not continue with photos, we do not take the bike into stock, we call planning, that is Noor or her team, and we wait for instruction
+[00:22:35] Daan: Stop and call planning, noted by support, the rider waits, sometimes the rider has the wrong bike, a partner bike, or a contract under a different name, we sort that with planning
+[00:22:51] Imke: Wrong bike happens, housemates swap bikes, I had a sales case, two riders in one house, same model, different frame numbers, returns were a puzzle that day
+[00:23:07] Tarek: Same model, same colour, that is the returning puzzle, the contract decides, not the colour, not the rider story, the frame number compared with the contract decides
+[00:23:23] Lotte: Finance also stops if the frame number does not match, we cannot pay a deposit back on a bike that is not the contract bike, the check stays open until planning solves it
+[00:23:39] Noor: Good, that sentence helps, no match, stop and call planning, bike does not go into the return check, deposit also stays, until planning gives a new instruction
+[00:23:55] Daan: What if the frame number is damaged or worn away, old city bikes, rust, mud, a rider cannot help that, do we still stop
+[00:24:11] Tarek: We clean it, we look with a lamp, if it is still unreadable we stop and call planning, same rule, planning decides with support what proof is enough, photographs of the rest of the bike help
+[00:24:27] Imke: That is fair, riders are nervous when something is worn, they think they will pay for it, we should say in the app, bring the bike as it is, we check the number together
+[00:24:43] Noor: Step four then, photos, after the frame number matches, the service point takes photos of the bike for the file, Daan you said four photos in the draft, say that again please
+[00:24:59] Daan: In my draft I wrote four photos, front, back, left, right, quick set for the file, that was my first thought when I wrote the support text last week
+[00:25:15] Tarek: Sorry to interrupt, four is not enough, it must be six photos, four sides, the display and the frame number, six in total, that is the instruction we use in Utrecht
+[00:25:31] Noor: Thank you, correction noted, six photos, four sides, the display and the frame number, not four, six, Tarek please repeat it once so it is clear for everyone
+[00:25:47] Tarek: Six photos, one front, one back, one left side, one right side, that is the four sides, then the display, then the frame number, six photos for every return check
+[00:26:03] Daan: Display photo, for city bikes without a display we take the dashboard area, for e-bikes the display shows the kilometres, that is useful later for the battery test result
+[00:26:19] Imke: Sales asks why six, riders ask in the shop, I will say six photos so both sides can check damage later, nobody argues from memory, the photos are the proof
+[00:26:35] Tarek: Exactly, a scratch on the left side is on photo three, a dent on the right side is on photo four, without those photos support and finance argue with the rider for weeks
+[00:26:51] Lotte: Finance loves six photos, sorry, finance needs them, damage above fifty euros, an estimate must be based on photos, not on a sentence like a dent somewhere
+[00:27:07] Noor: Tarek, you will write the photo instruction, when can that be ready, we need it in the playbook and for new colleagues at service points before the start
+[00:27:23] Tarek: I will write the photo instruction before 18 December 2026, with the six photos listed, where to stand, light behind you, clean frame number spot, that kind of practical text
+[00:27:39] Daan: Before 18 December, good, I will wait for your text before I change the steps in support, photo instruction is yours, Tarek, owner service point Utrecht in this case
+[00:27:55] Imke: Can the instruction include a bad example, a dark photo, a finger in front of the lens, new colleagues learn faster from a wrong photo than from ten correct ones
+[00:28:11] Tarek: Yes, I can add two wrong examples, too dark and too close, and one good set of six, riders name is not on the instruction, only the bike, that is cleaner
+[00:28:27] Lotte: No rider name on photos in the instruction, good, privacy, the return photos themselves stay in the bike file, only support, service point and finance can open them when needed
+[00:28:43] Noor: Privacy note noted, back to photos, who uploads them, service point or rider, I think service point, at the service point, with the system they already use for repairs
+[00:28:59] Tarek: Service point uploads the six photos the same day, before the bike leaves the table, if the system is slow we do not wait until next morning, photos can be lost then
+[00:29:15] Daan: Support can see the photos when we check damage, that saves a call to Utrecht, or to any service point, we open the file and we see front, back, sides, display, frame
+[00:29:31] Imke: Rider friendly too, if a rider later says the scratch was already there, support opens the six photos from return day and answers with the file, calm and clear
+[00:29:47] Noor: Step four closed, six photos, Tarek writes the photo instruction before 18 December 2026, I repeat that so the action is in the transcript with the correct date
+[00:30:03] Tarek: Before 18 December 2026, yes, I have it in my notebook, I will send it to Noor and Daan, Noor puts it with the playbook, Daan uses it for support answers
+[00:30:19] Noor: Before damage, one correction on step two, we said earlier planning books within three working days, I looked at the Utrecht roster again during the photo part
+[00:30:35] Tarek: I looked too, if planning books in the morning and the service point confirms the same day, three days is slow, riders wait a week in total, support checks in one day, then planning in three
+[00:30:51] Daan: Support hears that wait, riders call after two days and ask where the slot is, we say planning books within three working days, but the rider hears we are slow
+[00:31:07] Imke: Sales would prefer a shorter booking time, a rider who requested a return fourteen days before the end date expects a slot quickly, not at the end of those fourteen days
+[00:31:23] Noor: Proposal, we change step two to two working days, planning books a slot at a service point within two working days after support checks the request, is that agreed
+[00:31:39] Tarek: Two working days works in Utrecht if the slot is morning or late afternoon, we can keep that promise in a normal week, holiday weeks are a different discussion for the start date
+[00:31:55] Lotte: Finance has no objection to two working days, it does not change the deposit timing, the deposit clock starts after the check is closed, not after the booking
+[00:32:11] Daan: Support agrees, two working days, I will change the draft, earlier I wrote three working days in the planning sheet, that version is now old, two is the agreement
+[00:32:27] Noor: Clear for the transcript, step two final is two working days, not three, planning books the slot within two working days, owner planning, after support checked within one working day
+[00:32:43] Imke: Good, I will tell sales, two working days for the slot, one working day for support to check, fourteen days notice from the rider, that chain is easy to say on the phone
+[00:32:59] Tarek: And the rider gets the appointment in the app, date, time, service point address, bring charger lock and keys, that is one message from planning, not three messages from three teams
+[00:33:15] Daan: One message, yes, support does not send a second appointment message, we only send a message if the request is incomplete or if damage needs an estimate later
+[00:33:31] Noor: Step five, damage, the service point looks at the bike after the six photos, normal wear and damage, Tarek what do you see most on returned lease bikes in Utrecht
+[00:33:47] Tarek: Scratches on the frame, a bent mudguard, worn tyres, a saddle torn, lights broken, most is small, we write it down, photos show it, the cost estimate is the question
+[00:34:03] Imke: Sales often hears, I used the bike normally, why would I pay, we explain at handover, normal wear is for Fernhill, damage beyond wear can cost money, small damage under fifty euros does not
+[00:34:19] Lotte: That threshold, up to fifty euros no charge, above fifty euros the service point makes an estimate, let me say the numbers clearly, up to €50 no charge for the rider
+[00:34:35] Daan: Up to €50 no charge, noted, support does not send an invoice for small scratches, we close the damage part in the file, rider hears no charge in the final message
+[00:34:51] Tarek: At the service point we estimate the repair, a new mudguard, a tyre, labour time, the estimate goes to support, the service point does not send it to the rider directly
+[00:35:07] Noor: Estimate to support first, not service point to rider, is that clear for everyone, please say the timing again, Tarek
+[00:35:23] Tarek: Yes continue, estimate to support, service point makes the estimate and support sends it to the rider within three working days, that is the step five rule for damage above fifty euros
+[00:35:39] Daan: Within three working days after support receives the estimate from the service point, support sends it to the rider in the app, with the photos, clear lines, what is broken, what the estimate is
+[00:35:55] Lotte: Above €50, so fifty euros and one euro counts as above, service point estimate, support sends within three working days, up to €50 no charge, those are the two lines finance uses
+[00:36:11] Imke: Example for sales, a scratch repair quoted at thirty five euros, rider pays nothing, a broken display quoted at one hundred twenty euros, rider gets an estimate from support, that is step six
+[00:36:27] Daan: Step six, the rider has ten days to answer the estimate, ten days, rider replies in the app, yes I agree, or no I disagree, or asks a question
+[00:36:43] Tarek: Ten days to answer, the bike waits at the service point or in Utrecht storage, we do not repair damage first and talk later, we wait for the riders answer, that is important
+[00:36:59] Lotte: If the rider agrees, support closes the estimate step and finance can continue with the deposit after the check is closed, if the rider does not answer, that is a separate question
+[00:37:15] Noor: Say that separate question clearly, Lotte, because I do not want a wrong answer in the transcript, what happens when a rider does not answer within ten days
+[00:37:31] Lotte: That is not decided today, what happens when the rider does not answer is NOT decided, I will find out for finance, I will check how we handle no reply and come back to Noor
+[00:37:47] Daan: Not decided, noted, support will not write we will charge you automatically after ten days, because finance has not decided that, I will leave that sentence out of the app message
+[00:38:03] Imke: And if the rider disagrees with the estimate, who decides then, sales hears riders say the damage was already there, that is a tense phone call, we need a clear owner
+[00:38:19] Noor: We talk about that now for a few minutes, but I warn everyone, we may not finish it today, who decides when a rider disagrees is still open after this meeting unless we truly agree
+[00:38:35] Tarek: From the service point view, we made the estimate and we have the six photos, but we cannot be judge in our own case, that feels wrong to riders
+[00:38:51] Noor: Sorry, date interruption before we finish damage, Tarek, your team is on holiday in the first week of January, 4 January does not work, correct
+[00:39:07] Tarek: Correct, closed between Christmas and New Year, team back gradually, training on the six photos is not done, 4 January is too early for Utrecht
+[00:39:23] Imke: Sales can live with a later start, riders in December hear the new system starts later, the old way still works for requests already sent
+[00:39:39] Noor: Proposal, move it now, new process starts on 11 January 2027, not 4 January, that gives Utrecht a full week, is that agreed
+[00:39:55] Tarek: Agreed, 11 January works, team is back and training is done, please move the start to 11 January 2027
+[00:40:11] Daan: Back to disagreement, decider not decided today, support listens, checks photos again, calls the service point, writes the riders words in the file
+[00:40:27] Noor: Leave both damage questions open, no answer will be found out by Lotte, who decides on disagreement we bring back, nobody is named decider today
+[00:40:43] Lotte: I will find out what happens when a rider does not answer, I will check finance and the contract and send Noor one short email with the answer
+[00:40:59] Imke: While we are on riders, proposal from sales, not a decision, just an idea, a voucher of twenty five euros for riders who lease again within a month after returning
+[00:41:15] Daan: Voucher idea noted, Imke, a €25 voucher for riders who lease again within a month, support would get questions, where is the voucher, in the app, by email, how long is it valid
+[00:41:31] Lotte: Finance would need costs, how many riders lease again within a month, what is a voucher in our system, I cannot approve that idea today, and I am not deciding it here
+[00:41:47] Noor: Mark it clearly, idea by Imke, not decided, we park the voucher and we do not put it in the return process steps, sales can work it out separately after this meeting
+[00:42:03] Imke: Fine, parked, I only wanted it said out loud, riders who return and immediately want a new bike, a small thank you could help, but it is not part of steps one to seven
+[00:42:19] Tarek: Utrecht sees those riders too, they return a city bike and ask for an e-bike the same week, sales helps them, but the return check still has to be done first, voucher or no voucher
+[00:42:35] Noor: E-bikes now, battery test, every e-bike return, Tarek what do you do at the service point before the bike can go back into stock for a new rider
+[00:42:51] Tarek: Battery test at every return for e-bikes, we charge if needed, we run the test, we write the result in the file, under seventy percent means the bike goes to the workshop in Zwolle
+[00:43:07] Daan: Under 70% to Zwolle, and not back in stock, say the second part too, because sales sometimes hopes a bike can be rented again quickly, Zwolle decides after the workshop look
+[00:43:23] Tarek: Not back in stock if under 70%, it goes to Zwolle, the workshop there, we do not rent it out from Utrecht, the test result is in the file with the six photos
+[00:43:39] Imke: Sales needs that sentence, result under 70% means workshop in Zwolle and not back in stock, a rider asking for a replacement e-bike might wait longer if the returned bike fails the test
+[00:43:55] Lotte: Finance sees the battery result when the check is closed, a bike to Zwolle is not a closed stock bike yet, but the deposit calculation for the rider is separate, damage threshold still applies
+[00:44:11] Daan: Battery test and damage estimates can influence each other, a bike with damage above fifty euros and a battery under seventy percent, both things go in the file, support sends one clear message
+[00:44:27] Noor: One message, photos, damage estimate if above €50, battery result is internal mostly, rider does not need a workshop lecture in the app, just the outcome for the deposit
+[00:44:43] Imke: Quick question from sales, do we ever collect a bike at a riders home, people ask when they move or when the bike is broken and cannot be ridden to the service point
+[00:44:59] Tarek: We talked about that in Utrecht, collection costs a van, a person, fuel, time, for one bike it is too expensive, and planning becomes a taxi service, sorry, that is my short version
+[00:45:15] Lotte: Too expensive, finance rejected that idea clearly before, picking bikes up at home is too expensive for Fernhill, we cannot carry that cost for every return
+[00:45:31] Noor: Decision, rejected clearly, no pickup at home, the rider brings the bike to the service point at the booked slot, if the bike cannot be ridden we discuss an exception with planning, but home pickup is not in the process
+[00:45:47] Daan: Support will write that politely, bring the bike to the service point, that is where the frame number check and the six photos happen, a home pickup would break step three and four
+[00:46:03] Imke: Sales agrees, no home pickup, I will stop suggesting it in sales meetings, too expensive was already said in October, I wanted to hear it in this process discussion too
+[00:46:19] Noor: Date confirmation, we moved the start earlier to 11 January because Tareks team is on holiday, now the knock-on for December requests and the app message
+[00:46:35] Tarek: In the first week of January we train the team and test the six photos informally on normal returns under the old process, so 11 January is realistic, not rushed
+[00:46:51] Imke: Sales tells riders in December that the new appointment system starts on 11 January, requests before that stay on the old way, no rider is moved halfway
+[00:47:07] Daan: Support can work the old process one more week, team is ready, I change the app message before 8 January 2027 with the new date, that is my action
+[00:47:23] Noor: Sentence for the notes, returns that were asked for before 11 January follow the old process, support keeps those requests in the old flow from start to finish
+[00:47:39] Tarek: Eleven January works for Utrecht, team back, training done, photo instruction before 18 December gives us time to prepare in the first week
+[00:47:55] Lotte: Finance agrees with 11 January 2027, deposit timing does not change, the date a rider asked decides which process applies, old requests stay old
+[00:48:11] Daan: Planning roster is thin in that first week, Bas is still ill, so old process for early requests is also simpler for support and planning to staff
+[00:48:27] Noor: Clear, start is 11 January 2027, 4 January is replaced because Tareks team is on holiday and needs the extra week, Daan notes that reason
+[00:48:43] Imke: Before the last steps, the coffee machine in our sales office is still leaking, maintenance put a new bucket, the old bucket was full this morning, someone laughed and said return process for coffee
+[00:48:59] Tarek: Utrecht machine is different, it stops halfway, half a cup, then a beep, you press again, it is like step two in the old version, three times before it works, sorry, bad joke
+[00:49:15] Daan: Support machine is fine, we emptied the drip tray, small victory, I will not send a ticket, if I send a ticket it takes three working days and coffee in support is serious business in December
+[00:49:31] Noor: Coffee ticket noted as not an action for today, back to step seven, Lotte, deposit, the rider expects the deposit back fast, what can finance honestly promise in the process
+[00:49:47] Lotte: Finance pays the deposit back within seven working days after the check is closed, seven working days, Monday to Friday, after the service point check and damage part are closed in the file
+[00:50:03] Daan: Within seven working days, support will write that in the final message, check is closed means photos are in, frame number matched, damage part finished, battery result written for e-bikes
+[00:50:19] Imke: Riders ask sales for three days, I always have to say seven working days is our promise, faster is welcome surprise but do not promise it, that is what I tell them now
+[00:50:35] Lotte: The finance system cannot do it faster, I want that in the transcript, seven working days is the fastest our system can pay a deposit back after the check is closed, we tried shorter in a test
+[00:50:51] Tarek: Seven working days from closed check, Utrecht closes the check the same day as the return if photos and battery are done, delays come from damage estimates and open answers, not from the service point table
+[00:51:07] Noor: Deposit is one month, comes back at the end, that was in the lease conditions from the start, city bike and e-bike both, the amount depends on the monthly price they paid
+[00:51:23] Daan: My action, I change the message in the app before 8 January 2027, with the start date of 11 January 2027, fourteen days, one working day, two working days, six photos if needed in the rider text
+[00:51:39] Tarek: My action stays, I write the photo instruction before 18 December 2026, six photos, four sides, display, frame number, wrong examples, I send it to Noor and Daan before that date
+[00:51:55] Imke: Sales action from me, I inform the sales team that home pickup is rejected, voucher is only an idea not decided, and new process start is 11 January, I will say it in the Friday sales huddle
+[00:52:11] Lotte: Finance action from me, I will find out what happens when a rider does not answer the estimate within ten days, and I will bring that answer to Noor, the disagreement decider stays open for next meeting
+[00:52:27] Noor: Christmas dinner, practical minute, who is going, Imke you collected menu choices, Utrecht team is coming with four people, planning is almost complete, Bas cannot promise yet because of his back
+[00:52:43] Imke: Menu choices are in, vegetarian is fine, nobody is difficult this year, I sent the list, dessert was the longest discussion, coffee after dinner is on the house, that solved the machine problem for one evening
+[00:52:59] Tarek: Utrecht asked if partners can come, I said check the invite, I think partners are welcome, I will confirm tomorrow, my partner asked about parking, I have no answer, I will write it in the group message
+[00:53:15] Daan: Support dinner, I go, I bring the secret santa name to the office tomorrow, I still do not know who has me, that is fine, a small book is a safe present in our team
+[00:53:31] Noor: One thing we forgot, returns that riders asked for before 11 January follow the old process, no mixing, otherwise nobody knows which rule counts
+[00:54:51] Noor: Thank you all, actions are clear, open questions are named as open, coffee machine stays leaking, Christmas dinner soon, I close the meeting, speak next week about the two damage questions
+[00:55:07] Daan: Thanks, I will type the actions after, bye everyone, drive safe, Tarek good luck with the Utrecht machine and the holiday roster
+[00:55:23] Tarek: Bye, photos will be six, I promise, and I will send the instruction before 18 December, bye from Utrecht

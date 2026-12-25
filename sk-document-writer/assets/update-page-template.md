@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Update Page Template"
 description: "Shape, guidance and example for a page about what changed and what the reader must do."
-version: 1.0.0.0
+version: 1.0.5.0
 ---
 
 # Document Writer - Update Page Template
@@ -105,17 +105,89 @@ Leave out what the user did not give in the block at the top. Never make up a ve
 
 ## 4. HOW TO FILL EACH PART
 
-- **Takeaway:** the change itself comes first. Never open with the reason or with "As you may know"
-- **What changed:** one H3 per change, the one with the most effect first. With one change, leave out the H3. Before, Now and From stay together as field lines
-- **Why:** only with a reason from the sources
-- **What you need to do:** one bullet per person or team. When nobody has to act, say "You do not need to do anything" only when a source says so
-- **What stays the same:** only points from the sources
-- **Work that already runs:** the question that comes up most after a change. When the sources skip it, make it an open point
-- **Version list:** for an update of an existing page, name the version and link to that page
+### Title and opening block
+
+The title is the change itself as a short sentence, such as "Estimates go out within 2 days". "Update repair process" makes everyone open the page to find out whether it matters. The opening block names the subject and the start date.
+
+### Takeaway
+
+The change comes first, with its date and who it is for. Never open with the reason or with "As you may know".
+
+- **Weak:** "We are always looking for ways to improve our service, so we looked at the estimate process."
+- **Better:** "From 1 February 2027 a customer gets an estimate within 2 days. This page tells the mechanics and Noor what to do."
+
+### What changed
+
+One H3 per change, the one with the most effect first. With one change, leave out the H3. Before, Now and From stay together as field lines and speak about the same thing, so the reader can compare them.
+
+- **Weak:** "**Before:** estimates were slow. **Now:** 2 days"
+- **Better:** "**Before:** the estimate goes out within 3 days. **Now:** the estimate goes out within 2 days"
+
+When the sources do not give the old situation, leave out "Before" and do not guess it.
+
+### Why
+
+One or two sentences, only with a reason from the sources. Skip praise for the change.
+
+### What you need to do
+
+One bullet per person or team, with the action and its date. People search for their own name here, so use the name they use themselves. When someone has to do something before the start date, put that first.
+
+"You do not need to do anything" is a claim too. Write it only when a source says so.
+
+### What stays the same
+
+Points people may think have changed, only from the sources. This section stops more questions than the reason does.
+
+### Work that already runs
+
+The question that comes up most after a change: which rule holds for work that started before the date. When the sources skip it, make it an open point.
+
+### Still open
+
+What nobody decided yet, and who can answer it when the sources name that person. Say it when an open point stops people from working with the change.
+
+### Questions
+
+One person or place, only when the sources name it.
+
+### Version list
+
+For an update of an existing page, name the version and that page. Keep older versions in one line each, the newest first.
 
 ---
 
-## 5. EXAMPLE
+## 5. SHORT AND LONG VERSIONS
+
+**One change for one team.** The takeaway, the field lines and what to do. Ten lines can be enough.
+
+**Two to five changes.** The normal size: one H3 per change, and one shared section with what each person must do.
+
+**Many changes at once,** such as a quarterly update:
+
+1. Open with the two or three changes that touch the most people
+2. Group the rest per team or per document, whichever the reader searches for
+3. Put all actions with a date together in one section, sorted by date
+4. End with what is no longer in use
+
+**A change that is only planned.** Say so in the title or in the first sentence, and use "planned" with each date. Leave out "What you need to do" until there is something to do.
+
+**A new page replaces an old one.** Keep the update page short and point to the new page by name. The rules stand there once.
+
+---
+
+## 6. COMMON MISTAKES
+
+- **The news is on the second screen.** Reason, background and thanks come first. Turn the page around
+- **"With immediate effect".** Write the date
+- **A plan sounds like a fact.** "We now work with vouchers" is wrong when someone only proposed it
+- **The date moved.** The source gives a date and changes it later. Only the last one goes on the page
+- **Nobody is named.** "Estimates have to be sent faster" leaves everybody waiting for somebody else
+- **Old rules without a mark.** A reader who scans takes the first number they see. Give the old situation only behind "Before"
+
+---
+
+## 7. EXAMPLE
 
 Notes from the user:
 
@@ -173,7 +245,7 @@ The question about January decides how people treat work that already runs, so i
 
 ---
 
-## 6. CHECK BEFORE DELIVERY
+## 8. CHECK BEFORE DELIVERY
 
 1. The first two sentences hold the change, the date and who it is for
 2. Old and new cannot be mistaken for each other

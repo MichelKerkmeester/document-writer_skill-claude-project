@@ -7,7 +7,7 @@ Words never change. Long paragraphs are only reported, because a cut needs judgm
 import re
 import sys
 
-from doc_model import DIVIDER, fence_mask, kind, level, stays_together
+from doc_model import DIVIDER, fence_mask, kind, level, split_lead, stays_together
 
 LONG = 350
 
@@ -57,8 +57,16 @@ def add_air(lines):
     return out
 
 
+def split_leads(lines):
+    """A bold title that opens a paragraph stands on its own line, and the text follows on the next one."""
+    out = []
+    for line, fenced in zip(lines, fence_mask(lines)):
+        out += (not fenced and kind(line) == 'text' and split_lead(line)) or [line]
+    return out
+
+
 def dress_headings(lines):
-    """Divider directly under every H2 and H3, and an empty spacer heading above it."""
+    """Divider directly under every H2 and H3, none under a small label, and an empty spacer heading above."""
     out, mask, i = [], fence_mask(lines), 0
     while i < len(lines):
         line = lines[i]
@@ -79,14 +87,26 @@ def dress_headings(lines):
             continue
         out.append(line)
         i += 1
+        # A small label carries no divider, so one written directly under it goes.
+        if not mask[i - 1] and kind(line) == 'heading' and level(line) >= 4:
+            while i < len(lines) and kind(lines[i]) == 'divider':
+                i += 1
     return out
+
+
+def same_dividers(lines):
+    """Write every divider the one way ClickUp keeps, outside code and the settings block at the top."""
+    mask, start = fence_mask(lines), 0
+    if lines and lines[0].strip() == '---':
+        start = next((i + 1 for i, x in enumerate(lines[1:], 1) if x.strip() == '---'), 0)
+    return [DIVIDER if i >= start and not mask[i] and kind(x) == 'divider' else x for i, x in enumerate(lines)]
 
 
 def format_text(text, dictionary=False):
     lines, skipped = text.split('\n'), []
     if dictionary:
         lines, skipped = split_terms(lines)
-    return '\n'.join(dress_headings(drop_contents(add_air(lines)))), skipped
+    return '\n'.join(dress_headings(drop_contents(add_air(split_leads(same_dividers(lines)))))), skipped
 
 
 def main():

@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Dictionary Template"
 description: "Shape, guidance and example for a list of terms with a Dutch and an English meaning."
-version: 1.0.0.0
+version: 1.0.5.0
 ---
 
 # Document Writer - Dictionary Template
@@ -93,17 +93,79 @@ Leave out what the user did not give in the block at the top. Never make up a ve
 
 ## 4. HOW TO FILL EACH PART
 
-- **Themes:** three to ten terms each. With fewer than ten terms in total, use one theme. Keep the user's order in an existing list, and sort a new list by alphabet inside each theme
-- **Term:** in bold with the translation in brackets. When both languages use the same word, leave the brackets out
-- **Meaning:** one or two sentences. Say what it is, then what makes it different. Never use the term to explain itself
-- **Two languages:** always Dutch first and English second, each in its own sub-bullet and without a slash. Both say the same, with the same numbers
-- **Abbreviations:** write the full words first in the meaning
-- **Easily mixed up:** only pairs the sources show or the user asks about
-- **Existing list:** in Format every word stays. Only the slash between the languages and the period or colon after the term may go
+### Title and opening block
+
+The title names the field, such as "Lease terms". The opening block says in one line that this is a term list in Dutch and English.
+
+### Takeaway
+
+One or two sentences: which terms the list covers and who uses it. Say it here when the company's meaning differs from the general one.
+
+- **Weak:** "Below you can find an overview of terms and definitions."
+- **Better:** "This list explains lease terms for everyone who talks to customers."
+
+### Themes
+
+Three to ten terms each, with one line on what they are about. Name a theme after the situation in which people meet the words, such as "Money in a lease". With fewer than ten terms in total, use one theme. Keep the user's order in an existing list, and sort a new list by alphabet inside each theme.
+
+### Term
+
+The term in bold with the translation in brackets. Write it as people use it in a sentence, in the singular and with a capital only at the start. When both languages use the same word, leave the brackets out. The language the company uses most comes first, and that choice is the same through the whole list.
+
+### Meaning
+
+One or two sentences. Say what kind of thing it is, then what makes it different from its neighbours. Keep a number or a limit that belongs to the meaning.
+
+- **Weak:** "Deposit: the deposit the customer pays."
+- **Better:** "Deposit: the amount the customer pays before the lease starts. The customer gets it back at the end."
+
+### Two languages
+
+Always Dutch first and English second, each in its own sub-bullet and without a slash. Both say the same, with the same numbers and the same limits. Translate the meaning and not word by word. When you translated a meaning yourself, name that term in the reply.
+
+### Abbreviations
+
+Write the full words first in the meaning, then what it is. When people use only the abbreviation, that is the term. Put the full words in the meaning and give no second entry.
+
+### Easily mixed up
+
+Only pairs the sources show or the user asks about. Give the difference in one sentence per language, and name when to use which.
+
+### Still open
+
+Each term without a meaning, and each term with two meanings that disagree. A general meaning you happen to know is no source.
 
 ---
 
-## 5. EXAMPLE
+## 5. SHORT AND LONG VERSIONS
+
+**Up to ten terms.** One theme, no "Easily mixed up" unless the sources ask for it.
+
+**Ten to forty terms.** The normal size: three to six themes on one page.
+
+**More than forty terms.** Readers search and do not scroll, so consistency counts more than the introduction:
+
+1. Give a theme with more than about ten terms a second look. Often it holds two themes
+2. Make a theme its own page with an H1 when the list passes about a hundred terms
+3. Check for doubles across the themes, because the same term often stands under money and under contracts
+4. Work theme by theme and count the terms before and after
+
+**An existing list that only needs layout.** Every word stays. Only the slash between the two languages and the period or colon after the term may go. A meaning that holds a slash of its own, such as "12 / 24 months", needs a look: split at the slash between the languages and keep the other one.
+
+---
+
+## 6. COMMON MISTAKES
+
+- **The term explains itself.** "A trade-in is when a bike is traded in" tells nothing new
+- **The languages say different things.** The Dutch line has the limit of 14 days and the English line misses it
+- **A meaning from general knowledge.** The company may use "residual value" in its own way. Ask or leave it open
+- **One thing under two names.** Choose the company's word and mention the other one in the meaning: "Also called garage in older texts"
+- **A rule dressed as a meaning.** "Deposit: always ask for it before you order" is an instruction. The meaning says what it is
+- **A lost term.** In a long list one line disappears easily. Count them
+
+---
+
+## 7. EXAMPLE
 
 Notes from the user:
 
@@ -147,7 +209,7 @@ The term without a meaning is an open point, also when its general meaning is we
 
 ---
 
-## 6. CHECK BEFORE DELIVERY
+## 8. CHECK BEFORE DELIVERY
 
 1. Every term has a meaning in both languages, and the two say the same
 2. No term appears twice, also not under another spelling
