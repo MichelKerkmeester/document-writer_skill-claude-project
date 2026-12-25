@@ -1,0 +1,66 @@
+{
+  "load_variables_from": [
+    {
+      "variable_loader_type": "dotenv",
+      "env_file_path": ".env"
+    }
+  ],
+  "tool_repository": {
+    "tool_repository_type": "in_memory"
+  },
+  "tool_search_strategy": {
+    "tool_search_strategy_type": "tag_and_description_word_match"
+  },
+  "manual_call_templates": [
+    {
+      "name": "clickup_official",
+      "call_template_type": "mcp",
+      "config": {
+        "mcpServers": {
+          "clickup_official": {
+            "transport": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "mcp-remote",
+              "https://mcp.clickup.com/mcp"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "aside",
+      "call_template_type": "mcp",
+      "config": {
+        "mcpServers": {
+          "aside": {
+            "transport": "stdio",
+            "command": "aside",
+            "args": [
+              "mcp"
+            ],
+            "env": {}
+          }
+        }
+      }
+    },
+    {
+      "name": "chrome_devtools_live",
+      "call_template_type": "mcp",
+      "config": {
+        "mcpServers": {
+          "chrome_devtools_live": {
+            "transport": "stdio",
+            "command": "npx",
+            "args": [
+              "chrome-devtools-mcp@0.26.0",
+              "--autoConnect"
+            ],
+            "env": {}
+          }
+        }
+      }
+    }
+  ]
+}

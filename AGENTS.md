@@ -16,6 +16,8 @@ This file is the entry point for command-line agents. It overrides coding defaul
 
 Run every script from `sk-document-writer/`.
 
+`mcp-click-up/`, `mcp-browser-use/` and `mcp-code-mode/` are tool guides for a ClickUp upload. Open them only when `references/clickup-upload.md` names them. They never replace the identity or the rules of `sk-document-writer`.
+
 ---
 
 ## 2. BOUNDARIES
@@ -40,3 +42,5 @@ Run every script from `sk-document-writer/`.
 ## 4. MAINTENANCE
 
 A request to change this system itself is maintenance. Change the skill first, then the Claude Project by hand as `claude project/README.md` says, then add a changelog entry. Run `python3 benchmark/run_checks.py` before a commit.
+
+Never edit the three `mcp-*` folders or `scripts/vendored/` here. They are copies of public Skilled skills, pinned in `vendor.json`. `bash scripts/update-vendored.sh` brings them in step, and `scripts/README.md` has the rest.

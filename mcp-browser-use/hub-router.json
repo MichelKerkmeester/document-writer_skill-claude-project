@@ -1,0 +1,253 @@
+{
+  "skill": "mcp-browser-use",
+  "version": "1.2.4.0",
+  "routerPolicy": {
+    "defaultMode": null,
+    "ambiguityDelta": 1,
+    "tieBreak": [
+      "mcp-aside-devtools",
+      "mcp-bladebro",
+      "mcp-chrome-devtools"
+    ],
+    "outcomes": {
+      "single": "one dominant browser signal routes to one mode, and generic browser work routes to Aside",
+      "orderedBundle": "multiple explicitly named browser tools route in tie-break order",
+      "defer": "a request that names no browser work and no mode asks for disambiguation"
+    },
+    "defaultResource": [
+      "ROUTER.md",
+      "mode-registry.json"
+    ],
+    "defaultResourceSemantics": "fallback-only",
+    "defaultResourceContract": "A scored route assembles exactly the selected mode's declared resources. defaultResource is consulted only when no mode scores, and then only as the defer-time suggestion offered alongside disambiguation. It is never added to a scored route's resource set.",
+    "discoveryClasses": [
+      "hub-identity"
+    ],
+    "discoveryClassesContract": "Classes listed here are hub discovery and defer evidence only. No mode's scoring classes reference them, so a prompt that matches only discovery vocabulary scores zero modes and takes the defer outcome instead of fanning out to every mode. Generic browser work is not a discovery class: it scores the Aside mode."
+  },
+  "routerSignals": {
+    "mcp-aside-devtools": {
+      "weight": 4,
+      "classes": [
+        "aside-devtools-aliases",
+        "aside-v2-surface",
+        "aside-repl-evidence",
+        "headless-signed-in",
+        "generic-browser-work"
+      ],
+      "resources": [
+        "mcp-aside-devtools/SKILL.md"
+      ]
+    },
+    "mcp-bladebro": {
+      "weight": 4,
+      "classes": [
+        "bladebro-aliases",
+        "bladebro-workflow"
+      ],
+      "resources": [
+        "mcp-bladebro/SKILL.md"
+      ]
+    },
+    "mcp-chrome-devtools": {
+      "weight": 4,
+      "classes": [
+        "chrome-devtools-aliases",
+        "browser-debug"
+      ],
+      "resources": [
+        "mcp-chrome-devtools/SKILL.md"
+      ]
+    }
+  },
+  "vocabularyClasses": {
+    "hub-identity": {
+      "note": "Discovery-only. Hub-level vocabulary that identifies this hub, not any one mode. Deliberately unreferenced by routerSignals, so hub-identity-only prompts defer.",
+      "keywords": [
+        "mcp-browser-use",
+        "mode-registry",
+        "hub-router"
+      ]
+    },
+    "generic-browser-work": {
+      "note": "Generic browser work that names no tool. It scores the Aside mode, because Aside is the first choice for browser work. The Aside mode checks that Aside is available and hands the request to Bladebro, then to Chrome DevTools, when it is not. Chrome-only vocabulary such as Lighthouse, HAR export and raw CDP sits in the Chrome DevTools classes and is never listed here. Each phrase names a site, a page or the browser itself, because a bare \"check the form\" or \"web browser\" also describes code work.",
+      "keywords": [
+        "browser automation",
+        "automate the browser",
+        "agentic browser",
+        "ai browser automation",
+        "browser agent",
+        "natural language browser",
+        "open this site",
+        "open this website",
+        "open the site",
+        "visit this url",
+        "fill out the form on",
+        "fill in the form on",
+        "check the form on"
+      ]
+    },
+    "chrome-devtools-aliases": {
+      "keywords": [
+        "chrome devtools",
+        "open devtools",
+        "via devtools",
+        "use devtools",
+        "in devtools",
+        "devtools console",
+        "browser debug",
+        "lighthouse audit",
+        "run lighthouse",
+        "run a lighthouse",
+        "bdg",
+        "cdp",
+        "chrome-devtools",
+        "mcp-chrome-devtools",
+        "chrome_devtools_live",
+        "chrome devtools live",
+        "chrome live manual",
+        "remote debugging",
+        "chrome autoconnect",
+        "my own chrome",
+        "signed-in chrome",
+        "logged in chrome",
+        "chrome_devtools_headless",
+        "chrome devtools headless",
+        "headless chrome",
+        "headless chrome profile",
+        "chrome agent profile"
+      ]
+    },
+    "browser-debug": {
+      "note": "Debugging and inspection vocabulary. It stays here and out of the Bladebro and Aside classes, so a debugging request that names these terms scores Chrome DevTools.",
+      "keywords": [
+        "inspect the dom",
+        "screenshot capture",
+        "console errors",
+        "network requests",
+        "har export",
+        "export a har of",
+        "capture a har",
+        "save a har",
+        "as a har file",
+        "export the network log",
+        "record a performance trace",
+        "capture a performance trace",
+        "chrome performance trace",
+        "cdp domain",
+        "capture browser screenshots",
+        "core web vitals"
+      ]
+    },
+    "aside-devtools-aliases": {
+      "note": "Bare aside is left out because it is an ordinary English word, and phrases such as \"set that aside\" lifted this hub above the advisor floor. Requests that name the tool use a verb form instead, so \"run aside on the pricing page\" and \"open aside and log in\" still route here. Forms such as \"aside to\" and \"in aside\" stay out for the same reason.",
+      "keywords": [
+        "use aside",
+        "run aside",
+        "open aside",
+        "with aside",
+        "aside browser",
+        "aside cli",
+        "aside mcp",
+        "aside repl",
+        "aside daemon",
+        "aside account",
+        "aside devtools",
+        "mcp-aside-devtools",
+        "in aside"
+      ]
+    },
+    "aside-v2-surface": {
+      "note": "Aside 2.x command groups. Each phrase carries a subcommand or a possessive, because a bare \"aside memory\" or \"aside history\" also reads as ordinary English after \"leaving\" or \"setting\".",
+      "keywords": [
+        "aside exec",
+        "aside session resume",
+        "aside session list",
+        "aside session inspect",
+        "aside session stop",
+        "aside session steer",
+        "aside session queue",
+        "the aside session",
+        "an aside session",
+        "my aside session",
+        "my aside sessions",
+        "aside memory search",
+        "my aside memory",
+        "aside history search",
+        "my aside history",
+        "aside host use",
+        "aside host list",
+        "aside host profiles",
+        "aside remote host",
+        "aside skills list",
+        "aside skills show",
+        "aside skills install",
+        "aside site skill",
+        "aside sub-profile",
+        "aside sub profile",
+        "aside subprofile"
+      ]
+    },
+    "aside-repl-evidence": {
+      "note": "Deterministic REPL replay and evidence capture. These phrases carry no agentic or stealth qualifier, because agentic and stealth signed-in work belongs to the Bladebro classes.",
+      "keywords": [
+        "capture repl evidence",
+        "repl evidence capture",
+        "deterministic signed-in proof",
+        "sandboxed playwright repl",
+        "replay this signed-in",
+        "replay the signed-in",
+        "signed-in replay",
+        "fill out the form in my signed-in",
+        "fill in the form in my signed-in"
+      ]
+    },
+    "headless-signed-in": {
+      "note": "Signed-in browsing with no window. It scores the Aside mode, because the headless script clones the Aside profile by default and Aside is the first choice for browser work. Every phrase pairs headless with signed-in, a window or Aside, because a bare \"headless\" also names headless CMS and headless test runs. Chrome-only headless phrases sit in the Chrome DevTools aliases, and the Bladebro no-window clone lane sits in the Bladebro workflow.",
+      "keywords": [
+        "headless signed-in",
+        "signed-in headless",
+        "headless signed in",
+        "signed in headless",
+        "browser with no window",
+        "no-window browser",
+        "without a browser window",
+        "headless aside",
+        "aside headless",
+        "headless-profile.sh"
+      ]
+    },
+    "bladebro-aliases": {
+      "keywords": [
+        "bladebro",
+        "bladebro cli",
+        "bladebro mcp",
+        "stealth browser",
+        "bladebro rb",
+        "mcp-bladebro"
+      ]
+    },
+    "bladebro-workflow": {
+      "note": "Agentic branching, stealth signed-in work and caller-owned browser attachment. Tie-break order places Aside first, then Bladebro, then Chrome DevTools.",
+      "keywords": [
+        "agentic signed-in",
+        "stealth signed-in",
+        "agentic branching",
+        "anti-detection browser",
+        "attach to my open browser",
+        "caller-owned browser",
+        "browser i already have open",
+        "already-open browser",
+        "already open browser",
+        "without getting flagged as a bot",
+        "attach to the browser i have open",
+        "without bot detection",
+        "avoid bot detection",
+        "rb visible off",
+        "bladebro headless",
+        "bladebro no window",
+        "bladebro without a window"
+      ]
+    }
+  }
+}

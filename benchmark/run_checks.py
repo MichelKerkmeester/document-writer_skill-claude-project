@@ -4,6 +4,7 @@
 Usage: python3 benchmark/run_checks.py
 Exit 0 when clean, 1 on a finding.
 """
+import json
 import os
 import re
 import subprocess
@@ -125,6 +126,19 @@ def public_files():
     return [n for n in names if not (outer and PRIVATE_PATHS.match(n))]
 
 
+def bundled_folders():
+    """The folders vendor.json lists. They are copies of public skills and are changed only at their source."""
+    return tuple(f'{package["local_path"]}/' for package in json.loads(read(os.path.join(ROOT, 'vendor.json')))['packages'])
+
+
+def check_bundled():
+    """Every bundled skill still equals the version vendor.json pins."""
+    script = os.path.join(ROOT, 'scripts', 'vendor-sync.py')
+    result = subprocess.run([sys.executable, script, 'status', '--local'], capture_output=True, text=True)
+    if result.returncode:
+        yield (result.stdout + result.stderr).strip()[-600:]
+
+
 def check_links(names):
     for name in names:
         if not name.endswith('.md') or '/fixtures/' in name:
@@ -158,14 +172,16 @@ def check_private(names):
 
 def main():
     names, failed = public_files(), 0
+    own = [n for n in names if not n.startswith(bundled_folders())]
     for title, findings in (('Scripts', check_scripts()), ('Templates', check_templates()), ('Skill and Project', check_parity()),
-                            ('Links', check_links(names)), ('Private text', check_private(names))):
+                            ('Links', check_links(own)), ('Private text', check_private(own)),
+                            ('Bundled skills', check_bundled())):
         found = list(findings)
         failed += len(found)
         print(f'{title}: ' + ('ok' if not found else f'{len(found)} finding(s)'))
         for finding in found:
             print('  ' + finding)
-    print(f'{len(names)} public files checked')
+    print(f'{len(own)} public files checked, {len(names) - len(own)} more in bundled skills')
     return 1 if failed else 0
 
 

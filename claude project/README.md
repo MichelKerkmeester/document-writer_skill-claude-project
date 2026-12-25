@@ -6,7 +6,7 @@ The claude.ai version of Document Writer, written by hand from the skill.
 
 ```text
 claude project/
-|-- Custom Instructions.md        <- Project kernel v1.0.5, Skill v1.0.5.0 aligned
+|-- Custom Instructions.md        <- Project kernel v1.0.5, Skill v1.0.6.0 aligned
 |-- README.md                     <- this page
 |-- templates/                    <- the company document, to fill in
 |   `-- Document Writer - Local - Company.md

@@ -37,6 +37,7 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 - **English and Dutch** - new text follows the Human Voice rules of its language
 - **Your Company** - one private file teaches it your words, your facts and your other systems
 - **ClickUp Upload** - brings a page live in place when you ask, so PDF cards and tables stay
+- **Bundled Tools** - the ClickUp, browser and Code Mode skills come with it, and one command updates them
 
 &nbsp;
 
@@ -104,7 +105,7 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Templates | Six document types, each with a full example |
 | Languages | English and Dutch |
 | Test scenarios | 39, of which 19 for the skill and 20 for the Project |
-| Versions | `sk-document-writer` 1.0.5.0, Project kernel v1.0.5 |
+| Versions | `sk-document-writer` 1.0.6.0, Project kernel v1.0.5 |
 | License | MIT |
 
 &nbsp;
@@ -126,7 +127,7 @@ Open the folder in an agent CLI that reads `AGENTS.md`. It reads that file first
 python3 benchmark/run_checks.py
 ```
 
-A healthy copy says `ok` five times.
+A healthy copy says `ok` six times.
 
 ### Set Up the claude.ai Project
 
@@ -236,6 +237,28 @@ A ClickUp upload only happens when you ask for it, and only in the terminal rout
 2. The tool edits the page in place, so PDF cards, tables and links stay
 3. It reads the live page back and calls it live only with zero lines different
 
+### Set up the ClickUp tools once
+
+The tools come with this repository. You need Node 24:
+
+```bash
+cd mcp-code-mode/mcp-server && npm ci && npm run build
+```
+
+Then start your agent in this folder. `.mcp.json` and `opencode.json` start the server for you, and ClickUp asks you to sign in on first use.
+
+### Update the bundled tools
+
+`mcp-click-up/`, `mcp-browser-use/` and `mcp-code-mode/` are copies of skills in the public [Skilled](https://github.com/MichelKerkmeester/skilled-agent-harness_spec-driven-loops) repository. One command brings them in step and runs the checks:
+
+```bash
+bash scripts/update-vendored.sh
+```
+
+`vendor.json` holds the exact version of each copy. [The scripts guide](scripts/README.md) has the other commands.
+
+### What an upload needs
+
 It needs the Aside browser, signed in to ClickUp, and your workspace ID in the company file or in `CLICKUP_WORKSPACE_ID`. [ClickUp Upload](sk-document-writer/references/clickup-upload.md) has the steps.
 
 &nbsp;
@@ -258,13 +281,14 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 
 ## 9. 🧪 TESTS AND CHECKS
 
-`python3 benchmark/run_checks.py` tests five things:
+`python3 benchmark/run_checks.py` tests six things:
 
 - **Scripts** - formatting changes no word, and a changed word is caught
 - **Templates** - the finished page in each template and full example follows the layout rules
 - **Skill and Project** - both hold the same rules
 - **Links** - every link between files leads somewhere
 - **Private text** - nothing private is in a file that git publishes
+- **Bundled skills** - each copy still equals the version in `vendor.json`
 
 The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 39 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
 
@@ -289,6 +313,11 @@ document-writer_skill-claude-project/
 |   |-- manual-testing-playbook/  test scenarios
 |   `-- changelog/                one entry per release
 |-- claude project/               instructions and knowledge for claude.ai
+|-- mcp-click-up/                 bundled: ClickUp tools
+|-- mcp-browser-use/              bundled: browser tools, Aside first
+|-- mcp-code-mode/                bundled: the server that runs both
+|-- scripts/                      update and start scripts for the bundled tools
+|-- vendor.json                   the pinned version of each bundled copy
 `-- benchmark/                    self-check, test files and the grader for large documents
 ```
 
@@ -370,5 +399,5 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 
 **Release notes and upkeep**
 
-- **[→ v1.0.5.0](sk-document-writer/changelog/v1.0.5.0.md)** - the latest release
+- **[→ v1.0.6.0](sk-document-writer/changelog/v1.0.6.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

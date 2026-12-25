@@ -21,3 +21,17 @@ __pycache__/
 
 # Local settings
 .env
+
+# The bundled Code Mode server's dependencies and build, made here by npm ci and npm run build
+/mcp-code-mode/mcp-server/node_modules/
+/mcp-code-mode/mcp-server/dist/
+
+# The start files of Code Mode hold no secret and are published, also when a global ignore names them
+!/.utcp_config.json
+!/opencode.json
+
+# Browser captures can hold live session cookies
+*.har
+*.heapsnapshot
+cookies.json
+cookies.txt

@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - ClickUp Upload"
 description: "How to bring a finished document live in ClickUp, only when the user asks for it."
-version: 1.0.3.0
+version: 1.0.6.0
 ---
 
 # Document Writer - ClickUp Upload
@@ -16,6 +16,7 @@ Read this only when the user asks to put a document in ClickUp. A finished docum
 - The workspace ID is set, in `../local/company.md` or as `CLICKUP_WORKSPACE_ID`
 - The user named the doc, or the file name carries its link
 - `scripts/check_doc.py` is clean
+- The ClickUp tools answer. A terminal agent started in this repository gets them from the bundled Code Mode server. When they are missing, `../mcp-code-mode/INSTALL-GUIDE.md` has the setup. Run the first-use check in Section 3 of `../mcp-click-up/references/mcp-tools.md` once per session
 
 Uploading changes a page the whole team reads. For several docs, bring one live first and let the user look at it before the rest.
 
@@ -45,12 +46,13 @@ Add `"in"` when the old text appears more than once on the page. It holds other 
 
 ## 3. A NEW DOC OR PAGE
 
-When the Skilled toolkit is installed, follow the browser-first page write in its `mcp-click-up/references/doc-pages.md`. Without it, give the user the file to paste. Never replace the body on a page that holds a PDF card, because it replaces the whole body. Ask where the new doc belongs when the user did not say.
+Follow the browser-first page write in `../mcp-click-up/references/doc-pages.md`. When the browser cannot be used, give the user the file to paste. Never replace the body on a page that holds a PDF card, because it replaces the whole body. Ask where the new doc belongs when the user did not say.
 
 ---
 
 ## 4. WHEN SOMETHING IS WRONG
 
+- Aside does not answer: `../mcp-browser-use/mcp-aside-devtools/SKILL.md` has the checks
 - The tool stops at the first page that fails. Do not go on with other pages
 - Restore a damaged page from the ClickUp page history
 - An empty line after a divider at the very end of a page is normal, because the editor keeps it
