@@ -35,3 +35,15 @@ __pycache__/
 *.heapsnapshot
 cookies.json
 cookies.txt
+
+# Local links to the Skilled agent tooling on this machine, never part of the repository
+# The one command this repository publishes stays tracked
+/.claude/*
+!/.claude/commands/
+/.claude/commands/*
+!/.claude/commands/vendor-update.md
+/.codex
+/.opencode
+/.pi
+/.skilled
+/.vibe
