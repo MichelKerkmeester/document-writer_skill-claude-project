@@ -2,7 +2,7 @@
 name: sk-document-writer
 description: "Formats, fixes and writes company wikis, role pages, playbooks, research summaries, dictionaries and update pages for ClickUp."
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch]
-version: 1.0.8.0
+version: 1.0.9.0
 ---
 
 # Document Writer

@@ -17,7 +17,11 @@ Every system that writes in more than one language keeps a byte-equal copy of
 this script and its fixtures, because some of them are public repositories that
 must run on their own.
 
-Usage: python3 language_switch.py [fixtures.json]
+One system differs on purpose. A document writer that formats or refines a page
+keeps its language and asks nothing, so it runs the fixtures with --edits-keep.
+A row with "kept" is such an edit, and "kept" is what that system expects.
+
+Usage: python3 language_switch.py [--edits-keep] [fixtures.json]
 Exit codes: 0 when every fixture passes, 1 when one fails, 2 on a bad file.
 """
 from __future__ import annotations
@@ -112,8 +116,6 @@ AFTER = (
     r"e|ma|per|su|di|non|"
     r"mas|com|sobre|nao)\b)")
 
-JOIN = r"(?:\s*,\s*|\s*/\s*|\s*&\s*|\s*\+\s*|\s+(?:and|plus|en|und|et|y|e|as well as|and also)\s+)"
-
 # Function words and the verbs a request opens with. A verb that belongs to one
 # language alone counts double, so a short request is still read right. Words
 # that names and English briefs carry, such as le, la, il, de and per, stay out.
@@ -124,15 +126,19 @@ MARKERS: Dict[str, str] = {
           "graag dit naar over kunnen kun jij je van bij ook nog er zijn wordt waar hoe wat hier geen alleen "
           "korter langer beter hem snelle uit om als dat op te en of",
     "de": "der das und fur nicht ist wir erhaltst dein unser eine mit bei auf ein einen einem nach von dem zum "
-          "zur im ich bitte diesen dieses diese uber auch noch kurzer unsere unseren sich wird den",
+          "zur im ich bitte diesen dieses diese uber auch noch kurzer unsere unseren sich wird den "
+          "du dich deine deinen bekommst bekommt",
     "fr": "les une un avec pour nous tu notre votre nos ta tes dans chez sur au aux recois valeur offert offerte "
           "est cette ce plus je veux et des du que qui",
     "es": "un una para con tu tus su nos este esta nuestro nuestra nuestros nuestras recibes tambien valor "
-          "oferta enviado enviados por los las del que y quiero mas en el",
+          "oferta enviado enviados por los las del que y quiero mas en el "
+          "llega llegan enviamos hacemos puerta dias",
     "it": "un una uno con tu gli che nel nostro nostra nostri nostre tuo tua ricevi anche questo questa valore "
-          "offerta spedito spediti spedita per della del piu voglio sono e",
+          "offerta spedito spediti spedita per della del piu voglio sono e "
+          "arriva arrivano spediamo facciamo giorni",
     "pt": "um uma para tu teu tua nos ao este esta nosso nossa nossos nossas recebes tambem nao valor oferta "
-          "enviado enviados por os as do dos mais quero que e",
+          "enviado enviados por os as do dos mais quero que e "
+          "chega chegam enviamos fazemos porta dias",
 }
 VERBS: Dict[str, str] = {
     "en": "write make create improve fix check shorten rewrite turn give draft format clean score translate "
@@ -144,6 +150,22 @@ VERBS: Dict[str, str] = {
     "it": "scrivi fai migliora controlla accorcia traduci correggi",
     "pt": "escreve cria faz melhora verifica encurta traduz corrige",
 }
+
+# What follows a language that opens the clause, as in "In German write a headline"
+# or "In het Duits wil ik een titel". Anywhere else a verb there says nothing.
+OPENS = r"(?:^|(?<=[.,;:!?\n(])|(?<=\bbut)|(?<=\bmaar)|(?<=\baber)|(?<=\bmais))\s*(?:please\s+)?"
+ASKS = (
+    r"(?=\s+(?:please\s+|bitte\s+|graag\s+)?(?:(?:i|we|ik|ich|wir|je|j'|can|could|would|kun|kan|wil|kannst|konntest|"
+    r"peux|pourrais|puedes|puoi|podes)\s+(?:(?:you|je|jij|du|tu|ik|like|a)\s+)?(?:please\s+)?)?"
+    r"(?:" + "|".join(sorted({verb for words in VERBS.values() for verb in words.split()})) + r"|" + CREATE + r")\b)")
+
+# Words between two named languages that take the first one back.
+CORRECTS = (r"\b(?:no|nope|sorry|actually|rather|instead|wait|i mean|scrap|nee|toch|liever|nein|doch|lieber|"
+            r"non|plutot|mejor|perdon|anzi|meglio|nao|alias|melhor)\b")
+AND = r"(?:\b(?:and|plus|en|und|et|y|e|as well as)\b|[&+])"
+
+JOIN = r"(?:\s*,\s*|\s*/\s*|\s*&\s*|\s*\+\s*|\s+(?:and|plus|en|und|et|y|e|as well as|and also)\s+)"
+
 _MARKER_SETS = {lang: set(words.split()) for lang, words in MARKERS.items()}
 _VERB_SETS = {lang: set(words.split()) for lang, words in VERBS.items()}
 
@@ -181,14 +203,31 @@ def text_language(text: str, least: int = 2) -> Optional[str]:
     return best
 
 
+# A word that points at the text under it, such as "improve this" or "maak dit korter".
+_POINTS = re.compile(r"\b(?:this|these|it|following|dit|deze|dies|diese[nrsm]?|das|folgende[nrsm]?|ceci|cela|ca|cette|"
+                     r"suivante?|esto|este|esta|siguiente|questo|questa|seguente|isto|seguinte)\b", re.IGNORECASE)
+
+
+def full_sentence(head: str, tail: str) -> bool:
+    """True when a short text under an instruction is a sentence, not a label, a title or a product name."""
+    if len(re.findall(r"[^\W\d]+", tail)) < 4:
+        return False
+    return bool(re.search(r"[.!?][\"'”’»)]*\s*$", tail) or _POINTS.search(plain(head)))
+
+
 def split_request(text: str) -> Tuple[str, str]:
     """The instruction and the pasted text, when a colon or a line break parts them."""
     breaks = [hit for hit in re.finditer(r"\n+|:\s", text)]
     for hit in breaks:
         head, tail = text[:hit.start()], text[hit.end():]
-        if len(re.findall(r"\w+", tail)) >= 8 and head.strip():
-            if text_language(tail) and (hit.group(0).startswith("\n") or text_language(tail) != text_language(head, 1)):
-                return head, tail
+        other = text_language(tail)
+        if not head.strip() or not other:
+            continue
+        differs = other != text_language(head, 1)
+        if len(re.findall(r"\w+", tail)) >= 8 and (differs or hit.group(0).startswith("\n")):
+            return head, tail
+        if differs and full_sentence(head, tail):
+            return head, tail
     return text, ""
 
 
@@ -207,6 +246,8 @@ _NAMING = [
     # "in German", "auf Deutsch", "en français", "in het Duits"
     re.compile(r"\b(?:in|in het|in het gewoon|into|to|auf|ins|en|em|al|naar|naar het)\s+(?:simple |plain |clear |both )?"
                + _LANG.format("a") + r"\b" + AFTER),
+    # "In German write a headline", "Auf Deutsch schreib einen Titel"
+    re.compile(OPENS + r"(?:in|in het|auf|en|em)\s+" + _LANG.format("a") + r"\b" + ASKS),
     # "make it Dutch", "maak hem Nederlands", "keep this in English"
     re.compile(r"\b(?:make|turn|keep|maak|hou|zet|mach|rends|hazlo|fallo|torna)\s+(?:it|this|that|them|hem|het|dit|deze|es|"
                r"das|le|la)?\s*" + _LANG.format("a") + r"\b" + AFTER),
@@ -243,6 +284,25 @@ def _states(lowered: str, start: int) -> bool:
     return not re.search(r"\b" + CREATE + r"\b", clause[hits[-1].end():])
 
 
+def _wanted(lowered: str, groups: List[Tuple[int, int, List[str]]]) -> List[str]:
+    """The last named languages, plus the ones before them that "and" joins.
+
+    "A French version and a German version" asks for both. "In German, no, in
+    French" takes the first one back, and so does a new sentence.
+    """
+    wanted, joined = list(groups[-1][2]), False
+    for before, after in zip(reversed(groups[:-1]), reversed(groups[1:])):
+        between = lowered[before[1]:after[0]]
+        if re.search(r"[.;!?\n]", between) or re.search(CORRECTS, between):
+            break
+        if re.search(AND, between):
+            joined = True
+        elif not (joined and "," in between):
+            break
+        wanted = before[2] + wanted
+    return list(dict.fromkeys(wanted))
+
+
 def named_languages(instruction: str) -> Tuple[List[str], bool]:
     """The languages named for the output, and whether a phrase can mean both things."""
     lowered = _QUOTED.sub(lambda hit: " " * len(hit.group(0)), _URL.sub(lambda hit: " " * len(hit.group(0)), plain(instruction))).lower()
@@ -255,24 +315,23 @@ def named_languages(instruction: str) -> Tuple[List[str], bool]:
     if subject:
         verb = list(re.finditer(r"\b" + TRANSLATE + r"\b", subject.group(0)))[0]
         lowered = lowered[:subject.start() + verb.start()] + " " * (subject.end() - subject.start() - verb.start()) + lowered[subject.end():]
-    hits: List[Tuple[int, int, str]] = []
+    hits: List[Tuple[int, int, int, str]] = []
     for pattern in _NAMING:
         for hit in pattern.finditer(lowered):
             if not _negated(lowered, hit.start()) and not _states(lowered, hit.start()):
-                hits.append((hit.start("a"), hit.end("a"), _code(hit.group("a"))))
+                hits.append((hit.start("a"), hit.end("a"), hit.start(), _code(hit.group("a"))))
     for pattern in (_ADJECTIVE, _POSTPOSED, _BARE_ADJECTIVE):
         for hit in pattern.finditer(lowered):
             clause = re.split(r"[.,;:!?\n]|\band\b|\ben\b|\bund\b|\bet\b", lowered[:hit.start()])[-1]
             if re.search(r"\b" + ARTIFACT + r"\b", clause) or _negated(lowered, hit.start("a")) or _states(lowered, hit.start()):
                 continue  # "a ticket for a French landing page" is about that page
-            hits.append((hit.start("a"), hit.end("a"), _code(hit.group("a"))))
+            hits.append((hit.start("a"), hit.end("a"), hit.start(), _code(hit.group("a"))))
     if not hits:
         unclear = _UNCLEAR.search(lowered)
         return [], bool(unclear)
-    groups: List[List[str]] = []
-    ends: List[int] = []
-    for start, end, code in sorted(set(hits)):
-        if ends and start < ends[-1]:
+    groups: List[Tuple[int, int, List[str]]] = []
+    for start, end, opens, code in sorted(set(hits)):
+        if groups and start < groups[-1][1]:
             continue
         group = [code]
         while True:
@@ -281,21 +340,22 @@ def named_languages(instruction: str) -> Tuple[List[str], bool]:
                 break
             group.append(_code(more.group("a")))
             end = more.end("a")
-        groups.append(group)
-        ends.append(end)
-    return list(dict.fromkeys(groups[-1])), False
+        groups.append((opens, end, group))
+    return _wanted(lowered, groups), False
 
 
 # ───────────────────────────────────────────────────────────────
 # 4. THE RULE
 # ───────────────────────────────────────────────────────────────
 
-def resolve(text: str, pasted: str = "", current: str = "", writes: bool = True) -> Dict[str, Any]:
+def resolve(text: str, pasted: str = "", current: str = "", writes: bool = True,
+            keeps: bool = False) -> Dict[str, Any]:
     """Settle the output language of one request.
 
     `pasted` is text the user attached or pasted, when the caller knows it.
     `current` is the language of the work a follow-up changes. `writes` is False
-    for a request that only scores or checks a text.
+    for a request that only scores or checks a text. `keeps` is True for an edit
+    in a system whose edits keep the language of the document and ask nothing.
     """
     instruction, source = (text, pasted) if pasted else split_request(text)
     named, unclear = named_languages(instruction)
@@ -310,6 +370,8 @@ def resolve(text: str, pasted: str = "", current: str = "", writes: bool = True)
     own = text_language(instruction, 2 if not source else 1)
     if source and writes:
         other = text_language(source)
+        if keeps and other:
+            return {"languages": [other], "ask": False, "reason": "kept"}
         if own is None and other:
             return {"languages": [other], "ask": False, "reason": "request"}
         if other and other != own:
@@ -329,22 +391,26 @@ def output_language(text: str) -> str:
 # 5. FIXTURE RUNNER
 # ───────────────────────────────────────────────────────────────
 
-def run_fixtures(path: Path) -> Tuple[int, List[str]]:
+def run_fixtures(path: Path, edits_keep: bool = False) -> Tuple[int, List[str]]:
     """Return how many fixtures ran and one line per failure."""
     fixtures = json.loads(path.read_text(encoding="utf-8"))["fixtures"]
     failures = []
     for row in fixtures:
-        got = resolve(row["input"], row.get("pasted", ""), row.get("current", ""), row.get("writes", True))
+        kept = edits_keep and "kept" in row
+        expect, reason = (row["kept"], "kept") if kept else (row["expect"], row.get("reason"))
+        got = resolve(row["input"], row.get("pasted", ""), row.get("current", ""), row.get("writes", True), kept)
         actual = "ask" if got["ask"] else "+".join(got["languages"])
-        if actual != row["expect"] or ("reason" in row and row["reason"] != got["reason"]):
-            failures.append(f"{row['input'][:90]!r}: expected {row['expect']}, got {actual} ({got['reason']})")
+        if actual != expect or (reason and reason != got["reason"]):
+            failures.append(f"{row['input'][:90]!r}: expected {expect}, got {actual} ({got['reason']})")
     return len(fixtures), failures
 
 
 def main(argv: List[str]) -> int:
-    path = Path(argv[1]) if len(argv) > 1 else Path(__file__).resolve().parent / "fixtures.json"
+    edits_keep = "--edits-keep" in argv
+    names = [word for word in argv[1:] if word != "--edits-keep"]
+    path = Path(names[0]) if names else Path(__file__).resolve().parent / "fixtures.json"
     try:
-        total, failures = run_fixtures(path)
+        total, failures = run_fixtures(path, edits_keep)
     except (OSError, ValueError, KeyError) as error:
         print(f"cannot read {path}: {error}", file=sys.stderr)
         return 2

@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Layout Rules"
 description: "How a document looks in ClickUp: spacing, dividers, paragraph length, lists and tables."
-version: 1.0.5.0
+version: 1.0.9.0
 ---
 
 # Document Writer - Layout Rules
@@ -63,7 +63,7 @@ A bold statement inside running text stays where it is. A bold start of a list i
 
 - **PDF card:** the embedded original stays untouched, under the H4 label "Original document". One spacer sits between the card and body text
 - **Contents list:** never write one and remove an existing one, because ClickUp shows its own page outline
-- **Dictionary term:** the term in bold with the translation in brackets, then one sub-bullet in Dutch and one in English. The slash between the languages goes
+- **Dictionary term:** the term in bold with the translation in brackets, then one sub-bullet in Dutch and one in English. In a document in another language they are in that language and in English. The slash between the languages goes
 - **Opening block:** a quote block between two dividers with the status, the version and one line on what the page is
 
 ---

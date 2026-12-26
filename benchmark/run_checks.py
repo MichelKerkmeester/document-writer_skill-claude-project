@@ -116,9 +116,12 @@ def check_templates():
 
 
 def check_language():
-    """The output language rule: English by default, and one question when a request and its text differ."""
+    """The output language rule: English by default, and one question when a request and its text differ.
+
+    Format and Refine keep the language of the document, so the fixtures run with that expectation.
+    """
     script = os.path.join(ROOT, 'benchmark', 'language', 'language_switch.py')
-    result = subprocess.run([sys.executable, script], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, script, '--edits-keep'], capture_output=True, text=True)
     if result.returncode:
         yield (result.stdout + result.stderr).strip()[-600:]
 

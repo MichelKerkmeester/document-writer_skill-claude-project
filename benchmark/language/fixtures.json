@@ -588,25 +588,29 @@
    "input": "Improve this text",
    "expect": "ask",
    "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "nl"
   },
   {
    "input": "Make this shorter",
    "expect": "ask",
    "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "nl"
   },
   {
    "input": "Format this document",
    "expect": "ask",
    "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "nl"
   },
   {
    "input": "Fix the mistakes",
    "expect": "ask",
    "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "nl"
   },
   {
    "input": "Write a bug from these notes",
@@ -618,7 +622,8 @@
    "input": "Check and correct this",
    "expect": "ask",
    "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "nl"
   },
   {
    "input": "Turn this into a deal",
@@ -630,25 +635,29 @@
    "input": "Improve this text",
    "expect": "ask",
    "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "de"
   },
   {
    "input": "Make this shorter",
    "expect": "ask",
    "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "de"
   },
   {
    "input": "Format this document",
    "expect": "ask",
    "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "de"
   },
   {
    "input": "Fix the mistakes",
    "expect": "ask",
    "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "de"
   },
   {
    "input": "Write a bug from these notes",
@@ -660,7 +669,8 @@
    "input": "Check and correct this",
    "expect": "ask",
    "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "de"
   },
   {
    "input": "Turn this into a deal",
@@ -672,25 +682,29 @@
    "input": "Improve this text",
    "expect": "ask",
    "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "fr"
   },
   {
    "input": "Make this shorter",
    "expect": "ask",
    "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "fr"
   },
   {
    "input": "Format this document",
    "expect": "ask",
    "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "fr"
   },
   {
    "input": "Fix the mistakes",
    "expect": "ask",
    "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "fr"
   },
   {
    "input": "Write a bug from these notes",
@@ -702,13 +716,15 @@
    "input": "Check and correct this",
    "expect": "ask",
    "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "fr"
   },
   {
    "input": "Maak dit korter",
    "expect": "ask",
    "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night.",
-   "reason": "differs"
+   "reason": "differs",
+   "kept": "en"
   },
   {
    "input": "Schrijf hier een ticket van",
@@ -728,11 +744,13 @@
   },
   {
    "input": "Improve this deal for tone and clarity: Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
-   "expect": "ask"
+   "expect": "ask",
+   "kept": "nl"
   },
   {
    "input": "Please fix this:\n\nWir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
-   "expect": "ask"
+   "expect": "ask",
+   "kept": "de"
   },
   {
    "input": "Maak dit korter",
@@ -845,6 +863,190 @@
    "input": "Back to English please, in English",
    "expect": "en",
    "current": "de"
+  },
+  {
+   "input": "In German write a headline for the sale",
+   "expect": "de"
+  },
+  {
+   "input": "In German, write a headline for the sale",
+   "expect": "de"
+  },
+  {
+   "input": "In German please write a headline",
+   "expect": "de"
+  },
+  {
+   "input": "Auf Deutsch schreib einen Titel",
+   "expect": "de"
+  },
+  {
+   "input": "In het Duits wil ik een titel",
+   "expect": "de"
+  },
+  {
+   "input": "In German can you make a ticket for the login",
+   "expect": "de"
+  },
+  {
+   "input": "Not in German, in French write a headline",
+   "expect": "fr"
+  },
+  {
+   "input": "En français écris un titre",
+   "expect": "fr"
+  },
+  {
+   "input": "Write it in German, no, in French",
+   "expect": "fr"
+  },
+  {
+   "input": "Write a headline in German and, sorry, in French",
+   "expect": "fr"
+  },
+  {
+   "input": "Not in German write a headline",
+   "expect": "en"
+  },
+  {
+   "input": "Write a bug: in German shops the write button fails",
+   "expect": "en"
+  },
+  {
+   "input": "Make a French version and a German version",
+   "expect": "fr+de"
+  },
+  {
+   "input": "Write it in French and then in German",
+   "expect": "fr+de"
+  },
+  {
+   "input": "Maak een Franse versie en een Duitse versie",
+   "expect": "fr+de"
+  },
+  {
+   "input": "Fais une version française et une version allemande",
+   "expect": "fr+de"
+  },
+  {
+   "input": "Give me a headline in German and a headline in French",
+   "expect": "de+fr"
+  },
+  {
+   "input": "Write a German headline and a French caption",
+   "expect": "de+fr"
+  },
+  {
+   "input": "Make a French version, a German version and an Italian version",
+   "expect": "fr+de+it"
+  },
+  {
+   "input": "Improve this:\nWij maken het voor jou.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "nl"
+  },
+  {
+   "input": "Make this shorter: Je krijgt een gratis ontbijt.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "nl"
+  },
+  {
+   "input": "Improve this:\nWir schicken dir ein Paket nach Hause.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "de"
+  },
+  {
+   "input": "Make this shorter: Du bekommst ein gratis Frühstück.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "de"
+  },
+  {
+   "input": "Improve this:\nNous envoyons un coffret chez toi.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "fr"
+  },
+  {
+   "input": "Make this shorter: Tu reçois un petit-déjeuner offert.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "fr"
+  },
+  {
+   "input": "Improve this:\nEnviamos una caja a tu casa.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "es"
+  },
+  {
+   "input": "Make this shorter: Recibes un desayuno gratis con nosotros.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "es"
+  },
+  {
+   "input": "Improve this:\nSpediamo una scatola a casa tua.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "it"
+  },
+  {
+   "input": "Make this shorter: Ricevi una colazione gratis da noi.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "it"
+  },
+  {
+   "input": "Improve this:\nEnviamos uma caixa para tua casa.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "pt"
+  },
+  {
+   "input": "Make this shorter: Recebes um pequeno-almoço grátis connosco.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "pt"
+  },
+  {
+   "input": "Improve this:\nWij maken het voor jou",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "nl"
+  },
+  {
+   "input": "Maak dit korter:\nWe ship a box to your home.",
+   "expect": "ask",
+   "reason": "differs",
+   "kept": "en"
+  },
+  {
+   "input": "Verbeter dit:\nWij maken het voor jou.",
+   "expect": "nl"
+  },
+  {
+   "input": "Maak een ticket: de knop werkt niet.",
+   "expect": "nl"
+  },
+  {
+   "input": "Improve this:\nWe ship a box to your home.",
+   "expect": "en"
+  },
+  {
+   "input": "Write a headline with this title: Wij voor jou",
+   "expect": "en"
+  },
+  {
+   "input": "Write a deal for this brand: Maison de la Gare",
+   "expect": "en"
+  },
+  {
+   "input": "Write a deal: Lunch at La Bella Vita da Marco e Figli.",
+   "expect": "en"
   }
  ]
 }

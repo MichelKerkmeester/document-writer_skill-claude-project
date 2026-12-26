@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Dictionary Template"
 description: "Shape, guidance and example for a list of terms with a Dutch and an English meaning."
-version: 1.0.8.0
+version: 1.0.9.0
 ---
 
 # Document Writer - Dictionary Template
@@ -121,7 +121,7 @@ One or two sentences. Say what kind of thing it is, then what makes it different
 
 ### Two languages
 
-Dutch first and English second for a request in Dutch or English, each in its own sub-bullet and without a slash. Both say the same, with the same numbers and the same limits. Translate the meaning and not word by word. When you translated a meaning yourself, name that term in the reply. For a document in another language, that language comes first and English second.
+Dutch first and English second for a request in Dutch or English, each in its own sub-bullet and without a slash. Both say the same, with the same numbers and the same limits. Translate the meaning and not word by word. When you translated a meaning yourself, name that term in the reply. For a document in another language, that language comes first and English second. The user can ask for another pair.
 
 ### Abbreviations
 

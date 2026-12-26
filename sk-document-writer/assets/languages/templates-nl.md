@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Language Templates - NL"
 description: "Dutch headings, labels and one finished example per document type, only for a document in Dutch."
-version: 1.0.8.0
+version: 1.0.9.0
 ---
 
 # Document Writer - Language Templates - NL
@@ -18,7 +18,7 @@ Dutch headings, labels and one finished example for each of the six document typ
 - A heading that is not in the list is written in the same plain words
 - The mark `[Open: ...]` stays as it is, with the point itself in the language of the document
 - An existing document keeps its own headings
-- A term list has the Dutch meaning first and the English one second, as the English template shows
+- A term list has the Dutch meaning first and the English one second. The user can ask for another pair
 - The Dutch Human Voice card holds the words to avoid
 
 ---

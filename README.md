@@ -105,7 +105,7 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Templates | Six document types, each with a full example |
 | Languages | English, Dutch, German, French, Spanish, Italian and European Portuguese |
 | Test scenarios | 45, of which 22 for the skill and 23 for the Project |
-| Versions | `sk-document-writer` 1.0.8.0, Project kernel v1.0.7 |
+| Versions | `sk-document-writer` 1.0.9.0, Project kernel v1.0.8 |
 | License | MIT |
 
 &nbsp;
@@ -226,7 +226,7 @@ What a finished page looks like in ClickUp:
 - One empty line between paragraphs, and long paragraphs cut at the end of a sentence
 - A divider directly under every H2 and H3, with an empty spacer heading above it
 - A bold lead-in on its own line, with the text below it
-- A Dutch and an English sub-bullet for each dictionary term
+- A Dutch and an English sub-bullet for each dictionary term. In a document in another language that language replaces Dutch
 - No contents list and no new tables. Existing tables, links and PDF cards stay as they are
 
 What the skill checks before it delivers:
@@ -297,7 +297,7 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 
 - **Scripts** - formatting changes no word, and a changed word is caught
 - **Templates** - the finished page in each template, full example and language file follows the layout rules
-- **Output language** - 193 requests get the right language, or one question when that is unclear
+- **Output language** - 232 requests get the right language, or one question when that is unclear
 - **Skill and Project** - both hold the same rules
 - **Links** - every link between files leads somewhere
 - **Private text** - nothing private is in a file that git publishes
@@ -361,7 +361,7 @@ Your notes were short. It writes what they say and adds no steps of its own. Giv
 
 Yes, in Dutch, German, French, Spanish, Italian and European Portuguese. A request in Spanish gives a Spanish page, written to `tú`. English is the default, and you can name any of the seven whatever language your notes have.
 
-A term list is in Dutch and English. In another language, it has that language and English.
+A term list is in Dutch and English. In another language, it has that language and English. You can ask for another pair.
 
 ### Do I need ClickUp?
 
@@ -416,5 +416,5 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 
 **Release notes and upkeep**
 
-- **[→ v1.0.8.0](sk-document-writer/changelog/v1.0.8.0.md)** - the latest release
+- **[→ v1.0.9.0](sk-document-writer/changelog/v1.0.9.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

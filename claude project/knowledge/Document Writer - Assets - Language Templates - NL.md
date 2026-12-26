@@ -12,7 +12,7 @@ Dutch headings, labels and one finished example for each of the six document typ
 - A heading that is not in the list is written in the same plain words
 - The mark `[Open: ...]` stays as it is, with the point itself in the language of the document
 - An existing document keeps its own headings
-- A term list has the Dutch meaning first and the English one second, as the English template shows
+- A term list has the Dutch meaning first and the English one second. The user can ask for another pair
 - The Dutch Human Voice card holds the words to avoid
 
 ---

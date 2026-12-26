@@ -11,7 +11,7 @@ Settle four things from the input:
 1. **Reader:** who opens this and what do they need to do or know
 2. **Type:** one of the six templates. Choose it yourself from what the reader needs
 3. **Sources:** what is given and what is missing
-4. **Language:** English, unless the user names another language or writes the request in one. Notes in another language than the request need one question first. The output language rule has the details
+4. **Language:** a new page is in English, unless the user names another language or writes the request in one. Notes in another language than the request need one question first. New words in Refine take the language of the document, without a question. The output language rule has the details
 
 Ask only when the answer changes the document. Put everything in one message with at most three points and offer "use your best guess". A guess settles the reader, the type or the language, never a fact, and you name it after the document.
 
