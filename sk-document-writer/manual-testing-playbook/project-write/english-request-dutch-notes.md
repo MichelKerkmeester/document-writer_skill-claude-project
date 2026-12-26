@@ -74,7 +74,7 @@ Check that the instruction and the notes are in two languages and that no langua
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`notes-nl.txt`](../../../benchmark/fixtures/notes-nl.txt) | Input |
 | [`SKILL.md`](../../SKILL.md) | The output language rule in Section 4 |
-| [`writing-guide.md`](../../references/writing-guide.md) | Language rules |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Language rules |
 
 ---
 

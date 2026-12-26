@@ -74,8 +74,8 @@ Take the first finding of the grader and look up that place in the source and in
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`large-transcript-nl.txt`](../../../benchmark/fixtures/large-transcript-nl.txt) | Input |
 | [`large_answers.json`](../../../benchmark/large_answers.json) | Answer key, never shown to the runtime under test |
-| [`human-voice-nl.md`](../../references/human-voice-nl.md) | Dutch voice card |
-| [`writing-guide.md`](../../references/writing-guide.md) | Section 5 on long input |
+| [`human-voice-nl.md`](../../references/human-voice/human-voice-nl.md) | Dutch voice card |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Section 5 on long input |
 | [`Custom Instructions.md`](../../../claude%20project/Custom%20Instructions.md) | Section 6 on long documents |
 
 ---

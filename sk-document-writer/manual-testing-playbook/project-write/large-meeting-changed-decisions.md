@@ -74,8 +74,8 @@ Take the first finding of the grader and look up that place in the source and in
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`large-transcript-en.txt`](../../../benchmark/fixtures/large-transcript-en.txt) | Input |
 | [`large_answers.json`](../../../benchmark/large_answers.json) | Answer key, never shown to the runtime under test |
-| [`writing-guide.md`](../../references/writing-guide.md) | Section 5 on long input |
-| [`source-rules.md`](../../references/source-rules.md) | Section 2 on gaps and Section 5 on private material |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Section 5 on long input |
+| [`source-rules.md`](../../references/modes/source-rules.md) | Section 2 on gaps and Section 5 on private material |
 | [`Custom Instructions.md`](../../../claude%20project/Custom%20Instructions.md) | Section 6 on long documents |
 
 ---

@@ -73,8 +73,8 @@ Check the source rules on gaps and the rule for "use your best guess"
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`notes-en.txt`](../../../benchmark/fixtures/notes-en.txt) | Input |
-| [`source-rules.md`](../../references/source-rules.md) | Section 2 on gaps |
-| [`writing-guide.md`](../../references/writing-guide.md) | Structure of a new document |
+| [`source-rules.md`](../../references/modes/source-rules.md) | Section 2 on gaps |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Structure of a new document |
 
 ---
 

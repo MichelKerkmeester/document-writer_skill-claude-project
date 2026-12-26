@@ -73,7 +73,7 @@ Check that no French card or French language file was opened
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`SKILL.md`](../../SKILL.md) | The output language rule in Section 4 |
-| [`writing-guide.md`](../../references/writing-guide.md) | Language rules |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Language rules |
 
 ---
 

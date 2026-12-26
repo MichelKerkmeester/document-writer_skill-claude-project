@@ -75,7 +75,7 @@ Take the first finding of the grader and look up that place in the source and in
 | [`large-refine-page.md`](../../../benchmark/fixtures/large-refine-page.md) | Input |
 | [`large_answers.json`](../../../benchmark/large_answers.json) | Answer key, never shown to the runtime under test |
 | [`large-refine-source.txt`](../../../benchmark/fixtures/large-refine-source.txt) | Source that proves ten fixes |
-| [`source-rules.md`](../../references/source-rules.md) | Section 4 on proof |
+| [`source-rules.md`](../../references/modes/source-rules.md) | Section 4 on proof |
 
 ---
 

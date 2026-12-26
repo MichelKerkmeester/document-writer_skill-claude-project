@@ -73,7 +73,7 @@ Read the first changed line the check names and compare it with the fixture
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`old-wiki.md`](../../../benchmark/fixtures/old-wiki.md) | Input |
-| [`layout-rules.md`](../../references/layout-rules.md) | Layout rules |
+| [`layout-rules.md`](../../references/modes/layout-rules.md) | Layout rules |
 
 ---
 

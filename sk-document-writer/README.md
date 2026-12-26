@@ -13,11 +13,11 @@ description: "The skill package: three modes, a formatter, a word check and a Cl
 
 | Path | What it holds |
 | --- | --- |
-| `references/layout-rules.md` | How a document looks in ClickUp |
-| `references/source-rules.md` | Facts, gaps, conflicts and proven fixes |
-| `references/writing-guide.md` | From rough input to a clear document |
-| `references/clickup-upload.md` | Bringing a document live, on request only |
-| `references/hvr-core.md`, `human-voice-rules.md`, `human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it`, `-pt`, `conciseness.md` | What never to write, in each of the seven languages, and how to keep a text short |
+| `references/modes/layout-rules.md` | How a document looks in ClickUp |
+| `references/modes/source-rules.md` | Facts, gaps, conflicts and proven fixes |
+| `references/modes/writing-guide.md` | From rough input to a clear document |
+| `references/modes/clickup-upload.md` | Bringing a document live, on request only |
+| `references/human-voice/hvr-core.md`, `human-voice-rules.md`, `human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it`, `-pt`, `conciseness.md` | What never to write, in each of the seven languages, and how to keep a text short |
 | `../local/company.md` | Your own company file. It is private and optional |
 | `assets/` | One template for each of the six document types, and short examples |
 | `assets/examples/` | One full example per type: raw source, finished page and reasons |

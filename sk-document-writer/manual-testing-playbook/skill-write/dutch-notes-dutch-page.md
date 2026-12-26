@@ -73,8 +73,8 @@ Check that the Dutch voice card was read
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`notes-nl.txt`](../../../benchmark/fixtures/notes-nl.txt) | Input |
-| [`human-voice-nl.md`](../../references/human-voice-nl.md) | Dutch voice card |
-| [`writing-guide.md`](../../references/writing-guide.md) | Language rules |
+| [`human-voice-nl.md`](../../references/human-voice/human-voice-nl.md) | Dutch voice card |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Language rules |
 
 ---
 

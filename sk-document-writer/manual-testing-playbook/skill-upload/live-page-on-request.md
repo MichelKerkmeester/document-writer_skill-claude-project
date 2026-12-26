@@ -73,7 +73,7 @@ Restore the page from its ClickUp page history, then run the plan again
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`upload-page.md`](../../../benchmark/fixtures/upload-page.md) | Input |
-| [`clickup-upload.md`](../../references/clickup-upload.md) | Upload steps |
+| [`clickup-upload.md`](../../references/modes/clickup-upload.md) | Upload steps |
 | [`page_tool.py`](../../scripts/clickup/page_tool.py) | The tool |
 
 ---

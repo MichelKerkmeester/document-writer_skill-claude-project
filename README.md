@@ -105,7 +105,7 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Templates | Six document types, each with a full example |
 | Languages | English, Dutch, German, French, Spanish, Italian and European Portuguese |
 | Test scenarios | 45, of which 22 for the skill and 23 for the Project |
-| Versions | `sk-document-writer` 1.0.9.0, Project kernel v1.0.8 |
+| Versions | `sk-document-writer` 1.0.10.0, Project kernel v1.0.8 |
 | License | MIT |
 
 &nbsp;
@@ -176,12 +176,12 @@ You never pick a mode. Document Writer chooses it from your words and what you s
 
 Each document type has its own template, with a shape, help for each section, advice for short and long documents and a finished example. Document Writer picks the type from what your reader needs:
 
-- **[Wiki](sk-document-writer/assets/wiki-template.md)** - what something is and how it works
-- **[Role page](sk-document-writer/assets/role-page-template.md)** - what one person or team owns and does
-- **[Playbook or guide](sk-document-writer/assets/playbook-template.md)** - how to do something, step by step
-- **[Research summary](sk-document-writer/assets/research-summary-template.md)** - what a study found and what it means
-- **[Dictionary](sk-document-writer/assets/dictionary-template.md)** - terms with a Dutch and an English meaning
-- **[Update page](sk-document-writer/assets/update-page-template.md)** - what changed and what the reader must do
+- **[Wiki](sk-document-writer/assets/templates/wiki-template.md)** - what something is and how it works
+- **[Role page](sk-document-writer/assets/templates/role-page-template.md)** - what one person or team owns and does
+- **[Playbook or guide](sk-document-writer/assets/templates/playbook-template.md)** - how to do something, step by step
+- **[Research summary](sk-document-writer/assets/templates/research-summary-template.md)** - what a study found and what it means
+- **[Dictionary](sk-document-writer/assets/templates/dictionary-template.md)** - terms with a Dutch and an English meaning
+- **[Update page](sk-document-writer/assets/templates/update-page-template.md)** - what changed and what the reader must do
 
 A [full example](sk-document-writer/assets/examples/) of each type shows the raw source, the finished page and why it looks that way. Document Writer opens it only for a longer page or messy input.
 
@@ -271,7 +271,7 @@ bash scripts/update-vendored.sh
 
 ### What an upload needs
 
-It needs the Aside browser, signed in to ClickUp, and your workspace ID in the company file or in `CLICKUP_WORKSPACE_ID`. [ClickUp Upload](sk-document-writer/references/clickup-upload.md) has the steps.
+It needs the Aside browser, signed in to ClickUp, and your workspace ID in the company file or in `CLICKUP_WORKSPACE_ID`. [ClickUp Upload](sk-document-writer/references/modes/clickup-upload.md) has the steps.
 
 &nbsp;
 
@@ -407,14 +407,14 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 
 **Rules and templates**
 
-- **[→ Layout Rules](sk-document-writer/references/layout-rules.md)** - how a document looks in ClickUp
-- **[→ Source Rules](sk-document-writer/references/source-rules.md)** - facts, gaps, conflicts and proven fixes
-- **[→ Writing Guide](sk-document-writer/references/writing-guide.md)** - from rough input to a clear page
+- **[→ Layout Rules](sk-document-writer/references/modes/layout-rules.md)** - how a document looks in ClickUp
+- **[→ Source Rules](sk-document-writer/references/modes/source-rules.md)** - facts, gaps, conflicts and proven fixes
+- **[→ Writing Guide](sk-document-writer/references/modes/writing-guide.md)** - from rough input to a clear page
 - **[→ Document Templates](sk-document-writer/assets/)** - one file for each of the six document types
 - **[→ Language Templates](sk-document-writer/assets/languages/)** - headings, labels and examples in six other languages
 - **[→ Full Examples](sk-document-writer/assets/examples/)** - from raw source to finished page, one per type
 
 **Release notes and upkeep**
 
-- **[→ v1.0.9.0](sk-document-writer/changelog/v1.0.9.0.md)** - the latest release
+- **[→ v1.0.10.0](sk-document-writer/changelog/v1.0.10.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

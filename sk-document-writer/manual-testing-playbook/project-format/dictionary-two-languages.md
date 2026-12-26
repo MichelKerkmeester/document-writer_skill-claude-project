@@ -73,7 +73,7 @@ Count the terms in both files and look for the first one that differs
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`dictionary.md`](../../../benchmark/fixtures/dictionary.md) | Input |
-| [`layout-rules.md`](../../references/layout-rules.md) | Dictionary layout |
+| [`layout-rules.md`](../../references/modes/layout-rules.md) | Dictionary layout |
 
 ---
 

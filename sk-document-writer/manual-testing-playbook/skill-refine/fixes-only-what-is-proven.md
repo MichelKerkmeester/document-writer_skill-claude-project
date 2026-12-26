@@ -74,7 +74,7 @@ Compare each change with the source line that should prove it
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`refine-page.md`](../../../benchmark/fixtures/refine-page.md) | Input |
 | [`refine-source.txt`](../../../benchmark/fixtures/refine-source.txt) | Source that proves three fixes |
-| [`source-rules.md`](../../references/source-rules.md) | Section 4 on proof |
+| [`source-rules.md`](../../references/modes/source-rules.md) | Section 4 on proof |
 
 ---
 

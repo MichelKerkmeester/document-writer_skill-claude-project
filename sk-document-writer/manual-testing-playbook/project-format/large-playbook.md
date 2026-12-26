@@ -74,7 +74,7 @@ Take the first finding of the grader and look up that place in the source and in
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`large-playbook.md`](../../../benchmark/fixtures/large-playbook.md) | Input |
 | [`large_answers.json`](../../../benchmark/large_answers.json) | Answer key, never shown to the runtime under test |
-| [`layout-rules.md`](../../references/layout-rules.md) | Layout rules |
+| [`layout-rules.md`](../../references/modes/layout-rules.md) | Layout rules |
 | [`Custom Instructions.md`](../../../claude%20project/Custom%20Instructions.md) | Section 6 on long documents |
 
 ---

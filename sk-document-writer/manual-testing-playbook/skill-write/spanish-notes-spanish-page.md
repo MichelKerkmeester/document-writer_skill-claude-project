@@ -73,8 +73,8 @@ Check that the Spanish voice card was read
 |---|---|
 | [Root playbook](../manual-testing-playbook.md) | Shared rules and index |
 | [`notes-es.txt`](../../../benchmark/fixtures/notes-es.txt) | Input |
-| [`human-voice-es.md`](../../references/human-voice-es.md) | Spanish voice card |
-| [`writing-guide.md`](../../references/writing-guide.md) | Language rules |
+| [`human-voice-es.md`](../../references/human-voice/human-voice-es.md) | Spanish voice card |
+| [`writing-guide.md`](../../references/modes/writing-guide.md) | Language rules |
 
 ---
 

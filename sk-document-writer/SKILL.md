@@ -2,7 +2,7 @@
 name: sk-document-writer
 description: "Formats, fixes and writes company wikis, role pages, playbooks, research summaries, dictionaries and update pages for ClickUp."
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch]
-version: 1.0.9.0
+version: 1.0.10.0
 ---
 
 # Document Writer
@@ -56,17 +56,17 @@ The user describes the work in plain words and never has to name a mode. Read th
 
 | When | Read |
 | --- | --- |
-| Always | `references/layout-rules.md`, and `../local/company.md` when it exists |
-| Refine and Write | `references/source-rules.md`, `references/hvr-core.md` |
-| Write | `references/writing-guide.md`, and the one template from the list below that fits |
-| New text in Dutch, German, French, Spanish, Italian or European Portuguese | The Human Voice card of that one language: `references/human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
+| Always | `references/modes/layout-rules.md`, and `../local/company.md` when it exists |
+| Refine and Write | `references/modes/source-rules.md`, `references/human-voice/hvr-core.md` |
+| Write | `references/modes/writing-guide.md`, and the one template from the list below that fits |
+| New text in Dutch, German, French, Spanish, Italian or European Portuguese | The Human Voice card of that one language: `references/human-voice/human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
 | A new page in one of those languages, as "Output language" in Section 4 settles it | The headings, labels and examples of that one language: `assets/languages/templates-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
 | Text about the company, or one of its figures | The files `../local/company.md` names for it |
-| A long or wordy draft | `references/conciseness.md` |
-| A borderline word choice | `references/human-voice-rules.md` |
-| An unclear rule | `assets/before-after-examples.md` |
+| A long or wordy draft | `references/rules/conciseness.md` |
+| A borderline word choice | `references/human-voice/human-voice-rules.md` |
+| An unclear rule | `assets/examples/before-after-examples.md` |
 | A company fact the input lacks | The files you need in the source folders `../local/company.md` names, read only |
-| The user asks for ClickUp upload | `references/clickup-upload.md` |
+| The user asks for ClickUp upload | `references/modes/clickup-upload.md` |
 
 Read nothing else up front.
 
@@ -74,12 +74,12 @@ Read nothing else up front.
 
 Each type has its own file. Read only the one that fits:
 
-- **What something is and how it works:** `assets/wiki-template.md`
-- **What one person or team owns and does:** `assets/role-page-template.md`
-- **How to do something, step by step:** `assets/playbook-template.md`
-- **What a study found and what it means:** `assets/research-summary-template.md`
-- **Terms with a Dutch and an English meaning:** `assets/dictionary-template.md`
-- **What changed and what the reader must do:** `assets/update-page-template.md`
+- **What something is and how it works:** `assets/templates/wiki-template.md`
+- **What one person or team owns and does:** `assets/templates/role-page-template.md`
+- **How to do something, step by step:** `assets/templates/playbook-template.md`
+- **What a study found and what it means:** `assets/templates/research-summary-template.md`
+- **Terms with a Dutch and an English meaning:** `assets/templates/dictionary-template.md`
+- **What changed and what the reader must do:** `assets/templates/update-page-template.md`
 
 ### The full examples
 
@@ -157,7 +157,7 @@ English is the default. Settle the language of the document once, before any lan
 
 Do the format steps, the cuts in long paragraphs included, with these changes:
 
-1. List the mistakes and prove each fix as `references/source-rules.md` Section 4 says
+1. List the mistakes and prove each fix as `references/modes/source-rules.md` Section 4 says
 2. Write the fixes to `fixes.json`: `[{"page": "...", "old": "...", "new": "..."}]`, with enough words in `new` to occur once
 3. Apply them and run the check with `--fixes fixes.json`. It fails on any change outside that list
 4. Added sections from new facts are new text. Check them with the layout check alone and name them in the reply
@@ -166,11 +166,11 @@ Do the format steps, the cuts in long paragraphs included, with these changes:
 
 ## 7. WRITE
 
-1. Settle reader, type and sources, and the language as Section 4 says. Read a long source as `references/writing-guide.md` Section 5 says
+1. Settle reader, type and sources, and the language as Section 4 says. Read a long source as `references/modes/writing-guide.md` Section 5 says
 2. Pick the type yourself, read its template and drop the sections without content. In another language than English, take the headings and labels from its language file
 3. Write from the sources. Mark each gap as `[Open: ...]`
 4. Take each sentence and find it in the sources. Remove every step, instruction or detail that is not there, also a small one
-5. Scan the text against `references/hvr-core.md`
+5. Scan the text against `references/human-voice/hvr-core.md`
 6. Run `python3 scripts/check_doc.py <new>`
 7. Read it once as the reader: is the first paragraph enough to know what this is?
 

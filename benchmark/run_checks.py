@@ -17,10 +17,10 @@ SKILL = os.path.join(ROOT, 'sk-document-writer')
 KNOWLEDGE = os.path.join(ROOT, 'claude project', 'knowledge')
 FIXTURES = os.path.join(ROOT, 'benchmark', 'fixtures')
 PAIRS = {
-    'Assets - Before and After Examples': 'assets/before-after-examples.md',
-    'Assets - Wiki Template': 'assets/wiki-template.md',
+    'Assets - Before and After Examples': 'assets/examples/before-after-examples.md',
+    'Assets - Wiki Template': 'assets/templates/wiki-template.md',
     'Assets - Wiki Example': 'assets/examples/wiki-example.md',
-    'Assets - Role Page Template': 'assets/role-page-template.md',
+    'Assets - Role Page Template': 'assets/templates/role-page-template.md',
     'Assets - Role Page Example': 'assets/examples/role-page-example.md',
     'Assets - Language Templates - NL': 'assets/languages/templates-nl.md',
     'Assets - Language Templates - DE': 'assets/languages/templates-de.md',
@@ -28,25 +28,25 @@ PAIRS = {
     'Assets - Language Templates - ES': 'assets/languages/templates-es.md',
     'Assets - Language Templates - IT': 'assets/languages/templates-it.md',
     'Assets - Language Templates - PT': 'assets/languages/templates-pt.md',
-    'Assets - Playbook Template': 'assets/playbook-template.md',
+    'Assets - Playbook Template': 'assets/templates/playbook-template.md',
     'Assets - Playbook Example': 'assets/examples/playbook-example.md',
-    'Assets - Research Summary Template': 'assets/research-summary-template.md',
+    'Assets - Research Summary Template': 'assets/templates/research-summary-template.md',
     'Assets - Research Summary Example': 'assets/examples/research-summary-example.md',
-    'Assets - Dictionary Template': 'assets/dictionary-template.md',
+    'Assets - Dictionary Template': 'assets/templates/dictionary-template.md',
     'Assets - Dictionary Example': 'assets/examples/dictionary-example.md',
-    'Assets - Update Page Template': 'assets/update-page-template.md',
+    'Assets - Update Page Template': 'assets/templates/update-page-template.md',
     'Assets - Update Page Example': 'assets/examples/update-page-example.md',
-    'Rules - Conciseness': 'references/conciseness.md',
-    'Rules - Human Voice - DE': 'references/human-voice-de.md',
-    'Rules - Human Voice - ES': 'references/human-voice-es.md',
-    'Rules - Human Voice - FR': 'references/human-voice-fr.md',
-    'Rules - Human Voice - IT': 'references/human-voice-it.md',
-    'Rules - Human Voice - NL': 'references/human-voice-nl.md',
-    'Rules - Human Voice - PT': 'references/human-voice-pt.md',
-    'Rules - Human Voice Core': 'references/hvr-core.md',
-    'Rules - Layout': 'references/layout-rules.md',
-    'Rules - Sources': 'references/source-rules.md',
-    'System - Writing Guide': 'references/writing-guide.md',
+    'Rules - Conciseness': 'references/rules/conciseness.md',
+    'Rules - Human Voice - DE': 'references/human-voice/human-voice-de.md',
+    'Rules - Human Voice - ES': 'references/human-voice/human-voice-es.md',
+    'Rules - Human Voice - FR': 'references/human-voice/human-voice-fr.md',
+    'Rules - Human Voice - IT': 'references/human-voice/human-voice-it.md',
+    'Rules - Human Voice - NL': 'references/human-voice/human-voice-nl.md',
+    'Rules - Human Voice - PT': 'references/human-voice/human-voice-pt.md',
+    'Rules - Human Voice Core': 'references/human-voice/hvr-core.md',
+    'Rules - Layout': 'references/modes/layout-rules.md',
+    'Rules - Sources': 'references/modes/source-rules.md',
+    'System - Writing Guide': 'references/modes/writing-guide.md',
 }
 # The Project names documents where the skill names files. Only these words may differ.
 WORDS = [
@@ -95,8 +95,8 @@ def check_scripts():
 def check_templates():
     """The finished page in each template and full example follows the layout rules it teaches."""
     assets = os.path.join(SKILL, 'assets')
-    names = sorted(n for n in os.listdir(assets) if n.endswith('-template.md'))
-    names += sorted(f'examples/{n}' for n in os.listdir(os.path.join(assets, 'examples')))
+    names = sorted(f'templates/{n}' for n in os.listdir(os.path.join(assets, 'templates')))
+    names += sorted(f'examples/{n}' for n in os.listdir(os.path.join(assets, 'examples')) if n.endswith('-example.md'))
     names += sorted(f'languages/{n}' for n in os.listdir(os.path.join(assets, 'languages')))
     with tempfile.TemporaryDirectory() as folder:
         for name in names:

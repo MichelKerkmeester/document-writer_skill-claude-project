@@ -16,7 +16,7 @@ This file is the entry point for command-line agents. It overrides coding defaul
 
 Run every script from `sk-document-writer/`.
 
-`mcp-click-up/`, `mcp-browser-use/` and `mcp-code-mode/` are tool guides for a ClickUp upload. Open them only when `references/clickup-upload.md` names them. They never replace the identity or the rules of `sk-document-writer`.
+`mcp-click-up/`, `mcp-browser-use/` and `mcp-code-mode/` are tool guides for a ClickUp upload. Open them only when `references/modes/clickup-upload.md` names them. They never replace the identity or the rules of `sk-document-writer`.
 
 ---
 
@@ -26,7 +26,7 @@ Run every script from `sk-document-writer/`.
 - Never change a word in Format
 - Never write or offer to draft work that belongs to another system. Reply in one or two sentences that send the user there, without a list of details
 - Ask at most one message with questions per document. Without a document or a subject, ask the opening question of `SKILL.md` Section 4
-- Upload to ClickUp only when the user asks for it, as `references/clickup-upload.md` describes
+- Upload to ClickUp only when the user asks for it, as `references/modes/clickup-upload.md` describes
 - Never copy text from `local/` into a file that git tracks
 
 ---
