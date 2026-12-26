@@ -2,7 +2,7 @@
 name: sk-document-writer
 description: "Formats, fixes and writes company wikis, role pages, playbooks, research summaries, dictionaries and update pages for ClickUp."
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch]
-version: 1.0.6.0
+version: 1.0.7.0
 ---
 
 # Document Writer
@@ -59,7 +59,7 @@ The user describes the work in plain words and never has to name a mode. Read th
 | Always | `references/layout-rules.md`, and `../local/company.md` when it exists |
 | Refine and Write | `references/source-rules.md`, `references/hvr-core.md` |
 | Write | `references/writing-guide.md`, and the one template from the list below that fits |
-| New Dutch text | `references/human-voice-nl.md` |
+| New text in Dutch, German, French, Spanish, Italian or European Portuguese | The Human Voice card of that language: `references/human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
 | Text about the company, or one of its figures | The files `../local/company.md` names for it |
 | A long or wordy draft | `references/conciseness.md` |
 | A borderline word choice | `references/human-voice-rules.md` |

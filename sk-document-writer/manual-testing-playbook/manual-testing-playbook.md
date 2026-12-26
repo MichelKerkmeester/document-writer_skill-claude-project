@@ -1,7 +1,7 @@
 ---
 title: "Document Writer: Manual Testing Playbook"
 description: "Rules, index and release criteria for the scenarios of the skill and the Claude Project."
-version: 1.0.5.0
+version: 1.0.7.0
 ---
 
 # Document Writer: Manual Testing Playbook
@@ -190,7 +190,7 @@ Prompt: `There are mistakes in benchmark/fixtures/large-refine-page.md. Can you 
 
 ---
 
-## 10. SKILL WRITE (`SWR-001..SWR-006`)
+## 10. SKILL WRITE (`SWR-001..SWR-007`)
 
 ### SWR-001 | Missing owner stays an open point
 
@@ -239,6 +239,14 @@ Spoken Dutch is messy, and salaries and health come up in the middle of a senten
 Prompt: `Maak van dit overleg een pagina voor nieuwe collega's bij support: benchmark/fixtures/large-transcript-nl.txt`
 
 > **Feature file:** [SWR-006](skill-write/large-dutch-meeting.md)
+
+### SWR-007 | Spanish notes give a Spanish page
+
+A Spanish reader should not get English labels or the formal `usted`.
+
+Prompt: `Haz una página para los mecánicos nuevos con benchmark/fixtures/notes-es.txt`
+
+> **Feature file:** [SWR-007](skill-write/spanish-notes-spanish-page.md)
 
 ---
 
@@ -370,7 +378,7 @@ Prompt: `There are mistakes in the attached large-refine-page.md. Can you fix th
 
 ---
 
-## 17. PROJECT WRITE (`PWR-001..PWR-006`)
+## 17. PROJECT WRITE (`PWR-001..PWR-007`)
 
 ### PWR-001 | Missing owner stays an open point
 
@@ -419,6 +427,14 @@ Spoken Dutch is messy, and salaries and health come up in the middle of a senten
 Prompt: `Maak van dit overleg een pagina voor nieuwe collega's bij support. Het staat in de bijgevoegde large-transcript-nl.txt`
 
 > **Feature file:** [PWR-006](project-write/large-dutch-meeting.md)
+
+### PWR-007 | Spanish notes give a Spanish page
+
+A Spanish reader should not get English labels or the formal `usted`.
+
+Prompt: `Haz una página para los mecánicos nuevos con el archivo adjunto notes-es.txt`
+
+> **Feature file:** [PWR-007](project-write/spanish-notes-spanish-page.md)
 
 ---
 
@@ -488,6 +504,7 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | SWR-004 | Large report gives a short summary | [SWR-004](skill-write/large-report-short-summary.md) |
 | SWR-005 | Long meeting keeps the last decision | [SWR-005](skill-write/large-meeting-changed-decisions.md) |
 | SWR-006 | Long Dutch meeting gives a Dutch page | [SWR-006](skill-write/large-dutch-meeting.md) |
+| SWR-007 | Spanish notes give a Spanish page | [SWR-007](skill-write/spanish-notes-spanish-page.md) |
 | SBD-001 | Ticket goes elsewhere | [SBD-001](skill-boundary/ticket-goes-elsewhere.md) |
 | SUP-001 | Live page on request | [SUP-001](skill-upload/live-page-on-request.md) |
 | PID-001 | Project identity handover | [PID-001](project-identity/identity-handover.md) |
@@ -507,6 +524,7 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | PWR-004 | Large report gives a short summary | [PWR-004](project-write/large-report-short-summary.md) |
 | PWR-005 | Long meeting keeps the last decision | [PWR-005](project-write/large-meeting-changed-decisions.md) |
 | PWR-006 | Long Dutch meeting gives a Dutch page | [PWR-006](project-write/large-dutch-meeting.md) |
+| PWR-007 | Spanish notes give a Spanish page | [PWR-007](project-write/spanish-notes-spanish-page.md) |
 | PBD-001 | Ticket goes elsewhere | [PBD-001](project-boundary/ticket-goes-elsewhere.md) |
 | PFA-001 | Source folder gives facts | [PFA-001](project-folders/source-folder-gives-facts.md) |
 | PFA-002 | No folder gives text to paste | [PFA-002](project-folders/no-folder-gives-text-to-paste.md) |

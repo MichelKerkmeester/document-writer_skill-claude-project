@@ -31,9 +31,10 @@ Ask only when the answer changes the document. Put everything in one message wit
 ## 3. LANGUAGE
 
 - Write short sentences in plain words. Use the Human Voice card for what never to write
-- Speak to the reader as "you". Use "je" in Dutch
+- Write in English, Dutch, German, French, Spanish, Italian or European Portuguese. Headings, labels and dates follow the language of the document. The mark `[Open: ...]` stays as it is in every language, with the point itself in the language of the document
+- Speak to the reader as "you": "je" in Dutch, "du" in German, "tu" in French, "tú" in Spanish and "tu" in Italian. Spanish and Italian leave the pronoun out. European Portuguese uses the verb form of "tu", also without the pronoun. Use the formal form only when the source or the user asks for it
 - Use the words the company document gives for people, products and customers. Keep other words inside quotes and source titles
-- Write amounts with the currency sign, such as €250. Write dates as "24 December 2026"
+- Write amounts with the currency sign, such as €250. Write dates in full, such as "24 December 2026"
 - Use the same word for the same thing through the whole document
 - Explain a term the first time or link to the Dictionary
 

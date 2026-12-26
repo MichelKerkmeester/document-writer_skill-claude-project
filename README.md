@@ -34,7 +34,7 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 - **Long Input** - a one-hour transcript or a full report is read to its last line, and the last decision counts
 - **Word Check** - a script compares the result with the original and finds every changed word
 - **One Question** - at most one message with three points per document, always with "use your best guess"
-- **English and Dutch** - new text follows the Human Voice rules of its language
+- **Seven Languages** - new text in English, Dutch, German, French, Spanish, Italian or European Portuguese follows the Human Voice rules of its language
 - **Your Company** - one private file teaches it your words, your facts and your other systems
 - **ClickUp Upload** - brings a page live in place when you ask, so PDF cards and tables stay
 - **Bundled Tools** - the ClickUp, browser and Code Mode skills come with it, and one command updates them
@@ -103,9 +103,9 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 |---|---|
 | Modes | Format, Refine and Write |
 | Templates | Six document types, each with a full example |
-| Languages | English and Dutch |
-| Test scenarios | 39, of which 19 for the skill and 20 for the Project |
-| Versions | `sk-document-writer` 1.0.6.0, Project kernel v1.0.5 |
+| Languages | English, Dutch, German, French, Spanish, Italian and European Portuguese |
+| Test scenarios | 41, of which 20 for the skill and 21 for the Project |
+| Versions | `sk-document-writer` 1.0.7.0, Project kernel v1.0.6 |
 | License | MIT |
 
 &nbsp;
@@ -290,7 +290,7 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 - **Private text** - nothing private is in a file that git publishes
 - **Bundled skills** - each copy still equals the version in `vendor.json`
 
-The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 39 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
+The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 41 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
 
 `benchmark/grade_large.py` grades those results against an answer key. It finds lost words, missed facts, replaced decisions and private details. It cannot see every invented fact, so a person still reads each result.
 
@@ -333,7 +333,7 @@ No. It keeps every word and names the typos in the reply. Answer "fix them too" 
 
 ### Do I need to learn commands?
 
-No. Plain sentences are the only way in, in English or Dutch.
+No. Plain sentences are the only way in, in your own language.
 
 ### When does it leave a mistake in the text?
 
@@ -343,9 +343,11 @@ When nothing proves the right version. It keeps the text as it is and tells you 
 
 Your notes were short. It writes what they say and adds no steps of its own. Give it more facts and the page grows.
 
-### Can it write in Dutch?
+### Can it write in other languages than English?
 
-Yes. Dutch notes give a Dutch page, written to `je`.
+Yes, in Dutch, German, French, Spanish, Italian and European Portuguese. Spanish notes give a Spanish page, written to `tú`. You can also ask for another language than your notes have.
+
+The term list template stays Dutch and English, unless you ask for another pair.
 
 ### Do I need ClickUp?
 
@@ -399,5 +401,5 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 
 **Release notes and upkeep**
 
-- **[→ v1.0.6.0](sk-document-writer/changelog/v1.0.6.0.md)** - the latest release
+- **[→ v1.0.7.0](sk-document-writer/changelog/v1.0.7.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

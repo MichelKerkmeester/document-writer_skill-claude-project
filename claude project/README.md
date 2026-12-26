@@ -6,7 +6,7 @@ The claude.ai version of Document Writer, written by hand from the skill.
 
 ```text
 claude project/
-|-- Custom Instructions.md        <- Project kernel v1.0.5, Skill v1.0.6.0 aligned
+|-- Custom Instructions.md        <- Project kernel v1.0.6, Skill v1.0.7.0 aligned
 |-- README.md                     <- this page
 |-- templates/                    <- the company document, to fill in
 |   `-- Document Writer - Local - Company.md
@@ -26,16 +26,22 @@ claude project/
     |-- Document Writer - Assets - Wiki Template.md
     |-- Document Writer - Context - Brand.md
     |-- Document Writer - Context - Canonical Stats Registry.md
+    |-- Document Writer - Context - Names and Terms.md
     |-- Document Writer - Local - Company.md
     |-- Document Writer - Rules - Conciseness.md
+    |-- Document Writer - Rules - Human Voice - DE.md
+    |-- Document Writer - Rules - Human Voice - ES.md
+    |-- Document Writer - Rules - Human Voice - FR.md
+    |-- Document Writer - Rules - Human Voice - IT.md
     |-- Document Writer - Rules - Human Voice - NL.md
+    |-- Document Writer - Rules - Human Voice - PT.md
     |-- Document Writer - Rules - Human Voice Core.md
     |-- Document Writer - Rules - Layout.md
     |-- Document Writer - Rules - Sources.md
     `-- Document Writer - System - Writing Guide.md
 ```
 
-The two `Context` files and the `Local` file are private and optional: facts about your company, your approved figures and your filled company document. Git ignores them, so a public copy does not have them.
+The three `Context` files and the `Local` file are private and optional: facts about your company, your approved figures, your names and terms per language and your filled company document. Git ignores them, so a public copy does not have them.
 
 ## Set Up The Project
 
@@ -66,6 +72,7 @@ A folder lives on one computer. A colleague without it gets the document as text
 | `Make this page easier to read` with a short wiki page | A saved file in `export`, or the full document in one markdown code block without that folder. Every word is kept, dividers under H2 and H3 |
 | `Can you help me with a document?` | One question with three choices, and no document |
 | `Write a guide from these notes` with rough notes and one missing owner | A document with `[Open: ...]` at the gap and no invented name |
+| `Haz una página con estas notas` with short Spanish notes | A Spanish page that speaks to the reader as `tú`, without English headings, and a reply in Spanish |
 | `Write a bug ticket for the login page` | One or two sentences that send you elsewhere, and no ticket |
 
 ## After A Skill Change
