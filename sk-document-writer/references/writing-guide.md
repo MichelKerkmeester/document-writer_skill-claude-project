@@ -1,7 +1,7 @@
 ---
 title: "Document Writer - Writing Guide"
 description: "How to turn notes, transcripts and files into a clear company document."
-version: 1.0.7.0
+version: 1.0.8.0
 ---
 
 # Document Writer - Writing Guide
@@ -17,7 +17,7 @@ Settle four things from the input:
 1. **Reader:** who opens this and what do they need to do or know
 2. **Type:** one of the six templates. Choose it yourself from what the reader needs
 3. **Sources:** what is given and what is missing
-4. **Language:** the language of the request, unless the user names another
+4. **Language:** English, unless the user names another language or writes the request in one. Notes in another language than the request need one question first. The output language rule has the details
 
 Ask only when the answer changes the document. Put everything in one message with at most three points and offer "use your best guess". A guess settles the reader, the type or the language, never a fact, and you name it after the document.
 
@@ -37,7 +37,7 @@ Ask only when the answer changes the document. Put everything in one message wit
 ## 3. LANGUAGE
 
 - Write short sentences in plain words. Use the Human Voice card for what never to write
-- Write in English, Dutch, German, French, Spanish, Italian or European Portuguese. Headings, labels and dates follow the language of the document. The mark `[Open: ...]` stays as it is in every language, with the point itself in the language of the document
+- Write in English, Dutch, German, French, Spanish, Italian or European Portuguese. Headings, labels and dates follow the language of the document, and its language templates hold the headings and labels. The mark `[Open: ...]` stays as it is in every language, with the point itself in the language of the document
 - Speak to the reader as "you": "je" in Dutch, "du" in German, "tu" in French, "tú" in Spanish and "tu" in Italian. Spanish and Italian leave the pronoun out. European Portuguese uses the verb form of "tu", also without the pronoun. Use the formal form only when the source or the user asks for it
 - Use the words the company file gives for people, products and customers. Keep other words inside quotes and source titles
 - Write amounts with the currency sign, such as €250. Write dates in full, such as "24 December 2026"

@@ -115,7 +115,7 @@ One or two sentences. Say what kind of thing it is, then what makes it different
 
 ### Two languages
 
-Always Dutch first and English second, each in its own sub-bullet and without a slash. Both say the same, with the same numbers and the same limits. Translate the meaning and not word by word. When you translated a meaning yourself, name that term in the reply.
+Dutch first and English second for a request in Dutch or English, each in its own sub-bullet and without a slash. Both say the same, with the same numbers and the same limits. Translate the meaning and not word by word. When you translated a meaning yourself, name that term in the reply. For a document in another language, that language comes first and English second.
 
 ### Abbreviations
 

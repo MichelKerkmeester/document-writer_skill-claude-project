@@ -1,0 +1,850 @@
+{
+ "fixtures": [
+  {
+   "input": "Write a push message for the summer sale",
+   "expect": "en"
+  },
+  {
+   "input": "Create a deal for a coffee bar in Utrecht",
+   "expect": "en"
+  },
+  {
+   "input": "Make a ticket for the login flow",
+   "expect": "en"
+  },
+  {
+   "input": "quick ticket",
+   "expect": "en"
+  },
+  {
+   "input": "Zizzz pillow, 89 euro, 1 TikTok",
+   "expect": "en"
+  },
+  {
+   "input": "",
+   "expect": "en"
+  },
+  {
+   "input": "Write 5 headlines for the landing page",
+   "expect": "en"
+  },
+  {
+   "input": "a gift box for creators from Kaasboerderij de Vries",
+   "expect": "en"
+  },
+  {
+   "input": "Local deal at Le Pain Quotidien, La Hulpe",
+   "expect": "en"
+  },
+  {
+   "input": "Dinner at Il Cuore della Pasta, Ghent",
+   "expect": "en"
+  },
+  {
+   "input": "Lunch at La Bella Vita da Marco e Figli, local",
+   "expect": "en"
+  },
+  {
+   "input": "Write a page about Für Elise Pianos in Berlin",
+   "expect": "en"
+  },
+  {
+   "input": "A tasting menu of €40 per person at Casa del Mar y Sol",
+   "expect": "en"
+  },
+  {
+   "input": "https://www.maisondandoy.be",
+   "expect": "en"
+  },
+  {
+   "input": "Make a deal from https://www.zizzz.ch",
+   "expect": "en"
+  },
+  {
+   "input": "Write copy for the French market",
+   "expect": "en"
+  },
+  {
+   "input": "Write an email for our German customers",
+   "expect": "en"
+  },
+  {
+   "input": "Create a deal for a French bakery in Lyon",
+   "expect": "en"
+  },
+  {
+   "input": "Write a caption for an Italian restaurant",
+   "expect": "en"
+  },
+  {
+   "input": "Make a wiki page about our Dutch office",
+   "expect": "en"
+  },
+  {
+   "input": "Write a post for Dutch creators in Amsterdam",
+   "expect": "en"
+  },
+  {
+   "input": "Write a task for Studio Voor Jou",
+   "expect": "en"
+  },
+  {
+   "input": "Write a headline with the word gezellig in it",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket for the slogan \"wij maken het voor jou\"",
+   "expect": "en"
+  },
+  {
+   "input": "Write copy for an English course",
+   "expect": "en"
+  },
+  {
+   "input": "Write an ad for a Spanish course",
+   "expect": "en"
+  },
+  {
+   "input": "Write a guide for shops in German supermarkets",
+   "expect": "en"
+  },
+  {
+   "input": "Create a deal for a hotel in Milan",
+   "expect": "en"
+  },
+  {
+   "input": "Write copy for our Paris launch #bonjour",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket to translate the app to German",
+   "expect": "en"
+  },
+  {
+   "input": "Create a task to add French to the language menu",
+   "expect": "en"
+  },
+  {
+   "input": "Write a story to support Spanish and Italian",
+   "expect": "en"
+  },
+  {
+   "input": "Write a bug: the checkout shows prices in German",
+   "expect": "en"
+  },
+  {
+   "input": "Write a bug report. The welcome email arrives in Dutch for English users",
+   "expect": "en"
+  },
+  {
+   "input": "Make a bug for the error in the Dutch translation",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket for the French landing page",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket for a French landing page",
+   "expect": "en"
+  },
+  {
+   "input": "Write a task about our German email",
+   "expect": "en"
+  },
+  {
+   "input": "The page is in Dutch when the phone is set to English, write a bug",
+   "expect": "en"
+  },
+  {
+   "input": "Make a ticket for localizing the onboarding in Portuguese",
+   "expect": "en"
+  },
+  {
+   "input": "Write a story about switching the app from English to German",
+   "expect": "en"
+  },
+  {
+   "input": "Create a ticket to translate the emails to French and Dutch",
+   "expect": "en"
+  },
+  {
+   "input": "Write the ticket in Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Write a ticket in Dutch to translate the app to German",
+   "expect": "nl"
+  },
+  {
+   "input": "Write a ticket to translate the app to German, in Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Create a deal for our skincare box in het Nederlands",
+   "expect": "nl"
+  },
+  {
+   "input": "Make it Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "write a Dutch headline",
+   "expect": "nl"
+  },
+  {
+   "input": "a Dutch deal for a coffee bar",
+   "expect": "nl"
+  },
+  {
+   "input": "Le même deal mais en néerlandais",
+   "expect": "nl"
+  },
+  {
+   "input": "O mesmo deal mas em holandês",
+   "expect": "nl"
+  },
+  {
+   "input": "Fais le deal en flamand",
+   "expect": "nl"
+  },
+  {
+   "input": "Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Dutch please",
+   "expect": "nl"
+  },
+  {
+   "input": "in Dutch.",
+   "expect": "nl"
+  },
+  {
+   "input": "Write 3 Dutch captions for the launch",
+   "expect": "nl"
+  },
+  {
+   "input": "Write the deal in German. No, make it in Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Write it in Dutch, not in German",
+   "expect": "nl"
+  },
+  {
+   "input": "not in German but in Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Write the deal in Dutch, and answer me in English",
+   "expect": "nl"
+  },
+  {
+   "input": "Language: Dutch. Write a wiki page about onboarding",
+   "expect": "nl"
+  },
+  {
+   "input": "Create a Dutch landing page for our partners",
+   "expect": "nl"
+  },
+  {
+   "input": "Write a playbook in Dutch for the support team",
+   "expect": "nl"
+  },
+  {
+   "input": "Deal maken voor een hotel in Amsterdam, in Duits",
+   "expect": "de"
+  },
+  {
+   "input": "The same deal but in German",
+   "expect": "de"
+  },
+  {
+   "input": "Write a wiki page auf Deutsch",
+   "expect": "de"
+  },
+  {
+   "input": "Fais le même deal en allemand",
+   "expect": "de"
+  },
+  {
+   "input": "El mismo deal pero en alemán",
+   "expect": "de"
+  },
+  {
+   "input": "Improve this deal in German",
+   "expect": "de"
+  },
+  {
+   "input": "Translate this to German",
+   "expect": "de"
+  },
+  {
+   "input": "Vertaal dit naar het Duits",
+   "expect": "de"
+  },
+  {
+   "input": "write a german headline",
+   "expect": "de"
+  },
+  {
+   "input": "Schreib den Titel auf deutsch",
+   "expect": "de"
+  },
+  {
+   "input": "Write the page in German instead of French",
+   "expect": "de"
+  },
+  {
+   "input": "in German please, for the French market",
+   "expect": "de"
+  },
+  {
+   "input": "Create a deal for our skincare box en français",
+   "expect": "fr"
+  },
+  {
+   "input": "Write 5 titles in French",
+   "expect": "fr"
+  },
+  {
+   "input": "Écris le deal en francais",
+   "expect": "fr"
+  },
+  {
+   "input": "a French headline for the sale",
+   "expect": "fr"
+  },
+  {
+   "input": "Schreib den Deal auf Französisch",
+   "expect": "fr"
+  },
+  {
+   "input": "Online deal in French for a cocoa brand",
+   "expect": "fr"
+  },
+  {
+   "input": "Write me French copy for the app store",
+   "expect": "fr"
+  },
+  {
+   "input": "un titre français",
+   "expect": "fr"
+  },
+  {
+   "input": "Create a deal for our skincare box en español",
+   "expect": "es"
+  },
+  {
+   "input": "Deal maken voor een hotel in Barcelona, in het Spaans",
+   "expect": "es"
+  },
+  {
+   "input": "Write a Spanish push message",
+   "expect": "es"
+  },
+  {
+   "input": "task in spanish",
+   "expect": "es"
+  },
+  {
+   "input": "Create a deal for our skincare box in italiano",
+   "expect": "it"
+  },
+  {
+   "input": "Deal maken voor een hotel in Milaan, in het Italiaans",
+   "expect": "it"
+  },
+  {
+   "input": "Write a story in Italian",
+   "expect": "it"
+  },
+  {
+   "input": "Auf Italienisch bitte",
+   "expect": "it"
+  },
+  {
+   "input": "Create a deal for our skincare box in European Portuguese",
+   "expect": "pt"
+  },
+  {
+   "input": "Write a briefing in Portuguese",
+   "expect": "pt"
+  },
+  {
+   "input": "Deal maken voor een hotel in Porto, in het Portugees",
+   "expect": "pt"
+  },
+  {
+   "input": "em português",
+   "expect": "pt"
+  },
+  {
+   "input": "Dezelfde deal maar in Engels",
+   "expect": "en"
+  },
+  {
+   "input": "Lo stesso deal ma in inglese",
+   "expect": "en"
+  },
+  {
+   "input": "Maak een ticket voor de login, in het Engels",
+   "expect": "en"
+  },
+  {
+   "input": "Schreibe eine Aufgabe auf Englisch",
+   "expect": "en"
+  },
+  {
+   "input": "Dutch bakery, write the deal in English",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket to add a filter in Dutch",
+   "expect": "nl"
+  },
+  {
+   "input": "Write the deal in Dutch and French",
+   "expect": "nl+fr"
+  },
+  {
+   "input": "Write a headline in Dutch and in French",
+   "expect": "nl+fr"
+  },
+  {
+   "input": "Give me the caption in Dutch, German and English",
+   "expect": "nl+de+en"
+  },
+  {
+   "input": "Schreib den Text auf Deutsch und Englisch",
+   "expect": "de+en"
+  },
+  {
+   "input": "Write the deal in Polish",
+   "expect": "ask",
+   "reason": "unsupported"
+  },
+  {
+   "input": "Make it Swedish",
+   "expect": "ask",
+   "reason": "unsupported"
+  },
+  {
+   "input": "Schrijf dit in het Turks",
+   "expect": "ask",
+   "reason": "unsupported"
+  },
+  {
+   "input": "Write the German headline",
+   "expect": "ask",
+   "reason": "unclear"
+  },
+  {
+   "input": "Schrijf de Duitse titel",
+   "expect": "ask",
+   "reason": "unclear"
+  },
+  {
+   "input": "Make the Dutch landing page",
+   "expect": "ask",
+   "reason": "unclear"
+  },
+  {
+   "input": "Write a page, not in German",
+   "expect": "en"
+  },
+  {
+   "input": "No Dutch please, write a caption for the sale",
+   "expect": "en"
+  },
+  {
+   "input": "Maak een ticket voor de login flow",
+   "expect": "nl"
+  },
+  {
+   "input": "Schrijf een push bericht voor de zomeractie",
+   "expect": "nl"
+  },
+  {
+   "input": "Deal maken voor deze serum, niet eigen posten",
+   "expect": "nl"
+  },
+  {
+   "input": "snelle deal voor onze koffiebar",
+   "expect": "nl"
+  },
+  {
+   "input": "Ik wil een deal voor Zonne: een verzorgingspakket, €40",
+   "expect": "nl"
+  },
+  {
+   "input": "maak 5 deals voor onze merken",
+   "expect": "nl"
+  },
+  {
+   "input": "Maak een wiki pagina over onze retouren",
+   "expect": "nl"
+  },
+  {
+   "input": "Schrijf een tekst voor de Franse markt",
+   "expect": "nl"
+  },
+  {
+   "input": "Maak een ticket om de app naar het Duits te vertalen",
+   "expect": "nl"
+  },
+  {
+   "input": "https://www.zizzz.ch maak hier een deal van voor onze winkel",
+   "expect": "nl"
+  },
+  {
+   "input": "Maak hem korter",
+   "expect": "nl"
+  },
+  {
+   "input": "een bug: de knop werkt niet op iPhone",
+   "expect": "nl"
+  },
+  {
+   "input": "Erstelle einen Deal für unser Café in Berlin",
+   "expect": "de"
+  },
+  {
+   "input": "Erstelle einen Deal fur unser Cafe in Berlin",
+   "expect": "de"
+  },
+  {
+   "input": "Schreib eine Aufgabe für den Login",
+   "expect": "de"
+  },
+  {
+   "input": "Bitte eine Wiki-Seite über unsere Retouren",
+   "expect": "de"
+  },
+  {
+   "input": "Schreibe eine Überschrift für den Sommer",
+   "expect": "de"
+  },
+  {
+   "input": "Crée un deal pour notre boulangerie à Lyon avec un petit-déjeuner",
+   "expect": "fr"
+  },
+  {
+   "input": "Cree un deal pour notre boulangerie a Lyon",
+   "expect": "fr"
+  },
+  {
+   "input": "Écris un ticket pour la page de connexion",
+   "expect": "fr"
+  },
+  {
+   "input": "Rédige une page sur nos retours",
+   "expect": "fr"
+  },
+  {
+   "input": "Crea un deal para nuestra panadería en Madrid",
+   "expect": "es"
+  },
+  {
+   "input": "Escribe una tarea para el inicio de sesión",
+   "expect": "es"
+  },
+  {
+   "input": "Escribe una pagina sobre nuestras devoluciones",
+   "expect": "es"
+  },
+  {
+   "input": "Crea un deal con la nostra panetteria a Milano",
+   "expect": "it"
+  },
+  {
+   "input": "Scrivi un ticket per la pagina di accesso",
+   "expect": "it"
+  },
+  {
+   "input": "Scrivi una pagina sui nostri resi",
+   "expect": "it"
+  },
+  {
+   "input": "Cria um deal para a nossa padaria em Lisboa",
+   "expect": "pt"
+  },
+  {
+   "input": "Escreve uma tarefa para o início de sessão",
+   "expect": "pt"
+  },
+  {
+   "input": "Escreve uma pagina sobre as nossas devolucoes",
+   "expect": "pt"
+  },
+  {
+   "input": "Turn this into a deal",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Improve this text",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Make this shorter",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Format this document",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Fix the mistakes",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Write a bug from these notes",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Check and correct this",
+   "expect": "ask",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "reason": "differs"
+  },
+  {
+   "input": "Turn this into a deal",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Improve this text",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Make this shorter",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Format this document",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Fix the mistakes",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Write a bug from these notes",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Check and correct this",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Turn this into a deal",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Improve this text",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Make this shorter",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Format this document",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Fix the mistakes",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Write a bug from these notes",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Check and correct this",
+   "expect": "ask",
+   "pasted": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "reason": "differs"
+  },
+  {
+   "input": "Maak dit korter",
+   "expect": "ask",
+   "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night.",
+   "reason": "differs"
+  },
+  {
+   "input": "Schrijf hier een ticket van",
+   "expect": "ask",
+   "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night.",
+   "reason": "differs"
+  },
+  {
+   "input": "Maak hier een deal van",
+   "expect": "ask",
+   "pasted": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "reason": "differs"
+  },
+  {
+   "input": "Turn this into a product deal:\nWij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "expect": "ask"
+  },
+  {
+   "input": "Improve this deal for tone and clarity: Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "expect": "ask"
+  },
+  {
+   "input": "Please fix this:\n\nWir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "expect": "ask"
+  },
+  {
+   "input": "Maak dit korter",
+   "expect": "nl",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Verbeter deze tekst",
+   "expect": "nl",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Make this shorter",
+   "expect": "en",
+   "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night."
+  },
+  {
+   "input": "Turn this into a ticket",
+   "expect": "en",
+   "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night."
+  },
+  {
+   "input": "Turn this into a deal: We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night.",
+   "expect": "en"
+  },
+  {
+   "input": "Write a ticket for the login. Notes: the button is grey and the user cannot tap it on a small phone",
+   "expect": "en"
+  },
+  {
+   "input": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "expect": "nl"
+  },
+  {
+   "input": "Maak een deal voor de koffiebar: ontbijt voor twee, waarde €45, en een Reel voor onze pagina",
+   "expect": "nl"
+  },
+  {
+   "input": "Wir verschicken ein Paket mit Kaffee nach Hause. Das Paket ist 40 Euro wert und du bekommst es für eine Woche.",
+   "expect": "de"
+  },
+  {
+   "input": "Nous envoyons un coffret chez toi avec une bougie. Le coffret vaut 40 euros et tu le reçois dans la semaine.",
+   "expect": "fr"
+  },
+  {
+   "input": "Turn this into a deal in English",
+   "expect": "en",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Improve this, in English",
+   "expect": "en",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Turn this into a deal in Dutch",
+   "expect": "nl",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Keep this in Dutch",
+   "expect": "nl",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Translate this to French",
+   "expect": "fr",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht."
+  },
+  {
+   "input": "Score this deal",
+   "expect": "en",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "writes": false
+  },
+  {
+   "input": "Voice check this text",
+   "expect": "en",
+   "pasted": "Wij verkopen verzorgingspakketten en sturen deze naar jouw huis. Het pakket is €40 waard en je ontvangt een serum voor de nacht.",
+   "writes": false
+  },
+  {
+   "input": "Geef dit een score",
+   "expect": "nl",
+   "pasted": "We ship a care package to your home. The package is worth 40 euro and you receive a serum for the night.",
+   "writes": false
+  },
+  {
+   "input": "Make it shorter",
+   "expect": "nl",
+   "current": "nl"
+  },
+  {
+   "input": "Add a second title",
+   "expect": "nl",
+   "current": "nl"
+  },
+  {
+   "input": "Maak hem korter",
+   "expect": "en",
+   "current": "en"
+  },
+  {
+   "input": "Now in German",
+   "expect": "de",
+   "current": "nl"
+  },
+  {
+   "input": "Back to English please, in English",
+   "expect": "en",
+   "current": "de"
+  }
+ ]
+}

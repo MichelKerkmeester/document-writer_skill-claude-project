@@ -10,7 +10,8 @@ Run `python3 benchmark/run_checks.py` from any folder. It needs Python 3 and no 
 | Check | What it proves |
 | --- | --- |
 | Scripts | Formatting each test page changes no word, and a changed word is caught |
-| Templates | The finished page in each template and full example follows the layout rules |
+| Templates | The finished page in each template, full example and language file follows the layout rules |
+| Output language | English is the default, and a request in one language with a text in another gets one question. `language/fixtures.json` holds the requests |
 | Skill and Project | Each knowledge file holds the same rules as its skill file |
 | Links | Every link between files leads somewhere |
 | Bundled skills | Each copied skill still equals the version `vendor.json` pins |

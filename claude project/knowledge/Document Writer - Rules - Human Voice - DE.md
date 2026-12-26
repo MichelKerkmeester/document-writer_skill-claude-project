@@ -1,7 +1,15 @@
 ---
 title: "Rules - Human Voice - DE"
 description: "German Human Voice hard blockers and structural rules every deliverable must pass."
-version: 0.110.0.0
+trigger_phrases:
+  - "german human voice rules"
+  - "regeln für menschliche sprache"
+  - "verbotene wörter"
+  - "ki muster erkennung"
+  - "pre-publish checklist"
+importance_tier: critical
+contextType: general
+version: 0.110.1.0
 ---
 
 # Rules - Human Voice - DE
@@ -9,8 +17,11 @@ version: 0.110.0.0
 The Human Voice Rules - DE (HVR-DE) define the linguistic standards that govern all AI-generated German content across the ecosystem. These rules eliminate detectable AI patterns in German, enforce natural human writing conventions and ensure every piece of output reads as if written by a knowledgeable German-speaking professional. This document is the canonical, system-agnostic German ruleset. Individual content systems inherit these rules and may extend them with system-specific overrides.
 
 **Loading Condition:** Always active for any German content generation, editing or review task. When generating German content, load this document instead of the Dutch or English HVR.
+
 **Purpose:** Eliminate AI-detectable writing patterns in German, enforce punctuation discipline, ban overused German words and phrases, curb compound-noun stacking and Denglisch calques, and establish a consistent human voice across all German output.
+
 **Scope:** Global. Applies to all content systems generating German output. System-specific scoring integrations, register defaults and additional rules are defined in each system's Human Voice Rules Extensions file.
+
 **Language:** This rules document is written in English. Blocker words, phrases and examples are in German.
 
 ---

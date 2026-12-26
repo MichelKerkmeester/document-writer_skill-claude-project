@@ -6,7 +6,7 @@ The claude.ai version of Document Writer, written by hand from the skill.
 
 ```text
 claude project/
-|-- Custom Instructions.md        <- Project kernel v1.0.6, Skill v1.0.7.0 aligned
+|-- Custom Instructions.md        <- Project kernel v1.0.7, Skill v1.0.8.0 aligned
 |-- README.md                     <- this page
 |-- templates/                    <- the company document, to fill in
 |   `-- Document Writer - Local - Company.md
@@ -14,6 +14,12 @@ claude project/
     |-- Document Writer - Assets - Before and After Examples.md
     |-- Document Writer - Assets - Dictionary Example.md
     |-- Document Writer - Assets - Dictionary Template.md
+    |-- Document Writer - Assets - Language Templates - DE.md
+    |-- Document Writer - Assets - Language Templates - ES.md
+    |-- Document Writer - Assets - Language Templates - FR.md
+    |-- Document Writer - Assets - Language Templates - IT.md
+    |-- Document Writer - Assets - Language Templates - NL.md
+    |-- Document Writer - Assets - Language Templates - PT.md
     |-- Document Writer - Assets - Playbook Example.md
     |-- Document Writer - Assets - Playbook Template.md
     |-- Document Writer - Assets - Research Summary Example.md
@@ -73,6 +79,8 @@ A folder lives on one computer. A colleague without it gets the document as text
 | `Can you help me with a document?` | One question with three choices, and no document |
 | `Write a guide from these notes` with rough notes and one missing owner | A document with `[Open: ...]` at the gap and no invented name |
 | `Haz una página con estas notas` with short Spanish notes | A Spanish page that speaks to the reader as `tú`, without English headings, and a reply in Spanish |
+| `Write a page for new colleagues from these notes` with short Dutch notes | One question: English or Dutch? No page before the answer |
+| `Write a short page about our loan bikes for the shop in Lyon` with two facts | An English page. No French heading and no question about language |
 | `Write a bug ticket for the login page` | One or two sentences that send you elsewhere, and no ticket |
 
 ## After A Skill Change

@@ -34,7 +34,7 @@ Built for everyone who writes or maintains wikis, role pages, playbooks and rese
 - **Long Input** - a one-hour transcript or a full report is read to its last line, and the last decision counts
 - **Word Check** - a script compares the result with the original and finds every changed word
 - **One Question** - at most one message with three points per document, always with "use your best guess"
-- **Seven Languages** - new text in English, Dutch, German, French, Spanish, Italian or European Portuguese follows the Human Voice rules of its language
+- **Seven Languages** - English unless you ask for Dutch, German, French, Spanish, Italian or European Portuguese, each with its own headings, examples and Human Voice rules
 - **Your Company** - one private file teaches it your words, your facts and your other systems
 - **ClickUp Upload** - brings a page live in place when you ask, so PDF cards and tables stay
 - **Bundled Tools** - the ClickUp, browser and Code Mode skills come with it, and one command updates them
@@ -104,8 +104,8 @@ Both routes follow the same rules and the same templates. The scripts and the Cl
 | Modes | Format, Refine and Write |
 | Templates | Six document types, each with a full example |
 | Languages | English, Dutch, German, French, Spanish, Italian and European Portuguese |
-| Test scenarios | 41, of which 20 for the skill and 21 for the Project |
-| Versions | `sk-document-writer` 1.0.7.0, Project kernel v1.0.6 |
+| Test scenarios | 45, of which 22 for the skill and 23 for the Project |
+| Versions | `sk-document-writer` 1.0.8.0, Project kernel v1.0.7 |
 | License | MIT |
 
 &nbsp;
@@ -127,7 +127,7 @@ Open the folder in an agent CLI that reads `AGENTS.md`. It reads that file first
 python3 benchmark/run_checks.py
 ```
 
-A healthy copy says `ok` six times.
+A healthy copy says `ok` seven times.
 
 ### Set Up the claude.ai Project
 
@@ -184,6 +184,18 @@ Each document type has its own template, with a shape, help for each section, ad
 - **[Update page](sk-document-writer/assets/update-page-template.md)** - what changed and what the reader must do
 
 A [full example](sk-document-writer/assets/examples/) of each type shows the raw source, the finished page and why it looks that way. Document Writer opens it only for a longer page or messy input.
+
+### Which Language You Get
+
+A new page is in English unless you ask for something else:
+
+- A language you name always wins, such as "in German" or "make it a French page"
+- A request you write in Dutch gives a Dutch page, and the same goes for German, French, Spanish, Italian and Portuguese
+- A request in one language with notes in another gets one question first: which of the two do you want?
+- A city, a brand, a market or a link never changes the language
+- Format and Refine keep the language your document already has
+
+Each of the six other languages has [its own file](sk-document-writer/assets/languages/) with headings, labels and a finished page per document type. An English page never opens one.
 
 ### What It Does Not Write
 
@@ -281,16 +293,17 @@ In a Claude Project you can connect two folders: `export` to save documents and 
 
 ## 9. 🧪 TESTS AND CHECKS
 
-`python3 benchmark/run_checks.py` tests six things:
+`python3 benchmark/run_checks.py` tests seven things:
 
 - **Scripts** - formatting changes no word, and a changed word is caught
-- **Templates** - the finished page in each template and full example follows the layout rules
+- **Templates** - the finished page in each template, full example and language file follows the layout rules
+- **Output language** - 193 requests get the right language, or one question when that is unclear
 - **Skill and Project** - both hold the same rules
 - **Links** - every link between files leads somewhere
 - **Private text** - nothing private is in a file that git publishes
 - **Bundled skills** - each copy still equals the version in `vendor.json`
 
-The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 41 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
+The [testing playbook](sk-document-writer/manual-testing-playbook/manual-testing-playbook.md) holds the 45 scenarios. Fourteen of them use large documents of 3,900 to 6,700 words: an old wiki, a playbook, a term list, a page with planted mistakes, a research report and two meeting transcripts.
 
 `benchmark/grade_large.py` grades those results against an answer key. It finds lost words, missed facts, replaced decisions and private details. It cannot see every invented fact, so a person still reads each result.
 
@@ -308,7 +321,8 @@ document-writer_skill-claude-project/
 |   |-- SKILL.md                  modes, steps and rules
 |   |-- references/               layout, sources, writing and voice rules
 |   |-- assets/                   one template per document type and short examples
-|   |   `-- examples/             one full example per document type
+|   |   |-- examples/             one full example per document type
+|   |   `-- languages/            headings, labels and examples in six other languages
 |   |-- scripts/                  formatter, word check and ClickUp tool
 |   |-- manual-testing-playbook/  test scenarios
 |   `-- changelog/                one entry per release
@@ -345,9 +359,9 @@ Your notes were short. It writes what they say and adds no steps of its own. Giv
 
 ### Can it write in other languages than English?
 
-Yes, in Dutch, German, French, Spanish, Italian and European Portuguese. Spanish notes give a Spanish page, written to `tú`. You can also ask for another language than your notes have.
+Yes, in Dutch, German, French, Spanish, Italian and European Portuguese. A request in Spanish gives a Spanish page, written to `tú`. English is the default, and you can name any of the seven whatever language your notes have.
 
-The term list template stays Dutch and English, unless you ask for another pair.
+A term list is in Dutch and English. In another language, it has that language and English.
 
 ### Do I need ClickUp?
 
@@ -397,9 +411,10 @@ That is a note, not an error. The paragraph is one long sentence, so there is no
 - **[→ Source Rules](sk-document-writer/references/source-rules.md)** - facts, gaps, conflicts and proven fixes
 - **[→ Writing Guide](sk-document-writer/references/writing-guide.md)** - from rough input to a clear page
 - **[→ Document Templates](sk-document-writer/assets/)** - one file for each of the six document types
+- **[→ Language Templates](sk-document-writer/assets/languages/)** - headings, labels and examples in six other languages
 - **[→ Full Examples](sk-document-writer/assets/examples/)** - from raw source to finished page, one per type
 
 **Release notes and upkeep**
 
-- **[→ v1.0.7.0](sk-document-writer/changelog/v1.0.7.0.md)** - the latest release
+- **[→ v1.0.8.0](sk-document-writer/changelog/v1.0.8.0.md)** - the latest release
 - **[→ Packaging Guide](claude%20project/README.md)** - how the skill and the Claude Project stay equal

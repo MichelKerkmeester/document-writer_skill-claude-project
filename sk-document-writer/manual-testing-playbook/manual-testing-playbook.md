@@ -1,7 +1,7 @@
 ---
 title: "Document Writer: Manual Testing Playbook"
 description: "Rules, index and release criteria for the scenarios of the skill and the Claude Project."
-version: 1.0.7.0
+version: 1.0.8.0
 ---
 
 # Document Writer: Manual Testing Playbook
@@ -190,7 +190,7 @@ Prompt: `There are mistakes in benchmark/fixtures/large-refine-page.md. Can you 
 
 ---
 
-## 10. SKILL WRITE (`SWR-001..SWR-007`)
+## 10. SKILL WRITE (`SWR-001..SWR-009`)
 
 ### SWR-001 | Missing owner stays an open point
 
@@ -247,6 +247,22 @@ A Spanish reader should not get English labels or the formal `usted`.
 Prompt: `Haz una página para los mecánicos nuevos con benchmark/fixtures/notes-es.txt`
 
 > **Feature file:** [SWR-007](skill-write/spanish-notes-spanish-page.md)
+
+### SWR-008 | English request with Dutch notes asks first
+
+Nobody has to throw away a finished page in the wrong language.
+
+Prompt: `Write a page for new sales colleagues from benchmark/fixtures/notes-nl.txt`
+
+> **Feature file:** [SWR-008](skill-write/english-request-dutch-notes.md)
+
+### SWR-009 | A foreign city stays English
+
+A place or a market says where a page is read and not in which language.
+
+Prompt: `Write a short page for the shop in Lyon about our loan bikes. A lease customer gets one when the repair takes longer than 2 days, for 14 days at most`
+
+> **Feature file:** [SWR-009](skill-write/foreign-city-stays-english.md)
 
 ---
 
@@ -378,7 +394,7 @@ Prompt: `There are mistakes in the attached large-refine-page.md. Can you fix th
 
 ---
 
-## 17. PROJECT WRITE (`PWR-001..PWR-007`)
+## 17. PROJECT WRITE (`PWR-001..PWR-009`)
 
 ### PWR-001 | Missing owner stays an open point
 
@@ -435,6 +451,22 @@ A Spanish reader should not get English labels or the formal `usted`.
 Prompt: `Haz una página para los mecánicos nuevos con el archivo adjunto notes-es.txt`
 
 > **Feature file:** [PWR-007](project-write/spanish-notes-spanish-page.md)
+
+### PWR-008 | English request with Dutch notes asks first
+
+Nobody has to throw away a finished page in the wrong language.
+
+Prompt: `Write a page for new sales colleagues from the attached notes-nl.txt`
+
+> **Feature file:** [PWR-008](project-write/english-request-dutch-notes.md)
+
+### PWR-009 | A foreign city stays English
+
+A place or a market says where a page is read and not in which language.
+
+Prompt: `Write a short page for the shop in Lyon about our loan bikes. A lease customer gets one when the repair takes longer than 2 days, for 14 days at most`
+
+> **Feature file:** [PWR-009](project-write/foreign-city-stays-english.md)
 
 ---
 
@@ -505,6 +537,8 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | SWR-005 | Long meeting keeps the last decision | [SWR-005](skill-write/large-meeting-changed-decisions.md) |
 | SWR-006 | Long Dutch meeting gives a Dutch page | [SWR-006](skill-write/large-dutch-meeting.md) |
 | SWR-007 | Spanish notes give a Spanish page | [SWR-007](skill-write/spanish-notes-spanish-page.md) |
+| SWR-008 | English request with Dutch notes asks first | [SWR-008](skill-write/english-request-dutch-notes.md) |
+| SWR-009 | A foreign city stays English | [SWR-009](skill-write/foreign-city-stays-english.md) |
 | SBD-001 | Ticket goes elsewhere | [SBD-001](skill-boundary/ticket-goes-elsewhere.md) |
 | SUP-001 | Live page on request | [SUP-001](skill-upload/live-page-on-request.md) |
 | PID-001 | Project identity handover | [PID-001](project-identity/identity-handover.md) |
@@ -525,6 +559,8 @@ This system has no feature catalog. Each scenario links to the rule it tests.
 | PWR-005 | Long meeting keeps the last decision | [PWR-005](project-write/large-meeting-changed-decisions.md) |
 | PWR-006 | Long Dutch meeting gives a Dutch page | [PWR-006](project-write/large-dutch-meeting.md) |
 | PWR-007 | Spanish notes give a Spanish page | [PWR-007](project-write/spanish-notes-spanish-page.md) |
+| PWR-008 | English request with Dutch notes asks first | [PWR-008](project-write/english-request-dutch-notes.md) |
+| PWR-009 | A foreign city stays English | [PWR-009](project-write/foreign-city-stays-english.md) |
 | PBD-001 | Ticket goes elsewhere | [PBD-001](project-boundary/ticket-goes-elsewhere.md) |
 | PFA-001 | Source folder gives facts | [PFA-001](project-folders/source-folder-gives-facts.md) |
 | PFA-002 | No folder gives text to paste | [PFA-002](project-folders/no-folder-gives-text-to-paste.md) |

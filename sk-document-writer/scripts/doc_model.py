@@ -73,5 +73,6 @@ def stays_together(a, b):
         return True
     if len(a) <= 40 and a.endswith(':'):
         return True
-    field = r'(\*\*)?[A-Z][\w ]{1,20}:(\*\*)? '
+    # Labels in other languages start with an accented capital or hold a comma or apostrophe.
+    field = r"(\*\*)?[A-ZÀ-ÖØ-Þ][\w ,']{1,20}:(\*\*)? "
     return bool(re.match(field, a) and re.match(field, b) and max(len(a), len(b)) < 160) or 'mailto:' in b and len(b) < 120

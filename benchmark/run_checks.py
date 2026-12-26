@@ -22,6 +22,12 @@ PAIRS = {
     'Assets - Wiki Example': 'assets/examples/wiki-example.md',
     'Assets - Role Page Template': 'assets/role-page-template.md',
     'Assets - Role Page Example': 'assets/examples/role-page-example.md',
+    'Assets - Language Templates - NL': 'assets/languages/templates-nl.md',
+    'Assets - Language Templates - DE': 'assets/languages/templates-de.md',
+    'Assets - Language Templates - FR': 'assets/languages/templates-fr.md',
+    'Assets - Language Templates - ES': 'assets/languages/templates-es.md',
+    'Assets - Language Templates - IT': 'assets/languages/templates-it.md',
+    'Assets - Language Templates - PT': 'assets/languages/templates-pt.md',
     'Assets - Playbook Template': 'assets/playbook-template.md',
     'Assets - Playbook Example': 'assets/examples/playbook-example.md',
     'Assets - Research Summary Template': 'assets/research-summary-template.md',
@@ -91,19 +97,30 @@ def check_templates():
     assets = os.path.join(SKILL, 'assets')
     names = sorted(n for n in os.listdir(assets) if n.endswith('-template.md'))
     names += sorted(f'examples/{n}' for n in os.listdir(os.path.join(assets, 'examples')))
+    names += sorted(f'languages/{n}' for n in os.listdir(os.path.join(assets, 'languages')))
     with tempfile.TemporaryDirectory() as folder:
         for name in names:
             pages = re.findall(r'```markdown\n(.*?)```', read(os.path.join(assets, name)), re.S)
-            wanted = 1 if name.startswith('examples/') else 2
+            # A language file holds one finished page per document type, and every other file ends on its finished page.
+            wanted = {'examples': 1, 'languages': 6}.get(name.split('/')[0], 2)
             if len(pages) != wanted:
                 yield f'{name}: needs {wanted} page(s) in markdown, found {len(pages)}'
                 continue
-            page = os.path.join(folder, os.path.basename(name))
-            with open(page, 'w', encoding='utf-8') as handle:
-                handle.write(pages[-1])
-            result = run('check_doc.py', page)
-            if result.returncode:
-                yield f'{name}: the finished page is not clean: {result.stdout.strip()[-300:]}'
+            for number, finished in enumerate(pages if name.startswith('languages/') else pages[-1:], 1):
+                page = os.path.join(folder, f'{number}-{os.path.basename(name)}')
+                with open(page, 'w', encoding='utf-8') as handle:
+                    handle.write(finished)
+                result = run('check_doc.py', page)
+                if result.returncode:
+                    yield f'{name}: finished page {number} is not clean: {result.stdout.strip()[-300:]}'
+
+
+def check_language():
+    """The output language rule: English by default, and one question when a request and its text differ."""
+    script = os.path.join(ROOT, 'benchmark', 'language', 'language_switch.py')
+    result = subprocess.run([sys.executable, script], capture_output=True, text=True)
+    if result.returncode:
+        yield (result.stdout + result.stderr).strip()[-600:]
 
 
 def check_parity():
@@ -178,7 +195,8 @@ def check_private(names):
 def main():
     names, failed = public_files(), 0
     own = [n for n in names if not n.startswith(bundled_folders())]
-    for title, findings in (('Scripts', check_scripts()), ('Templates', check_templates()), ('Skill and Project', check_parity()),
+    for title, findings in (('Scripts', check_scripts()), ('Templates', check_templates()), ('Output language', check_language()),
+                            ('Skill and Project', check_parity()),
                             ('Links', check_links(own)), ('Private text', check_private(own)),
                             ('Bundled skills', check_bundled())):
         found = list(findings)

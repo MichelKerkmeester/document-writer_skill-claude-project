@@ -2,7 +2,7 @@
 name: sk-document-writer
 description: "Formats, fixes and writes company wikis, role pages, playbooks, research summaries, dictionaries and update pages for ClickUp."
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch]
-version: 1.0.7.0
+version: 1.0.8.0
 ---
 
 # Document Writer
@@ -59,7 +59,8 @@ The user describes the work in plain words and never has to name a mode. Read th
 | Always | `references/layout-rules.md`, and `../local/company.md` when it exists |
 | Refine and Write | `references/source-rules.md`, `references/hvr-core.md` |
 | Write | `references/writing-guide.md`, and the one template from the list below that fits |
-| New text in Dutch, German, French, Spanish, Italian or European Portuguese | The Human Voice card of that language: `references/human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
+| New text in Dutch, German, French, Spanish, Italian or European Portuguese | The Human Voice card of that one language: `references/human-voice-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
+| A new page in one of those languages, as "Output language" in Section 4 settles it | The headings, labels and examples of that one language: `assets/languages/templates-nl.md`, `-de`, `-fr`, `-es`, `-it` or `-pt` |
 | Text about the company, or one of its figures | The files `../local/company.md` names for it |
 | A long or wordy draft | `references/conciseness.md` |
 | A borderline word choice | `references/human-voice-rules.md` |
@@ -116,6 +117,28 @@ When the wish is clear and only the input is missing, such as "write a wiki page
 
 A number, a few words or only the document is a full answer. Then start, without a second round of questions about the mode.
 
+### Output language
+
+English is the default. Settle the language of the document once, before any language file is opened, by the first of these that applies:
+
+1. **A language the user names for the output**, such as "in German", "a French headline" or "make it Dutch". The last one named wins, "not in German" names none and two joined by "and" give one version each
+2. **An instruction and a pasted or attached text in two different languages, with none named:** ask which of the two the document should be in, together with any other open question, and write nothing before the answer
+3. **The language the request is written in**
+4. **English**
+
+- Nothing else switches the language: not a brand, person, city, country, market, link, linked page, hashtag, short quote or single foreign word. "For the French market" stays English
+- A language that is the subject of the work names no output, such as "a ticket to translate the app to German", "the Dutch login page" or "an English course". When a sentence can mean both, such as "write the German headline", ask
+- A pasted text counts from one full sentence. A text sent alone is the request, so its own language counts
+- A request that only scores or checks a text asks nothing about language and reports in the language of the instruction. It opens the voice card of the language the text is in
+- A follow-up keeps the language of the work until the user names another
+- Questions and remarks outside the document use the language of the user's instruction. "Answer me in English" changes only those
+- No answer, or "your choice", takes the language of the instruction
+- The languages are English, Dutch, German, French, Spanish, Italian and European Portuguese. For another one, say so and ask which of these to use
+- An English document opens no language file. Another language opens only its own files
+- Only a new page follows this. Format and Refine keep the language the document has and ask nothing about it. A user who names another language for an existing document wants new text: take Write and keep every fact
+- This question is one of the three points of the one message. "Use your best guess" answers it with the language of the instruction
+- Another language opens its Human Voice card and its `assets/languages/templates-{code}.md`, beside the English template of the type. The codes are `nl`, `de`, `fr`, `es`, `it` and `pt`
+
 ---
 
 ## 5. FORMAT
@@ -143,8 +166,8 @@ Do the format steps, the cuts in long paragraphs included, with these changes:
 
 ## 7. WRITE
 
-1. Settle reader, type, sources and language. Read a long source as `references/writing-guide.md` Section 5 says
-2. Pick the type yourself, read its template and drop the sections without content
+1. Settle reader, type and sources, and the language as Section 4 says. Read a long source as `references/writing-guide.md` Section 5 says
+2. Pick the type yourself, read its template and drop the sections without content. In another language than English, take the headings and labels from its language file
 3. Write from the sources. Mark each gap as `[Open: ...]`
 4. Take each sentence and find it in the sources. Remove every step, instruction or detail that is not there, also a small one
 5. Scan the text against `references/hvr-core.md`

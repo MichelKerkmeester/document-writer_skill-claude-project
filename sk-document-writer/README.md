@@ -21,7 +21,8 @@ description: "The skill package: three modes, a formatter, a word check and a Cl
 | `../local/company.md` | Your own company file. It is private and optional |
 | `assets/` | One template for each of the six document types, and short examples |
 | `assets/examples/` | One full example per type: raw source, finished page and reasons |
-| `manual-testing-playbook/` | 41 test scenarios, 14 of them on large documents: `S` IDs for the skill, `P` IDs for the Claude Project |
+| `assets/languages/` | Headings, labels and six finished pages in Dutch, German, French, Spanish, Italian and Portuguese, one file per language |
+| `manual-testing-playbook/` | 45 test scenarios, 14 of them on large documents: `S` IDs for the skill, `P` IDs for the Claude Project |
 | `changelog/` | One entry per release |
 
 ---
